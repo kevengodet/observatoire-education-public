@@ -96,3 +96,9 @@ section[id] { scroll-margin-top: 16px; }
 .cta a { display: inline-block; padding: 12px 22px; border: 1px solid var(--ink); }
 
 .demo-banner { background: #fde68a; color: #3b2f00; text-align: center; padding: .4rem 1rem; font: 600 .85rem/1.4 system-ui, sans-serif; }
+
+/* Tags cliquables : chaque tag mène à la page de ses sujets */
+.tags li a { color: inherit; text-decoration: none; }
+.tags li a:hover, .tags li a:focus-visible { text-decoration: underline; }
+section h2 a.hl { color: inherit; text-decoration-color: transparent; }
+section h2 a.hl:hover { text-decoration-color: currentColor; }
