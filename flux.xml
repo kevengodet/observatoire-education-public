@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Observatoire de l&#39;éducation</title>
+  <link>https://education.keven.fr/</link>
+  <description>Programmes, pédagogie, organisation scolaire et numérique : ce qui change à l&#39;école</description>
+  <language>fr</language>
+  <atom:link href="https://education.keven.fr/flux.xml" rel="self" type="application/rss+xml"/>
+</channel>
+</rss>

@@ -1,0 +1,7 @@
+/* Polices libres (SIL Open Font License 1.1, voir fonts/LICENSE-*.txt), jeux de caractères latins. */
+@font-face { font-family: "EB Garamond"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/eb-garamond-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "EB Garamond"; font-style: italic; font-weight: 400; font-display: swap; src: url("fonts/eb-garamond-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "EB Garamond"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/eb-garamond-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Cormorant"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/cormorant-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Signika"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/signika-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Signika"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/signika-latin-700-normal.woff2") format("woff2"); }
