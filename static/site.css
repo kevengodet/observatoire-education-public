@@ -102,3 +102,33 @@ section[id] { scroll-margin-top: 16px; }
 .tags li a:hover, .tags li a:focus-visible { text-decoration: underline; }
 section h2 a.hl { color: inherit; text-decoration-color: transparent; }
 section h2 a.hl:hover { text-decoration-color: currentColor; }
+
+/* Filtres de la page Sujets */
+.filters { margin: 18px 0 22px; display: grid; gap: 8px; text-align: left; }
+.filter-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.filter-label { font-family: var(--sans); font-weight: 700; font-size: 13px; min-width: 5em; }
+.chip { font-family: var(--sans); font-size: 14px; text-decoration: none; color: var(--ink); padding: 3px 10px;
+  border: 1px solid var(--line); background: var(--surface); cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--ink); color: var(--surface); }
+.chip .count { opacity: .55; margin-left: 3px; font-size: 12px; }
+.chip.is-empty { opacity: .4; }
+.filter-status { margin: 0; color: var(--soft); font-size: 14px; min-height: 1.4em; }
+.card-head { display: flex; align-items: center; gap: 6px; }
+
+/* Recherche */
+.nav-search svg { width: 16px; height: 16px; vertical-align: -2px; }
+.search-form { display: flex; gap: 6px; margin: 16px 0 8px; }
+.search-form input { flex: 1; font: inherit; padding: 8px 12px; border: 1px solid var(--line); background: var(--surface); }
+.search-form button { font-family: var(--sans); padding: 0 16px; border: 0; background: var(--ink); color: var(--surface); cursor: pointer; }
+.results { list-style: none; padding: 0; margin: 10px 0 0; text-align: left; }
+.results li { padding: 12px 0; margin: 0; border-bottom: 1px solid var(--line); }
+.results .kind { font-family: var(--sans); font-size: 12px; text-transform: uppercase; color: var(--soft); }
+.results a { font-size: 19px; display: block; margin: 2px 0; }
+.results p { margin: 0; }
+.results mark { background: var(--soft-bg); color: inherit; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.card[hidden] { display: none; }
+.brand { display: inline-flex; align-items: center; gap: 10px; }
+.brand .logo { width: auto; height: 40px; }
+.search-form input { min-width: 0; }
+@media (max-width: 640px) { .filter-row { flex-wrap: nowrap; overflow-x: auto; } .chip { white-space: nowrap; } }

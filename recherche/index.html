@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recherche · Observatoire de l&#39;éducation</title>
+  <meta name="description" content="Rechercher dans les sujets et les notes de tendances de l'observatoire.">
+  <link rel="canonical" href="https://education.keven.fr/recherche/">
+  <meta property="og:site_name" content="Observatoire de l&#39;éducation">
+  <meta property="og:title" content="Recherche">
+  <meta property="og:description" content="Rechercher dans les sujets et les notes de tendances de l'observatoire.">
+  <meta property="og:url" content="https://education.keven.fr/recherche/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <link rel="alternate" type="application/rss+xml" title="Observatoire de l&#39;éducation" href="/flux.xml">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/static/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/static/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
+  <link rel="preload" href="/static/fonts/montserrat-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/fonts-vif.css">
+  <link rel="stylesheet" href="/static/vif.css">
+</head>
+<body class="theme-vif">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img class="logo" src="/static/logo.png" width="103" height="112" alt="">Observatoire de l&#39;éducation</a>
+    <nav aria-label="Navigation principale">
+      <a href="/sujets/">Sujets</a>
+      <a href="/tendances/">Tendances</a>
+      <a href="/agenda/">Agenda</a>
+      <a href="/methode/">Méthode</a>
+      <a class="nav-search" href="/recherche/" aria-current="page" title="Rechercher"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><span class="sr-only">Rechercher</span></a>
+    </nav>
+  </div>
+</header>
+<main id="contenu" class="wrap">
+<div class="page-intro">
+<h1><span class="hl">Recherche</span></h1>
+<p class="lead">Dans les sujets, les notes de tendances et les notes « Sur le terrain ».</p>
+</div>
+<form class="search-form" action="/recherche/" role="search" id="recherche">
+  <label class="sr-only" for="q">Termes recherchés</label>
+  <input id="q" name="q" type="search" placeholder="Ex. : évaluations nationales, IA, cycle 4…" autofocus>
+  <button type="submit">Rechercher</button>
+</form>
+<p class="filter-status" id="statut" aria-live="polite"></p>
+<ol class="results" id="resultats"></ol>
+<noscript><p>La recherche a besoin de JavaScript. Vous pouvez aussi parcourir les <a href="/sujets/">sujets</a>.</p></noscript>
+<script src="/static/recherche.js" defer></script>
+</main>
+<footer class="site-footer">
+<div class="footer-giant" aria-hidden="true">école</div>  <div class="wrap">
+    <p>Synthèses rédigées à partir de sources publiques, avec l'aide d'outils d'intelligence artificielle. Chaque fiche renvoie à ses sources : consultez-les avant toute décision.</p>
+    <p><a href="/methode/">Méthode</a> · <a href="/mentions-legales/">Mentions légales</a> · <a href="/flux.xml">Flux RSS</a></p>
+  </div>
+</footer>
+</body>
+</html>

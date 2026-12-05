@@ -13,7 +13,10 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <link rel="alternate" type="application/rss+xml" title="Observatoire de l&#39;éducation" href="/flux.xml">
-  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/static/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/static/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
   <link rel="preload" href="/static/fonts/montserrat-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/static/fonts-vif.css">
   <link rel="stylesheet" href="/static/vif.css">
@@ -22,12 +25,13 @@
 <a class="skip" href="#contenu">Aller au contenu</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="/">Observatoire de l&#39;éducation</a>
+    <a class="brand" href="/"><img class="logo" src="/static/logo.png" width="103" height="112" alt="">Observatoire de l&#39;éducation</a>
     <nav aria-label="Navigation principale">
       <a href="/sujets/" aria-current="page">Sujets</a>
       <a href="/tendances/">Tendances</a>
       <a href="/agenda/">Agenda</a>
       <a href="/methode/">Méthode</a>
+      <a class="nav-search" href="/recherche/" title="Rechercher"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><span class="sr-only">Rechercher</span></a>
     </nav>
   </div>
 </header>
@@ -35,444 +39,550 @@
 <div class="page-intro">
 <p class="crumbs"><a href="/sujets/">Sujets</a> · Niveau</p>
 <h1><span class="hl">Tous niveaux</span></h1>
-<p class="lead">40 sujets, du plus récent au plus ancien.</p>
+<p class="lead">42 sujets, du plus récent au plus ancien.</p>
 </div>
-<div class="cards"><article class="card card-organisation">
-<div class="card-art" aria-hidden="true"><span class="blob blob-organisation"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M8 42V20l16-12 16 12v22z"/><path d="M19 42V30h10v12"/><path d="M8 42h32"/>
-</svg>
-</span></div>  <ul class="tags">
-<li class="tag tag-organisation"><a href="/sujets/theme/organisation/" title="Tous les sujets : Organisation scolaire">Organisation scolaire</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
-
-  <h3><a href="/sujets/140-concours-enseignants-2027-inscriptions-prolongees-et-futur-recrutement/">Concours enseignants 2027 : inscriptions prolongées et futur recrutement à bac+3</a></h3>
-  <p>Les inscriptions aux concours enseignants de la session 2027 ont été prolongées jusqu&#39;au 2 décembre 2026, alors que la date de clôture initiale était fixée au 25 novembre. Cette information a été rapportée le 24…</p>
-  <p class="meta">Mis à jour le 24 novembre 2026</p>
-</article>
-<article class="card card-numerique">
-<div class="card-art" aria-hidden="true"><span class="blob blob-numerique"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<div class="cards"><article class="card card-numerique" data-axes="numerique financement" data-levels="lycee_general lycee_pro tous">
+  <div class="card-head">
+<span class="blob blob-numerique" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <rect x="6" y="9" width="36" height="24" rx="3"/><path d="M17 41h14M24 33v8"/>
 </svg>
-</span></div>  <ul class="tags">
-<li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-financement"><a href="/sujets/theme/financement/" title="Tous les sujets : Moyens et financement">Moyens et financement</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-marche"><a href="/sujets/theme/marche/" title="Tous les sujets : Marchés et entreprises">Marchés et entreprises</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-pro/" title="Tous les sujets : Voie professionnelle">Voie professionnelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/superieur/" title="Tous les sujets : Supérieur">Supérieur</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
+</span>  <ul class="tags">
+<li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-financement"><a href="/sujets/theme/financement/" title="Tous les sujets : Moyens et financement">Moyens et financement</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-pro/" title="Tous les sujets : Voie professionnelle">Voie professionnelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
 
-  <h3><a href="/sujets/23-donnees-de-lyceens-en-paca-une-cyberattaque-visant-les-tablettes-scola/">Données de lycéens en Paca : une cyberattaque visant les tablettes scolaires est signalée</a></h3>
-  <p>Depuis le 1er décembre 2026, plusieurs articles de presse font état d&#39;un piratage touchant les tablettes distribuées par la Région Sud (Provence-Alpes-Côte d&#39;Azur) à des lycéens et à des enseignants, depuis 2019. Selon…</p>
-  <p class="meta">Mis à jour le 3 décembre 2026</p>
+  </div>
+  <h3><a href="/sujets/141-lycees-les-regions-equipent-les-eleves-en-ordinateurs-et-en-gerent-le/">Lycées : les régions équipent les élèves en ordinateurs et en gèrent le parc</a></h3>
+  <p>Fin novembre 2026, plusieurs publications ont évoqué l&#39;équipement numérique des lycéens par les régions. La Région Pays de la Loire a annoncé l&#39;équipement de 48 000 lycéens pour qu&#39;ils apprennent avec le numérique. La…</p>
+  <p class="meta">Mis à jour le 30 novembre 2026</p>
 </article>
-<article class="card card-organisation">
-<div class="card-art" aria-hidden="true"><span class="blob blob-organisation"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M8 42V20l16-12 16 12v22z"/><path d="M19 42V30h10v12"/><path d="M8 42h32"/>
+<article class="card card-programmes" data-axes="programmes pedagogie organisation numerique debat" data-levels="elementaire college lycee_general lycee_pro tous">
+  <div class="card-head">
+<span class="blob blob-programmes" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M6 12c6-3 12-3 18 1 6-4 12-4 18-1v24c-6-3-12-3-18 1-6-4-12-4-18-1z"/><path d="M24 13v24"/>
 </svg>
-</span></div>  <ul class="tags">
-<li class="tag tag-organisation"><a href="/sujets/theme/organisation/" title="Tous les sujets : Organisation scolaire">Organisation scolaire</a></li><li class="tag tag-financement"><a href="/sujets/theme/financement/" title="Tous les sujets : Moyens et financement">Moyens et financement</a></li><li class="tag tag-level"><a href="/sujets/niveau/maternelle/" title="Tous les sujets : Maternelle">Maternelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/elementaire/" title="Tous les sujets : Élémentaire">Élémentaire</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-pro/" title="Tous les sujets : Voie professionnelle">Voie professionnelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/superieur/" title="Tous les sujets : Supérieur">Supérieur</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
+</span>  <ul class="tags">
+<li class="tag tag-programmes"><a href="/sujets/theme/programmes/" title="Tous les sujets : Programmes et examens">Programmes et examens</a></li><li class="tag tag-pedagogie"><a href="/sujets/theme/pedagogie/" title="Tous les sujets : Pédagogie et recherche">Pédagogie et recherche</a></li><li class="tag tag-organisation"><a href="/sujets/theme/organisation/" title="Tous les sujets : Organisation scolaire">Organisation scolaire</a></li><li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/elementaire/" title="Tous les sujets : Élémentaire">Élémentaire</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-pro/" title="Tous les sujets : Voie professionnelle">Voie professionnelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
 
-  <h3><a href="/sujets/52-budget-2027-le-senat-alerte-sur-le-bati-scolaire-et-les-aides-aux-comm/">Budget 2027 : le Sénat alerte sur le bâti scolaire et les aides aux communes</a></h3>
-  <p>La commission de la culture du Sénat a rendu un avis favorable sur les crédits de l&#39;enseignement scolaire du projet de loi de finances 2027, selon la Banque des Territoires. Elle s&#39;inquiète toutefois de l&#39;état des…</p>
+  </div>
+  <h3><a href="/sujets/55-violences-sexistes-et-sexuelles-des-questionnaires-papier-pour-les-ele/">Questionnaires sur les violences sexistes et sexuelles : modalités et réactions</a></h3>
+  <p>Un décret et un guide ministériel prévoient la passation auprès des élèves de questionnaires de repérage des violences sexistes et sexuelles (VSS). Selon le Sgen-CFDT, la passation se fait sur papier, en binôme…</p>
   <p class="meta">Mis à jour le 4 décembre 2026</p>
 </article>
-<article class="card card-organisation">
-<div class="card-art" aria-hidden="true"><span class="blob blob-organisation"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<article class="card card-organisation" data-axes="organisation financement debat" data-levels="maternelle elementaire college lycee_general lycee_pro tous">
+  <div class="card-head">
+<span class="blob blob-organisation" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <path d="M8 42V20l16-12 16 12v22z"/><path d="M19 42V30h10v12"/><path d="M8 42h32"/>
 </svg>
-</span></div>  <ul class="tags">
-<li class="tag tag-organisation"><a href="/sujets/theme/organisation/" title="Tous les sujets : Organisation scolaire">Organisation scolaire</a></li><li class="tag tag-financement"><a href="/sujets/theme/financement/" title="Tous les sujets : Moyens et financement">Moyens et financement</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/elementaire/" title="Tous les sujets : Élémentaire">Élémentaire</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
+</span>  <ul class="tags">
+<li class="tag tag-organisation"><a href="/sujets/theme/organisation/" title="Tous les sujets : Organisation scolaire">Organisation scolaire</a></li><li class="tag tag-financement"><a href="/sujets/theme/financement/" title="Tous les sujets : Moyens et financement">Moyens et financement</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/maternelle/" title="Tous les sujets : Maternelle">Maternelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/elementaire/" title="Tous les sujets : Élémentaire">Élémentaire</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-pro/" title="Tous les sujets : Voie professionnelle">Voie professionnelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
 
-  <h3><a href="/sujets/42-enseignement-prive-sous-contrat-baisse-des-effectifs-et-debat-sur-les/">Enseignement privé sous contrat : moyens, effectifs et fermetures en débat</a></h3>
-  <p>Pierre-Vincent Guéret a été réélu à l&#39;unanimité à la présidence de la Fnogec, fédération des organismes de gestion de l&#39;enseignement catholique, et affiche l&#39;ambition de défendre les moyens du secteur. L&#39;Enseignement…</p>
+  </div>
+  <h3><a href="/sujets/85-baisse-des-effectifs-des-fermetures-de-classes-et-d-ecoles-inquietent/">Baisse démographique : des fermetures de classes et d&#39;écoles mobilisent des parents</a></h3>
+  <p>Fin novembre et début décembre 2026, des parents d&#39;élèves se mobilisent dans plusieurs communes contre des fermetures ou des restructurations d&#39;écoles, notamment à Raimbeaucourt, Besançon, Évreux, Orange, Chenôve,…</p>
   <p class="meta">Mis à jour le 4 décembre 2026</p>
 </article>
-<article class="card card-numerique">
-<div class="card-art" aria-hidden="true"><span class="blob blob-numerique"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<rect x="6" y="9" width="36" height="24" rx="3"/><path d="M17 41h14M24 33v8"/>
+<article class="card card-programmes" data-axes="programmes organisation financement debat" data-levels="maternelle elementaire college lycee_general lycee_pro superieur tous">
+  <div class="card-head">
+<span class="blob blob-programmes" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M6 12c6-3 12-3 18 1 6-4 12-4 18-1v24c-6-3-12-3-18 1-6-4-12-4-18-1z"/><path d="M24 13v24"/>
 </svg>
-</span></div>  <ul class="tags">
-<li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-marche"><a href="/sujets/theme/marche/" title="Tous les sujets : Marchés et entreprises">Marchés et entreprises</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
+</span>  <ul class="tags">
+<li class="tag tag-programmes"><a href="/sujets/theme/programmes/" title="Tous les sujets : Programmes et examens">Programmes et examens</a></li><li class="tag tag-organisation"><a href="/sujets/theme/organisation/" title="Tous les sujets : Organisation scolaire">Organisation scolaire</a></li><li class="tag tag-financement"><a href="/sujets/theme/financement/" title="Tous les sujets : Moyens et financement">Moyens et financement</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/maternelle/" title="Tous les sujets : Maternelle">Maternelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/elementaire/" title="Tous les sujets : Élémentaire">Élémentaire</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-pro/" title="Tous les sujets : Voie professionnelle">Voie professionnelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/superieur/" title="Tous les sujets : Supérieur">Supérieur</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
 
-  <h3><a href="/sujets/125-gar-de-nouvelles-ressources-avec-ia-et-un-controle-des-modeles-de-lang/">GAR : de nouvelles ressources avec IA et un contrôle des modèles de langage utilisés</a></h3>
-  <p>La délégation régionale académique au numérique éducatif (DRANE) de Provence-Alpes-Côte d&#39;Azur a présenté les ressources validées et mises en production dans le Gestionnaire d&#39;accès aux ressources (GAR) entre juin et…</p>
-  <p class="meta">Mis à jour le 4 novembre 2026</p>
+  </div>
+  <h3><a href="/sujets/8-elections-professionnelles-et-greve-du-1er-decembre-les-personnels-de/">Élections professionnelles de l&#39;Éducation : vote en ligne jusqu&#39;au 10 décembre à 17 heures</a></h3>
+  <p>Du 3 au 10 décembre 2026, les personnels de l&#39;Éducation nationale et de l&#39;enseignement supérieur, y compris les maîtres du privé sous contrat, élisent leurs représentants pour quatre ans. Le vote se fait uniquement en…</p>
+  <p class="meta">Mis à jour le 5 décembre 2026</p>
 </article>
-<article class="card card-numerique">
-<div class="card-art" aria-hidden="true"><span class="blob blob-numerique"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<article class="card card-numerique" data-axes="numerique debat marche" data-levels="superieur tous">
+  <div class="card-head">
+<span class="blob blob-numerique" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <rect x="6" y="9" width="36" height="24" rx="3"/><path d="M17 41h14M24 33v8"/>
 </svg>
-</span></div>  <ul class="tags">
-<li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-marche"><a href="/sujets/theme/marche/" title="Tous les sujets : Marchés et entreprises">Marchés et entreprises</a></li><li class="tag tag-level"><a href="/sujets/niveau/elementaire/" title="Tous les sujets : Élémentaire">Élémentaire</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-pro/" title="Tous les sujets : Voie professionnelle">Voie professionnelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
-
-  <h3><a href="/sujets/127-communs-numeriques-educatifs-applications-libres-de-maths-et-rencontre/">Communs numériques éducatifs : applications libres de maths et rencontres autour de la Forge</a></h3>
-  <p>Du 24 au 26 juin 2026, les Forgéales ont réuni en visioconférence une trentaine d&#39;interventions consacrées à la Forge des communs numériques et au libre éducatif, avec un accent sur la création de ressources et des…</p>
-  <p class="meta">Mis à jour le 30 octobre 2026</p>
-</article>
-<article class="card card-numerique">
-<div class="card-art" aria-hidden="true"><span class="blob blob-numerique"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<rect x="6" y="9" width="36" height="24" rx="3"/><path d="M17 41h14M24 33v8"/>
-</svg>
-</span></div>  <ul class="tags">
+</span>  <ul class="tags">
 <li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-marche"><a href="/sujets/theme/marche/" title="Tous les sujets : Marchés et entreprises">Marchés et entreprises</a></li><li class="tag tag-level"><a href="/sujets/niveau/superieur/" title="Tous les sujets : Supérieur">Supérieur</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
 
-  <h3><a href="/sujets/43-etats-unis-des-parents-poursuivent-google-pour-l-ia-gemini-utilisee-da/">États-Unis : des parents poursuivent Google pour l&#39;IA Gemini utilisée dans les écoles</a></h3>
-  <p>Selon plusieurs articles de presse publiés entre fin novembre et début décembre 2026, des parents américains ont engagé des poursuites contre Google. Ils contestent l&#39;intégration de son outil d&#39;intelligence…</p>
+  </div>
+  <h3><a href="/sujets/43-etats-unis-des-parents-poursuivent-google-pour-l-ia-gemini-utilisee-da/">États-Unis : des parents poursuivent Google au sujet de l&#39;IA Gemini à l&#39;école</a></h3>
+  <p>Fin novembre et début décembre 2026, plusieurs titres de presse rapportent que des parents américains ont engagé des poursuites contre Google. Ils contestent l&#39;intégration de son outil d&#39;intelligence artificielle,…</p>
   <p class="meta">Mis à jour le 4 décembre 2026</p>
 </article>
-<article class="card card-pedagogie">
-<div class="card-art" aria-hidden="true"><span class="blob blob-pedagogie"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<article class="card card-organisation" data-axes="organisation financement debat" data-levels="elementaire college lycee_general lycee_pro tous">
+  <div class="card-head">
+<span class="blob blob-organisation" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M8 42V20l16-12 16 12v22z"/><path d="M19 42V30h10v12"/><path d="M8 42h32"/>
+</svg>
+</span>  <ul class="tags">
+<li class="tag tag-organisation"><a href="/sujets/theme/organisation/" title="Tous les sujets : Organisation scolaire">Organisation scolaire</a></li><li class="tag tag-financement"><a href="/sujets/theme/financement/" title="Tous les sujets : Moyens et financement">Moyens et financement</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/elementaire/" title="Tous les sujets : Élémentaire">Élémentaire</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-pro/" title="Tous les sujets : Voie professionnelle">Voie professionnelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
+
+  </div>
+  <h3><a href="/sujets/92-baisse-des-effectifs-la-cour-des-comptes-appelle-a-anticiper-le-choc-d/">Baisse des effectifs scolaires : la Cour des comptes appelle à anticiper le choc démographique</a></h3>
+  <p>Le 2 décembre 2026, la Cour des comptes a publié une note sur l&#39;enseignement scolaire, qui examine les dépenses au regard de la démographie. Les effectifs reculent fortement depuis dix ans, et la baisse devrait…</p>
+  <p class="meta">Mis à jour le 4 décembre 2026</p>
+</article>
+<article class="card card-pedagogie" data-axes="pedagogie numerique" data-levels="superieur tous">
+  <div class="card-head">
+<span class="blob blob-pedagogie" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <path d="M24 6a12 12 0 0 0-7 21.7V32h14v-4.3A12 12 0 0 0 24 6z"/><path d="M18 38h12M20 43h8"/>
 </svg>
-</span></div>  <ul class="tags">
+</span>  <ul class="tags">
+<li class="tag tag-pedagogie"><a href="/sujets/theme/pedagogie/" title="Tous les sujets : Pédagogie et recherche">Pédagogie et recherche</a></li><li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-level"><a href="/sujets/niveau/superieur/" title="Tous les sujets : Supérieur">Supérieur</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
+
+  </div>
+  <h3><a href="/sujets/100-ia-generative-recentrer-l-enseignement-sur-le-raisonnement-et-les-fond/">IA générative : repenser l&#39;enseignement et l&#39;évaluation dans le supérieur</a></h3>
+  <p>Plusieurs textes publiés récemment interrogent la façon d&#39;enseigner et d&#39;évaluer quand l&#39;IA générative sait répondre à de nombreuses questions. Un ingénieur pédagogique d&#39;Epitech, cité par Campus Matin, estime que ces…</p>
+  <p class="meta">Mis à jour le 5 décembre 2026</p>
+</article>
+<article class="card card-financement" data-axes="financement debat marche" data-levels="tous">
+  <div class="card-head">
+<span class="blob blob-financement" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<ellipse cx="24" cy="14" rx="14" ry="6"/><path d="M10 14v10c0 3.3 6.3 6 14 6s14-2.7 14-6V14"/><path d="M10 24v10c0 3.3 6.3 6 14 6s14-2.7 14-6V24"/>
+</svg>
+</span>  <ul class="tags">
+<li class="tag tag-financement"><a href="/sujets/theme/financement/" title="Tous les sujets : Moyens et financement">Moyens et financement</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-marche"><a href="/sujets/theme/marche/" title="Tous les sujets : Marchés et entreprises">Marchés et entreprises</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
+
+  </div>
+  <h3><a href="/sujets/148-reseau-canope-le-sgen-cfdt-alerte-sur-des-suppressions-de-postes-et-un/">Réseau Canopé : le Sgen-CFDT alerte sur des suppressions de postes et une réorganisation</a></h3>
+  <p>Le 4 décembre 2026, le syndicat Sgen-CFDT (CFDT Éducation) a dénoncé une réduction des moyens de Réseau Canopé, opérateur public de ressources et de formation pour l&#39;éducation. Selon lui, des postes sont supprimés et…</p>
+  <p class="meta">Mis à jour le 4 décembre 2026</p>
+</article>
+<article class="card card-programmes" data-axes="programmes organisation numerique financement debat marche" data-levels="college lycee_general lycee_pro superieur tous">
+  <div class="card-head">
+<span class="blob blob-programmes" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M6 12c6-3 12-3 18 1 6-4 12-4 18-1v24c-6-3-12-3-18 1-6-4-12-4-18-1z"/><path d="M24 13v24"/>
+</svg>
+</span>  <ul class="tags">
+<li class="tag tag-programmes"><a href="/sujets/theme/programmes/" title="Tous les sujets : Programmes et examens">Programmes et examens</a></li><li class="tag tag-organisation"><a href="/sujets/theme/organisation/" title="Tous les sujets : Organisation scolaire">Organisation scolaire</a></li><li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-financement"><a href="/sujets/theme/financement/" title="Tous les sujets : Moyens et financement">Moyens et financement</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-marche"><a href="/sujets/theme/marche/" title="Tous les sujets : Marchés et entreprises">Marchés et entreprises</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-pro/" title="Tous les sujets : Voie professionnelle">Voie professionnelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/superieur/" title="Tous les sujets : Supérieur">Supérieur</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
+
+  </div>
+  <h3><a href="/sujets/1-mobilisation-lyceenne-blocus-sanctions-et-inquietudes-des-familles-dep/">Mobilisation lycéenne : blocus, convocations et tensions dans les lycées en décembre</a></h3>
+  <p>Depuis plusieurs semaines, des lycées sont bloqués ou perturbés. À Marseille, la mobilisation au lycée Saint-Charles a débuté le 30 septembre 2026, avec des suspensions de cours et un passage au distanciel via Pronote.…</p>
+  <p class="meta">Mis à jour le 5 décembre 2026</p>
+</article>
+<article class="card card-organisation" data-axes="organisation financement debat" data-levels="elementaire college tous">
+  <div class="card-head">
+<span class="blob blob-organisation" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M8 42V20l16-12 16 12v22z"/><path d="M19 42V30h10v12"/><path d="M8 42h32"/>
+</svg>
+</span>  <ul class="tags">
+<li class="tag tag-organisation"><a href="/sujets/theme/organisation/" title="Tous les sujets : Organisation scolaire">Organisation scolaire</a></li><li class="tag tag-financement"><a href="/sujets/theme/financement/" title="Tous les sujets : Moyens et financement">Moyens et financement</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/elementaire/" title="Tous les sujets : Élémentaire">Élémentaire</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
+
+  </div>
+  <h3><a href="/sujets/42-enseignement-prive-sous-contrat-baisse-des-effectifs-et-debat-sur-les/">Enseignement privé sous contrat : baisse des effectifs, moyens et fermetures en débat</a></h3>
+  <p>Pierre-Vincent Guéret a été réélu à l&#39;unanimité à la tête de la Fnogec, fédération des organismes de gestion de l&#39;enseignement catholique, et affirme vouloir obtenir davantage de moyens pour l&#39;enseignement privé sous…</p>
+  <p class="meta">Mis à jour le 4 décembre 2026</p>
+</article>
+<article class="card card-pedagogie" data-axes="pedagogie numerique financement debat marche" data-levels="elementaire tous">
+  <div class="card-head">
+<span class="blob blob-pedagogie" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M24 6a12 12 0 0 0-7 21.7V32h14v-4.3A12 12 0 0 0 24 6z"/><path d="M18 38h12M20 43h8"/>
+</svg>
+</span>  <ul class="tags">
 <li class="tag tag-pedagogie"><a href="/sujets/theme/pedagogie/" title="Tous les sujets : Pédagogie et recherche">Pédagogie et recherche</a></li><li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-financement"><a href="/sujets/theme/financement/" title="Tous les sujets : Moyens et financement">Moyens et financement</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-marche"><a href="/sujets/theme/marche/" title="Tous les sujets : Marchés et entreprises">Marchés et entreprises</a></li><li class="tag tag-level"><a href="/sujets/niveau/elementaire/" title="Tous les sujets : Élémentaire">Élémentaire</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
 
+  </div>
   <h3><a href="/sujets/4-educatech-expo-2026-l-ia-au-cur-du-salon-les-classes-stiam-annoncees/">Educatech Expo 2026 : l&#39;IA au cœur du salon, les classes STIAM annoncées</a></h3>
   <p>Le salon Educatech Expo 2026 s&#39;est tenu à Paris Expo Porte de Versailles du 2 au 4 décembre, avec l&#39;intelligence artificielle comme thème central. Parmi les nouveautés présentées figurent des imprimantes 3D, des robots…</p>
   <p class="meta">Mis à jour le 4 décembre 2026</p>
 </article>
-<article class="card card-pedagogie">
-<div class="card-art" aria-hidden="true"><span class="blob blob-pedagogie"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<article class="card card-pedagogie" data-axes="pedagogie numerique marche" data-levels="tous">
+  <div class="card-head">
+<span class="blob blob-pedagogie" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <path d="M24 6a12 12 0 0 0-7 21.7V32h14v-4.3A12 12 0 0 0 24 6z"/><path d="M18 38h12M20 43h8"/>
 </svg>
-</span></div>  <ul class="tags">
+</span>  <ul class="tags">
 <li class="tag tag-pedagogie"><a href="/sujets/theme/pedagogie/" title="Tous les sujets : Pédagogie et recherche">Pédagogie et recherche</a></li><li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-marche"><a href="/sujets/theme/marche/" title="Tous les sujets : Marchés et entreprises">Marchés et entreprises</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
 
+  </div>
   <h3><a href="/sujets/78-helio-un-assistant-d-ia-pour-guider-la-formation-continue-des-enseigna/">Hélio : un assistant d&#39;IA pour guider la formation continue des enseignants</a></h3>
   <p>Réseau Canopé a présenté Hélio lors du salon Educatech Expo, selon Le Café pédagogique du 4 décembre 2026. Il s&#39;agit d&#39;un agent conversationnel, c&#39;est-à-dire un assistant avec lequel on échange par écrit. Il s&#39;appuie…</p>
   <p class="meta">Mis à jour le 4 décembre 2026</p>
 </article>
-<article class="card card-organisation">
-<div class="card-art" aria-hidden="true"><span class="blob blob-organisation"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<article class="card card-organisation" data-axes="organisation financement marche" data-levels="tous">
+  <div class="card-head">
+<span class="blob blob-organisation" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <path d="M8 42V20l16-12 16 12v22z"/><path d="M19 42V30h10v12"/><path d="M8 42h32"/>
 </svg>
-</span></div>  <ul class="tags">
+</span>  <ul class="tags">
 <li class="tag tag-organisation"><a href="/sujets/theme/organisation/" title="Tous les sujets : Organisation scolaire">Organisation scolaire</a></li><li class="tag tag-financement"><a href="/sujets/theme/financement/" title="Tous les sujets : Moyens et financement">Moyens et financement</a></li><li class="tag tag-marche"><a href="/sujets/theme/marche/" title="Tous les sujets : Marchés et entreprises">Marchés et entreprises</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
 
+  </div>
   <h3><a href="/sujets/27-orientation-et-formation-moins-de-moyens-prevus-pour-l-onisep-et-resea/">Orientation et formation : moins de moyens prévus pour l&#39;ONISEP et Réseau Canopé</a></h3>
   <p>Selon EducPros, publié le 17 novembre 2026, plusieurs structures publiques d&#39;information et de formation voient leurs moyens évoluer. Centre Inffo est placé en liquidation. 78 agents de l&#39;ONISEP sont transférés vers…</p>
   <p class="meta">Mis à jour le 17 novembre 2026</p>
 </article>
-<article class="card card-pedagogie">
-<div class="card-art" aria-hidden="true"><span class="blob blob-pedagogie"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<article class="card card-pedagogie" data-axes="pedagogie numerique marche" data-levels="tous">
+  <div class="card-head">
+<span class="blob blob-pedagogie" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <path d="M24 6a12 12 0 0 0-7 21.7V32h14v-4.3A12 12 0 0 0 24 6z"/><path d="M18 38h12M20 43h8"/>
 </svg>
-</span></div>  <ul class="tags">
+</span>  <ul class="tags">
 <li class="tag tag-pedagogie"><a href="/sujets/theme/pedagogie/" title="Tous les sujets : Pédagogie et recherche">Pédagogie et recherche</a></li><li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-marche"><a href="/sujets/theme/marche/" title="Tous les sujets : Marchés et entreprises">Marchés et entreprises</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
 
+  </div>
   <h3><a href="/sujets/14-les-ludoviales-4-rendez-vous-du-1er-au-4-fevrier-2027-a-casablanca-et/">Les LUDOVIALES #4 : rendez-vous du 1er au 4 février 2027, à Casablanca et en ligne</a></h3>
   <p>La quatrième édition des LUDOVIALES se déroulera du 1er au 4 février 2027. Le principal site de rencontre est situé à Casablanca. Des hubs locaux, organisés en ligne ou en format hybride, complètent le dispositif.…</p>
   <p class="meta">Mis à jour le 23 novembre 2026</p>
 </article>
-<article class="card card-debat">
-<div class="card-art" aria-hidden="true"><span class="blob blob-debat"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M8 10h32v20H22l-9 8v-8H8z"/>
-</svg>
-</span></div>  <ul class="tags">
-<li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
-
-  <h3><a href="/sujets/90-frais-professionnels-des-personnels-le-se-unsa-lance-une-enquete-natio/">Frais professionnels des personnels : le SE-Unsa lance une enquête nationale</a></h3>
-  <p>Le SE-Unsa a lancé une enquête auprès des personnels de l&#39;éducation pour chiffrer les frais professionnels qu&#39;ils paient eux-mêmes. Sont concernés le matériel de classe, les impressions, le téléphone, l&#39;équipement…</p>
-  <p class="meta">Mis à jour le 4 décembre 2026</p>
-</article>
-<article class="card card-pedagogie">
-<div class="card-art" aria-hidden="true"><span class="blob blob-pedagogie"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M24 6a12 12 0 0 0-7 21.7V32h14v-4.3A12 12 0 0 0 24 6z"/><path d="M18 38h12M20 43h8"/>
-</svg>
-</span></div>  <ul class="tags">
-<li class="tag tag-pedagogie"><a href="/sujets/theme/pedagogie/" title="Tous les sujets : Pédagogie et recherche">Pédagogie et recherche</a></li><li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-pro/" title="Tous les sujets : Voie professionnelle">Voie professionnelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
-
-  <h3><a href="/sujets/89-orientation-l-enseignement-catholique-deploie-la-plateforme-avenir-s-d/">Orientation : l&#39;enseignement catholique déploie la plateforme Avenir(s) de l&#39;Onisep</a></h3>
-  <p>Le Secrétariat général de l&#39;enseignement catholique indique travailler avec l&#39;Onisep au déploiement de la plateforme Avenir(s), destinée à accompagner les élèves dans leur orientation. Sa page consacrée au Pôle…</p>
-  <p class="meta">Mis à jour le 4 décembre 2026</p>
-</article>
-<article class="card card-debat">
-<div class="card-art" aria-hidden="true"><span class="blob blob-debat"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M8 10h32v20H22l-9 8v-8H8z"/>
-</svg>
-</span></div>  <ul class="tags">
-<li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
-
-  <h3><a href="/sujets/88-sante-mentale-des-jeunes-prevention-co-education-et-formation-des-equi/">Santé mentale des jeunes : prévention, co-éducation et formation des équipes éducatives</a></h3>
-  <p>Le 19 novembre, l&#39;Apel a organisé un petit-déjeuner au Sénat consacré au mal-être des jeunes. Les échanges ont insisté sur la co-éducation, c&#39;est-à-dire la coopération entre familles et équipes éducatives, ainsi que…</p>
-  <p class="meta">Mis à jour le 4 décembre 2026</p>
-</article>
-<article class="card card-pedagogie">
-<div class="card-art" aria-hidden="true"><span class="blob blob-pedagogie"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M24 6a12 12 0 0 0-7 21.7V32h14v-4.3A12 12 0 0 0 24 6z"/><path d="M18 38h12M20 43h8"/>
-</svg>
-</span></div>  <ul class="tags">
-<li class="tag tag-pedagogie"><a href="/sujets/theme/pedagogie/" title="Tous les sujets : Pédagogie et recherche">Pédagogie et recherche</a></li><li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/elementaire/" title="Tous les sujets : Élémentaire">Élémentaire</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-pro/" title="Tous les sujets : Voie professionnelle">Voie professionnelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
-
-  <h3><a href="/sujets/2-vie-privee-des-adolescents-eduquer-plutot-qu-interdire-selon-une-reche/">Vie privée des adolescents : éduquer plutôt qu&#39;interdire, selon une recherche</a></h3>
-  <p>Un ouvrage dirigé par Sophie Jehel, publié en 2026 aux Presses de l&#39;enssib, présente les résultats du projet de recherche Adoprivacy consacré à la vie privée des adolescents. Ses auteurs défendent une éducation à la…</p>
-  <p class="meta">Mis à jour le 4 décembre 2026</p>
-</article>
-<article class="card card-programmes">
-<div class="card-art" aria-hidden="true"><span class="blob blob-programmes"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M6 12c6-3 12-3 18 1 6-4 12-4 18-1v24c-6-3-12-3-18 1-6-4-12-4-18-1z"/><path d="M24 13v24"/>
-</svg>
-</span></div>  <ul class="tags">
-<li class="tag tag-programmes"><a href="/sujets/theme/programmes/" title="Tous les sujets : Programmes et examens">Programmes et examens</a></li><li class="tag tag-financement"><a href="/sujets/theme/financement/" title="Tous les sujets : Moyens et financement">Moyens et financement</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
-
-  <h3><a href="/sujets/37-presidentielle-2027-neuf-organisations-lancent-un-pacte-educatif-pour/">Présidentielle 2027 : neuf organisations lancent un pacte éducatif pour les candidats</a></h3>
-  <p>La Ligue de l&#39;enseignement et huit autres organisations ont lancé un pacte éducatif en vue de l&#39;élection présidentielle de 2027. Ce texte s&#39;organise autour de trois piliers : les droits des enfants, l&#39;école publique et…</p>
-  <p class="meta">Mis à jour le 4 décembre 2026</p>
-</article>
-<article class="card card-pedagogie">
-<div class="card-art" aria-hidden="true"><span class="blob blob-pedagogie"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M24 6a12 12 0 0 0-7 21.7V32h14v-4.3A12 12 0 0 0 24 6z"/><path d="M18 38h12M20 43h8"/>
-</svg>
-</span></div>  <ul class="tags">
-<li class="tag tag-pedagogie"><a href="/sujets/theme/pedagogie/" title="Tous les sujets : Pédagogie et recherche">Pédagogie et recherche</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
-
-  <h3><a href="/sujets/71-decrochage-scolaire-des-auteurs-alertent-sur-un-ralentissement-des-pro/">Décrochage scolaire : des auteurs alertent sur un ralentissement des progrès depuis 2023</a></h3>
-  <p>Delahaye et Weixler font paraître en 2026 une nouvelle édition de leur ouvrage consacré au décrochage scolaire. Selon la lettre de l&#39;Observatoire des zones prioritaires du 1er décembre 2026, ils constatent que les…</p>
-  <p class="meta">Mis à jour le 1er décembre 2026</p>
-</article>
-<article class="card card-financement">
-<div class="card-art" aria-hidden="true"><span class="blob blob-financement"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<ellipse cx="24" cy="14" rx="14" ry="6"/><path d="M10 14v10c0 3.3 6.3 6 14 6s14-2.7 14-6V14"/><path d="M10 24v10c0 3.3 6.3 6 14 6s14-2.7 14-6V24"/>
-</svg>
-</span></div>  <ul class="tags">
-<li class="tag tag-financement"><a href="/sujets/theme/financement/" title="Tous les sujets : Moyens et financement">Moyens et financement</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
-
-  <h3><a href="/sujets/67-depense-d-education-en-france-ce-que-coute-la-scolarite-d-un-eleve-en/">Dépense d&#39;éducation en France : ce que coûte la scolarité d&#39;un élève en 2025</a></h3>
-  <p>Selon la DEPP, la France consacre environ 6,7 % de son produit intérieur brut à l&#39;éducation en 2025, soit près de 200 milliards d&#39;euros. L&#39;État finance 55 % de cette dépense, les collectivités territoriales 23 % et les…</p>
-  <p class="meta">Mis à jour le 21 octobre 2026</p>
-</article>
-<article class="card card-organisation">
-<div class="card-art" aria-hidden="true"><span class="blob blob-organisation"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<article class="card card-organisation" data-axes="organisation financement" data-levels="maternelle elementaire college lycee_general lycee_pro superieur tous">
+  <div class="card-head">
+<span class="blob blob-organisation" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <path d="M8 42V20l16-12 16 12v22z"/><path d="M19 42V30h10v12"/><path d="M8 42h32"/>
 </svg>
-</span></div>  <ul class="tags">
-<li class="tag tag-organisation"><a href="/sujets/theme/organisation/" title="Tous les sujets : Organisation scolaire">Organisation scolaire</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
+</span>  <ul class="tags">
+<li class="tag tag-organisation"><a href="/sujets/theme/organisation/" title="Tous les sujets : Organisation scolaire">Organisation scolaire</a></li><li class="tag tag-financement"><a href="/sujets/theme/financement/" title="Tous les sujets : Moyens et financement">Moyens et financement</a></li><li class="tag tag-level"><a href="/sujets/niveau/maternelle/" title="Tous les sujets : Maternelle">Maternelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/elementaire/" title="Tous les sujets : Élémentaire">Élémentaire</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-pro/" title="Tous les sujets : Voie professionnelle">Voie professionnelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/superieur/" title="Tous les sujets : Supérieur">Supérieur</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
 
-  <h3><a href="/sujets/58-aesh-les-deputes-votent-la-creation-d-un-corps-de-fonctionnaires-de-ca/">AESH : les députés votent la création d&#39;un corps de fonctionnaires de catégorie B</a></h3>
-  <p>Le 29 octobre 2026, l&#39;Assemblée nationale a adopté en première lecture une proposition de loi visant à créer un corps de fonctionnaires de catégorie B pour les accompagnants d&#39;élèves en situation de handicap (AESH). Le…</p>
-  <p class="meta">Mis à jour le 21 novembre 2026</p>
+  </div>
+  <h3><a href="/sujets/52-budget-2027-le-senat-alerte-sur-le-bati-scolaire-et-les-aides-aux-comm/">Budget 2027 : le Sénat alerte sur le bâti scolaire et les aides aux communes</a></h3>
+  <p>La commission de la culture du Sénat a rendu un avis favorable sur les crédits de l&#39;enseignement scolaire du projet de loi de finances 2027, selon la Banque des Territoires. Elle s&#39;inquiète toutefois de l&#39;état des…</p>
+  <p class="meta">Mis à jour le 4 décembre 2026</p>
 </article>
-<article class="card card-numerique">
-<div class="card-art" aria-hidden="true"><span class="blob blob-numerique"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<article class="card card-numerique" data-axes="numerique financement debat marche" data-levels="college lycee_general lycee_pro superieur tous">
+  <div class="card-head">
+<span class="blob blob-numerique" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <rect x="6" y="9" width="36" height="24" rx="3"/><path d="M17 41h14M24 33v8"/>
 </svg>
-</span></div>  <ul class="tags">
+</span>  <ul class="tags">
+<li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-financement"><a href="/sujets/theme/financement/" title="Tous les sujets : Moyens et financement">Moyens et financement</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-marche"><a href="/sujets/theme/marche/" title="Tous les sujets : Marchés et entreprises">Marchés et entreprises</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-pro/" title="Tous les sujets : Voie professionnelle">Voie professionnelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/superieur/" title="Tous les sujets : Supérieur">Supérieur</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
+
+  </div>
+  <h3><a href="/sujets/23-donnees-de-lyceens-en-paca-une-cyberattaque-visant-les-tablettes-scola/">Données de lycéens en Paca : une cyberattaque visant les tablettes scolaires est signalée</a></h3>
+  <p>Depuis le 1er décembre 2026, plusieurs articles de presse font état d&#39;un piratage touchant les tablettes distribuées par la Région Sud (Provence-Alpes-Côte d&#39;Azur) à des lycéens et à des enseignants, depuis 2019. Selon…</p>
+  <p class="meta">Mis à jour le 3 décembre 2026</p>
+</article>
+<article class="card card-numerique" data-axes="numerique marche" data-levels="tous">
+  <div class="card-head">
+<span class="blob blob-numerique" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<rect x="6" y="9" width="36" height="24" rx="3"/><path d="M17 41h14M24 33v8"/>
+</svg>
+</span>  <ul class="tags">
+<li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-marche"><a href="/sujets/theme/marche/" title="Tous les sujets : Marchés et entreprises">Marchés et entreprises</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
+
+  </div>
+  <h3><a href="/sujets/125-gar-de-nouvelles-ressources-avec-ia-et-un-controle-des-modeles-de-lang/">GAR : de nouvelles ressources avec IA et un contrôle des modèles de langage utilisés</a></h3>
+  <p>La délégation régionale académique au numérique éducatif (DRANE) de Provence-Alpes-Côte d&#39;Azur a présenté les ressources validées et mises en production dans le Gestionnaire d&#39;accès aux ressources (GAR) entre juin et…</p>
+  <p class="meta">Mis à jour le 4 novembre 2026</p>
+</article>
+<article class="card card-organisation" data-axes="organisation" data-levels="tous">
+  <div class="card-head">
+<span class="blob blob-organisation" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M8 42V20l16-12 16 12v22z"/><path d="M19 42V30h10v12"/><path d="M8 42h32"/>
+</svg>
+</span>  <ul class="tags">
+<li class="tag tag-organisation"><a href="/sujets/theme/organisation/" title="Tous les sujets : Organisation scolaire">Organisation scolaire</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
+
+  </div>
+  <h3><a href="/sujets/140-concours-enseignants-2027-inscriptions-prolongees-et-futur-recrutement/">Concours enseignants 2027 : inscriptions prolongées et futur recrutement à bac+3</a></h3>
+  <p>Les inscriptions aux concours enseignants de la session 2027 ont été prolongées jusqu&#39;au 2 décembre 2026, alors que la date de clôture initiale était fixée au 25 novembre. Cette information a été rapportée le 24…</p>
+  <p class="meta">Mis à jour le 24 novembre 2026</p>
+</article>
+<article class="card card-numerique" data-axes="numerique marche" data-levels="elementaire college lycee_general lycee_pro tous">
+  <div class="card-head">
+<span class="blob blob-numerique" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<rect x="6" y="9" width="36" height="24" rx="3"/><path d="M17 41h14M24 33v8"/>
+</svg>
+</span>  <ul class="tags">
+<li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-marche"><a href="/sujets/theme/marche/" title="Tous les sujets : Marchés et entreprises">Marchés et entreprises</a></li><li class="tag tag-level"><a href="/sujets/niveau/elementaire/" title="Tous les sujets : Élémentaire">Élémentaire</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-pro/" title="Tous les sujets : Voie professionnelle">Voie professionnelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
+
+  </div>
+  <h3><a href="/sujets/127-communs-numeriques-educatifs-applications-libres-de-maths-et-rencontre/">Communs numériques éducatifs : applications libres de maths et rencontres autour de la Forge</a></h3>
+  <p>Du 24 au 26 juin 2026, les Forgéales ont réuni en visioconférence une trentaine d&#39;interventions consacrées à la Forge des communs numériques et au libre éducatif, avec un accent sur la création de ressources et des…</p>
+  <p class="meta">Mis à jour le 30 octobre 2026</p>
+</article>
+<article class="card card-numerique" data-axes="numerique debat" data-levels="tous">
+  <div class="card-head">
+<span class="blob blob-numerique" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<rect x="6" y="9" width="36" height="24" rx="3"/><path d="M17 41h14M24 33v8"/>
+</svg>
+</span>  <ul class="tags">
 <li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
 
+  </div>
   <h3><a href="/sujets/56-education-aux-medias-le-snalc-reagit-au-rapport-du-clemi/">Éducation aux médias : le SNALC réagit au rapport du CLEMI</a></h3>
   <p>Le syndicat SNALC a commenté, le 21 novembre 2026, le rapport du CLEMI sur l&#39;éducation aux médias et à l&#39;information (EMI). Ce rapport présente cette éducation comme un enjeu démocratique, dans un contexte marqué par…</p>
   <p class="meta">Mis à jour le 21 novembre 2026</p>
 </article>
-<article class="card card-debat">
-<div class="card-art" aria-hidden="true"><span class="blob blob-debat"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<article class="card card-debat" data-axes="debat" data-levels="tous">
+  <div class="card-head">
+<span class="blob blob-debat" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <path d="M8 10h32v20H22l-9 8v-8H8z"/>
 </svg>
-</span></div>  <ul class="tags">
+</span>  <ul class="tags">
 <li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
 
+  </div>
   <h3><a href="/sujets/49-psychologues-de-l-education-nationale-journee-de-mobilisation-le-28-ja/">Psychologues de l&#39;Éducation nationale : journée de mobilisation le 28 janvier à Paris</a></h3>
   <p>Des syndicats et des associations appellent ensemble à une journée de mobilisation le jeudi 28 janvier 2027. Cette action rassemble des organisations syndicales et associatives autour de la situation des psychologues…</p>
   <p class="meta">Mis à jour le 2 décembre 2026</p>
 </article>
-<article class="card card-numerique">
-<div class="card-art" aria-hidden="true"><span class="blob blob-numerique"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<article class="card card-numerique" data-axes="numerique debat" data-levels="tous">
+  <div class="card-head">
+<span class="blob blob-numerique" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <rect x="6" y="9" width="36" height="24" rx="3"/><path d="M17 41h14M24 33v8"/>
 </svg>
-</span></div>  <ul class="tags">
+</span>  <ul class="tags">
 <li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
 
+  </div>
   <h3><a href="/sujets/44-ecrans-et-ia-a-l-ecole-l-enseignement-catholique-ouvre-le-debat-sur-l/">Écrans et IA à l&#39;école : l&#39;enseignement catholique ouvre le débat sur l&#39;équilibre</a></h3>
   <p>Le Secrétariat général de l&#39;enseignement catholique (Sgec) a publié début décembre 2026 un ensemble de brèves sur le numérique éducatif. Il y évoque un rapport parlementaire qui critique un réseau social. Il rappelle…</p>
   <p class="meta">Mis à jour le 4 décembre 2026</p>
 </article>
-<article class="card card-pedagogie">
-<div class="card-art" aria-hidden="true"><span class="blob blob-pedagogie"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<article class="card card-pedagogie" data-axes="pedagogie organisation" data-levels="tous">
+  <div class="card-head">
+<span class="blob blob-pedagogie" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <path d="M24 6a12 12 0 0 0-7 21.7V32h14v-4.3A12 12 0 0 0 24 6z"/><path d="M18 38h12M20 43h8"/>
 </svg>
-</span></div>  <ul class="tags">
+</span>  <ul class="tags">
 <li class="tag tag-pedagogie"><a href="/sujets/theme/pedagogie/" title="Tous les sujets : Pédagogie et recherche">Pédagogie et recherche</a></li><li class="tag tag-organisation"><a href="/sujets/theme/organisation/" title="Tous les sujets : Organisation scolaire">Organisation scolaire</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
 
+  </div>
   <h3><a href="/sujets/46-handicap-a-l-ecole-l-enseignement-catholique-precise-financement-aesh/">Handicap à l&#39;école : l&#39;Enseignement catholique précise financement, AESH et formation</a></h3>
   <p>Le Secrétariat général de l&#39;Enseignement catholique a publié, le 4 décembre 2026, une page consacrée à l&#39;accompagnement du handicap dans ses établissements. Elle aborde le financement des Pôles d&#39;appui à la…</p>
   <p class="meta">Mis à jour le 4 décembre 2026</p>
 </article>
-<article class="card card-programmes">
-<div class="card-art" aria-hidden="true"><span class="blob blob-programmes"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M6 12c6-3 12-3 18 1 6-4 12-4 18-1v24c-6-3-12-3-18 1-6-4-12-4-18-1z"/><path d="M24 13v24"/>
-</svg>
-</span></div>  <ul class="tags">
-<li class="tag tag-programmes"><a href="/sujets/theme/programmes/" title="Tous les sujets : Programmes et examens">Programmes et examens</a></li><li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/superieur/" title="Tous les sujets : Supérieur">Supérieur</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
-
-  <h3><a href="/sujets/45-litteratie-en-ia-des-eleves-la-chine-se-dote-d-un-cadre-une-resolution/">Littératie en IA des élèves : la Chine se dote d&#39;un cadre, une résolution internationale portée par la CNIL</a></h3>
-  <p>Fin novembre et début décembre 2026, plusieurs articles de presse ont indiqué que la Chine publie un cadre national de littératie en intelligence artificielle pour les élèves. Il serait accompagné de 12 critères pour…</p>
-  <p class="meta">Mis à jour le 2 décembre 2026</p>
-</article>
-<article class="card card-programmes">
-<div class="card-art" aria-hidden="true"><span class="blob blob-programmes"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M6 12c6-3 12-3 18 1 6-4 12-4 18-1v24c-6-3-12-3-18 1-6-4-12-4-18-1z"/><path d="M24 13v24"/>
-</svg>
-</span></div>  <ul class="tags">
-<li class="tag tag-programmes"><a href="/sujets/theme/programmes/" title="Tous les sujets : Programmes et examens">Programmes et examens</a></li><li class="tag tag-pedagogie"><a href="/sujets/theme/pedagogie/" title="Tous les sujets : Pédagogie et recherche">Pédagogie et recherche</a></li><li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-financement"><a href="/sujets/theme/financement/" title="Tous les sujets : Moyens et financement">Moyens et financement</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-pro/" title="Tous les sujets : Voie professionnelle">Voie professionnelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
-
-  <h3><a href="/sujets/31-ia-a-l-ecole-former-eleves-et-personnels-avant-d-equiper-selon-des-act/">IA à l&#39;école : former élèves et personnels avant d&#39;équiper, selon des acteurs éducatifs</a></h3>
-  <p>Des acteurs de l&#39;enseignement supérieur et du second degré estiment que l&#39;équipement en matériel passe après la formation des élèves et des personnels à l&#39;intelligence artificielle. Ils demandent des précisions sur le…</p>
-  <p class="meta">Mis à jour le 2 décembre 2026</p>
-</article>
-<article class="card card-programmes">
-<div class="card-art" aria-hidden="true"><span class="blob blob-programmes"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M6 12c6-3 12-3 18 1 6-4 12-4 18-1v24c-6-3-12-3-18 1-6-4-12-4-18-1z"/><path d="M24 13v24"/>
-</svg>
-</span></div>  <ul class="tags">
-<li class="tag tag-programmes"><a href="/sujets/theme/programmes/" title="Tous les sujets : Programmes et examens">Programmes et examens</a></li><li class="tag tag-organisation"><a href="/sujets/theme/organisation/" title="Tous les sujets : Organisation scolaire">Organisation scolaire</a></li><li class="tag tag-financement"><a href="/sujets/theme/financement/" title="Tous les sujets : Moyens et financement">Moyens et financement</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-pro/" title="Tous les sujets : Voie professionnelle">Voie professionnelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/superieur/" title="Tous les sujets : Supérieur">Supérieur</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
-
-  <h3><a href="/sujets/1-mobilisation-lyceenne-blocus-sanctions-et-inquietudes-des-familles-dep/">Mobilisation lycéenne : blocus, sanctions et inquiétudes des familles depuis la rentrée</a></h3>
-  <p>Depuis plusieurs semaines, des lycées sont bloqués ou perturbés par un mouvement lycéen, notamment à Paris et à Marseille, où certains cours sont passés en distanciel. Le 1er décembre, une intervention policière devant…</p>
-  <p class="meta">Mis à jour le 4 décembre 2026</p>
-</article>
-<article class="card card-organisation">
-<div class="card-art" aria-hidden="true"><span class="blob blob-organisation"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M8 42V20l16-12 16 12v22z"/><path d="M19 42V30h10v12"/><path d="M8 42h32"/>
-</svg>
-</span></div>  <ul class="tags">
-<li class="tag tag-organisation"><a href="/sujets/theme/organisation/" title="Tous les sujets : Organisation scolaire">Organisation scolaire</a></li><li class="tag tag-financement"><a href="/sujets/theme/financement/" title="Tous les sujets : Moyens et financement">Moyens et financement</a></li><li class="tag tag-level"><a href="/sujets/niveau/maternelle/" title="Tous les sujets : Maternelle">Maternelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/elementaire/" title="Tous les sujets : Élémentaire">Élémentaire</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
-
-  <h3><a href="/sujets/85-baisse-des-effectifs-des-fermetures-de-classes-et-d-ecoles-inquietent/">Baisse des effectifs : des fermetures de classes et d&#39;écoles inquiètent les familles</a></h3>
-  <p>Selon les projections de la DEPP, les écoles publiques et privées sous contrat pourraient perdre 1,676 million d&#39;élèves entre 2025 et 2035, dont 161 000 dès la rentrée 2026. Dans ce contexte, des fermetures de classes…</p>
-  <p class="meta">Mis à jour le 4 décembre 2026</p>
-</article>
-<article class="card card-programmes">
-<div class="card-art" aria-hidden="true"><span class="blob blob-programmes"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M6 12c6-3 12-3 18 1 6-4 12-4 18-1v24c-6-3-12-3-18 1-6-4-12-4-18-1z"/><path d="M24 13v24"/>
-</svg>
-</span></div>  <ul class="tags">
-<li class="tag tag-programmes"><a href="/sujets/theme/programmes/" title="Tous les sujets : Programmes et examens">Programmes et examens</a></li><li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
-
-  <h3><a href="/sujets/134-ia-generative-et-mineurs-une-commission-recommande-une-education-a-l-i/">IA générative et mineurs : une commission recommande une éducation à l&#39;IA dès le primaire</a></h3>
-  <p>La commission « IA générative et vulnérabilités » du CIANum a formulé des recommandations sur l&#39;usage de l&#39;intelligence artificielle générative par les mineurs. Elle propose une éducation à l&#39;IA pour tous les élèves,…</p>
-  <p class="meta">Mis à jour le 12 novembre 2026</p>
-</article>
-<article class="card card-programmes">
-<div class="card-art" aria-hidden="true"><span class="blob blob-programmes"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M6 12c6-3 12-3 18 1 6-4 12-4 18-1v24c-6-3-12-3-18 1-6-4-12-4-18-1z"/><path d="M24 13v24"/>
-</svg>
-</span></div>  <ul class="tags">
-<li class="tag tag-programmes"><a href="/sujets/theme/programmes/" title="Tous les sujets : Programmes et examens">Programmes et examens</a></li><li class="tag tag-pedagogie"><a href="/sujets/theme/pedagogie/" title="Tous les sujets : Pédagogie et recherche">Pédagogie et recherche</a></li><li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-pro/" title="Tous les sujets : Voie professionnelle">Voie professionnelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
-
-  <h3><a href="/sujets/126-ia-parcours-obligatoires-des-la-4e-et-certification-des-competences-nu/">IA : parcours obligatoires dès la 4e et certification des compétences numériques en 2026-2027</a></h3>
-  <p>Pour l&#39;année 2026-2027, la plateforme publique d&#39;évaluation des compétences numériques propose des parcours consacrés à l&#39;intelligence artificielle. Ils sont obligatoires en 4e, en 2de et en 1re année de CAP. Chaque…</p>
-  <p class="meta">Mis à jour le 3 décembre 2026</p>
-</article>
-<article class="card card-numerique">
-<div class="card-art" aria-hidden="true"><span class="blob blob-numerique"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<rect x="6" y="9" width="36" height="24" rx="3"/><path d="M17 41h14M24 33v8"/>
-</svg>
-</span></div>  <ul class="tags">
-<li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-financement"><a href="/sujets/theme/financement/" title="Tous les sujets : Moyens et financement">Moyens et financement</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
-
-  <h3><a href="/sujets/124-edu-up-l-etat-soutient-chaque-annee-une-quinzaine-de-ressources-numeri/">Édu-Up : l&#39;État soutient chaque année une quinzaine de ressources numériques pour l&#39;École</a></h3>
-  <p>Le dispositif Édu-Up, porté par la direction du numérique pour l&#39;éducation (DNE), finance et accompagne la création de ressources numériques destinées à l&#39;École. Chaque année, environ 15 projets sont soutenus, à…</p>
-  <p class="meta">Mis à jour le 4 novembre 2026</p>
-</article>
-<article class="card card-pedagogie">
-<div class="card-art" aria-hidden="true"><span class="blob blob-pedagogie"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<article class="card card-pedagogie" data-axes="pedagogie numerique" data-levels="tous">
+  <div class="card-head">
+<span class="blob blob-pedagogie" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <path d="M24 6a12 12 0 0 0-7 21.7V32h14v-4.3A12 12 0 0 0 24 6z"/><path d="M18 38h12M20 43h8"/>
 </svg>
-</span></div>  <ul class="tags">
+</span>  <ul class="tags">
 <li class="tag tag-pedagogie"><a href="/sujets/theme/pedagogie/" title="Tous les sujets : Pédagogie et recherche">Pédagogie et recherche</a></li><li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
 
+  </div>
   <h3><a href="/sujets/15-ia-generative-preparer-ses-cours-avec-un-outil-d-ia-mais-toujours-veri/">IA générative : préparer ses cours avec un outil d&#39;IA, mais toujours vérifier</a></h3>
   <p>Un média spécialisé dans le numérique éducatif a remis en ligne un entretien datant de 2023 avec un enseignant sur l&#39;usage de l&#39;intelligence artificielle générative dans la préparation de la classe. Celui-ci explique…</p>
   <p class="meta">Mis à jour le 20 novembre 2026</p>
 </article>
-<article class="card card-programmes">
-<div class="card-art" aria-hidden="true"><span class="blob blob-programmes"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<article class="card card-programmes" data-axes="programmes numerique" data-levels="lycee_general superieur tous">
+  <div class="card-head">
+<span class="blob blob-programmes" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <path d="M6 12c6-3 12-3 18 1 6-4 12-4 18-1v24c-6-3-12-3-18 1-6-4-12-4-18-1z"/><path d="M24 13v24"/>
 </svg>
-</span></div>  <ul class="tags">
+</span>  <ul class="tags">
+<li class="tag tag-programmes"><a href="/sujets/theme/programmes/" title="Tous les sujets : Programmes et examens">Programmes et examens</a></li><li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/superieur/" title="Tous les sujets : Supérieur">Supérieur</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
+
+  </div>
+  <h3><a href="/sujets/45-litteratie-en-ia-des-eleves-la-chine-se-dote-d-un-cadre-une-resolution/">Littératie en IA des élèves : la Chine se dote d&#39;un cadre, une résolution internationale portée par la CNIL</a></h3>
+  <p>Fin novembre et début décembre 2026, plusieurs articles de presse ont indiqué que la Chine publie un cadre national de littératie en intelligence artificielle pour les élèves. Il serait accompagné de 12 critères pour…</p>
+  <p class="meta">Mis à jour le 2 décembre 2026</p>
+</article>
+<article class="card card-programmes" data-axes="programmes pedagogie numerique financement debat" data-levels="lycee_general lycee_pro tous">
+  <div class="card-head">
+<span class="blob blob-programmes" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M6 12c6-3 12-3 18 1 6-4 12-4 18-1v24c-6-3-12-3-18 1-6-4-12-4-18-1z"/><path d="M24 13v24"/>
+</svg>
+</span>  <ul class="tags">
+<li class="tag tag-programmes"><a href="/sujets/theme/programmes/" title="Tous les sujets : Programmes et examens">Programmes et examens</a></li><li class="tag tag-pedagogie"><a href="/sujets/theme/pedagogie/" title="Tous les sujets : Pédagogie et recherche">Pédagogie et recherche</a></li><li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-financement"><a href="/sujets/theme/financement/" title="Tous les sujets : Moyens et financement">Moyens et financement</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-pro/" title="Tous les sujets : Voie professionnelle">Voie professionnelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
+
+  </div>
+  <h3><a href="/sujets/31-ia-a-l-ecole-former-eleves-et-personnels-avant-d-equiper-selon-des-act/">IA à l&#39;école : former élèves et personnels avant d&#39;équiper, selon des acteurs éducatifs</a></h3>
+  <p>Des acteurs de l&#39;enseignement supérieur et du second degré estiment que l&#39;équipement en matériel passe après la formation des élèves et des personnels à l&#39;intelligence artificielle. Ils demandent des précisions sur le…</p>
+  <p class="meta">Mis à jour le 2 décembre 2026</p>
+</article>
+<article class="card card-programmes" data-axes="programmes numerique debat" data-levels="tous">
+  <div class="card-head">
+<span class="blob blob-programmes" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M6 12c6-3 12-3 18 1 6-4 12-4 18-1v24c-6-3-12-3-18 1-6-4-12-4-18-1z"/><path d="M24 13v24"/>
+</svg>
+</span>  <ul class="tags">
+<li class="tag tag-programmes"><a href="/sujets/theme/programmes/" title="Tous les sujets : Programmes et examens">Programmes et examens</a></li><li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
+
+  </div>
+  <h3><a href="/sujets/134-ia-generative-et-mineurs-une-commission-recommande-une-education-a-l-i/">IA générative et mineurs : une commission recommande une éducation à l&#39;IA dès le primaire</a></h3>
+  <p>La commission « IA générative et vulnérabilités » du CIANum a formulé des recommandations sur l&#39;usage de l&#39;intelligence artificielle générative par les mineurs. Elle propose une éducation à l&#39;IA pour tous les élèves,…</p>
+  <p class="meta">Mis à jour le 12 novembre 2026</p>
+</article>
+<article class="card card-programmes" data-axes="programmes pedagogie numerique" data-levels="college lycee_general lycee_pro tous">
+  <div class="card-head">
+<span class="blob blob-programmes" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M6 12c6-3 12-3 18 1 6-4 12-4 18-1v24c-6-3-12-3-18 1-6-4-12-4-18-1z"/><path d="M24 13v24"/>
+</svg>
+</span>  <ul class="tags">
+<li class="tag tag-programmes"><a href="/sujets/theme/programmes/" title="Tous les sujets : Programmes et examens">Programmes et examens</a></li><li class="tag tag-pedagogie"><a href="/sujets/theme/pedagogie/" title="Tous les sujets : Pédagogie et recherche">Pédagogie et recherche</a></li><li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-pro/" title="Tous les sujets : Voie professionnelle">Voie professionnelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
+
+  </div>
+  <h3><a href="/sujets/126-ia-parcours-obligatoires-des-la-4e-et-certification-des-competences-nu/">IA : parcours obligatoires dès la 4e et certification des compétences numériques en 2026-2027</a></h3>
+  <p>Pour l&#39;année 2026-2027, la plateforme publique d&#39;évaluation des compétences numériques propose des parcours consacrés à l&#39;intelligence artificielle. Ils sont obligatoires en 4e, en 2de et en 1re année de CAP. Chaque…</p>
+  <p class="meta">Mis à jour le 3 décembre 2026</p>
+</article>
+<article class="card card-numerique" data-axes="numerique financement" data-levels="tous">
+  <div class="card-head">
+<span class="blob blob-numerique" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<rect x="6" y="9" width="36" height="24" rx="3"/><path d="M17 41h14M24 33v8"/>
+</svg>
+</span>  <ul class="tags">
+<li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-financement"><a href="/sujets/theme/financement/" title="Tous les sujets : Moyens et financement">Moyens et financement</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
+
+  </div>
+  <h3><a href="/sujets/124-edu-up-l-etat-soutient-chaque-annee-une-quinzaine-de-ressources-numeri/">Édu-Up : l&#39;État soutient chaque année une quinzaine de ressources numériques pour l&#39;École</a></h3>
+  <p>Le dispositif Édu-Up, porté par la direction du numérique pour l&#39;éducation (DNE), finance et accompagne la création de ressources numériques destinées à l&#39;École. Chaque année, environ 15 projets sont soutenus, à…</p>
+  <p class="meta">Mis à jour le 4 novembre 2026</p>
+</article>
+<article class="card card-programmes" data-axes="programmes organisation numerique debat" data-levels="tous">
+  <div class="card-head">
+<span class="blob blob-programmes" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M6 12c6-3 12-3 18 1 6-4 12-4 18-1v24c-6-3-12-3-18 1-6-4-12-4-18-1z"/><path d="M24 13v24"/>
+</svg>
+</span>  <ul class="tags">
 <li class="tag tag-programmes"><a href="/sujets/theme/programmes/" title="Tous les sujets : Programmes et examens">Programmes et examens</a></li><li class="tag tag-organisation"><a href="/sujets/theme/organisation/" title="Tous les sujets : Organisation scolaire">Organisation scolaire</a></li><li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
 
+  </div>
   <h3><a href="/sujets/53-numerique-a-l-ecole-quatre-textes-officiels-parus-au-journal-officiel/">Numérique à l&#39;école : quatre textes officiels parus au Journal officiel en 2026</a></h3>
   <p>Un index publié le 3 décembre 2026 par le syndicat des personnels de direction SNPDEN-Unsa recense les textes parus au Journal officiel de septembre à décembre 2026. Quatre concernent le numérique et l&#39;éducation. Un…</p>
   <p class="meta">Mis à jour le 3 décembre 2026</p>
 </article>
-<article class="card card-organisation">
-<div class="card-art" aria-hidden="true"><span class="blob blob-organisation"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<article class="card card-organisation" data-axes="organisation numerique financement" data-levels="tous">
+  <div class="card-head">
+<span class="blob blob-organisation" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <path d="M8 42V20l16-12 16 12v22z"/><path d="M19 42V30h10v12"/><path d="M8 42h32"/>
 </svg>
-</span></div>  <ul class="tags">
+</span>  <ul class="tags">
 <li class="tag tag-organisation"><a href="/sujets/theme/organisation/" title="Tous les sujets : Organisation scolaire">Organisation scolaire</a></li><li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-financement"><a href="/sujets/theme/financement/" title="Tous les sujets : Moyens et financement">Moyens et financement</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
 
+  </div>
   <h3><a href="/sujets/16-tiers-lieux-educatifs-et-laboratoires-numeriques-des-projets-en-lorrai/">Tiers-lieux éducatifs et laboratoires numériques : des projets en Lorraine</a></h3>
   <p>Dans les Vosges, le dispositif Territoires numériques éducatifs, soutenu par France 2030, met en place des laboratoires numériques. Il propose aussi des ateliers destinés aux parents pour les accompagner sur les usages…</p>
   <p class="meta">Mis à jour le 30 novembre 2026</p>
 </article>
-<article class="card card-pedagogie">
-<div class="card-art" aria-hidden="true"><span class="blob blob-pedagogie"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<article class="card card-pedagogie" data-axes="pedagogie numerique" data-levels="tous">
+  <div class="card-head">
+<span class="blob blob-pedagogie" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <path d="M24 6a12 12 0 0 0-7 21.7V32h14v-4.3A12 12 0 0 0 24 6z"/><path d="M18 38h12M20 43h8"/>
 </svg>
-</span></div>  <ul class="tags">
+</span>  <ul class="tags">
 <li class="tag tag-pedagogie"><a href="/sujets/theme/pedagogie/" title="Tous les sujets : Pédagogie et recherche">Pédagogie et recherche</a></li><li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
 
+  </div>
   <h3><a href="/sujets/129-des-cafes-numeriques-en-ligne-pour-accompagner-les-eleves-a-besoins-ed/">Des cafés numériques en ligne pour accompagner les élèves à besoins éducatifs particuliers</a></h3>
   <p>La délégation régionale académique au numérique éducatif (DRANE) de l&#39;académie de Nice et de la région Provence-Alpes-Côte d&#39;Azur organise des cafés numériques, en lien avec la MIRAEP. Ces rendez-vous se tiennent en…</p>
   <p class="meta">Mis à jour le 6 mai 2026</p>
 </article>
-<article class="card card-pedagogie">
-<div class="card-art" aria-hidden="true"><span class="blob blob-pedagogie"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<article class="card card-pedagogie" data-axes="pedagogie organisation debat" data-levels="tous">
+  <div class="card-head">
+<span class="blob blob-pedagogie" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <path d="M24 6a12 12 0 0 0-7 21.7V32h14v-4.3A12 12 0 0 0 24 6z"/><path d="M18 38h12M20 43h8"/>
 </svg>
-</span></div>  <ul class="tags">
+</span>  <ul class="tags">
 <li class="tag tag-pedagogie"><a href="/sujets/theme/pedagogie/" title="Tous les sujets : Pédagogie et recherche">Pédagogie et recherche</a></li><li class="tag tag-organisation"><a href="/sujets/theme/organisation/" title="Tous les sujets : Organisation scolaire">Organisation scolaire</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
 
+  </div>
   <h3><a href="/sujets/110-ecole-2040-quelle-formation-pour-les-futurs-enseignants/">École 2040 : quelle formation pour les futurs enseignants ?</a></h3>
   <p>Le 25 mars 2026, un webinaire organisé avec le Réseau des Inspé a réuni des intervenants pour réfléchir à l&#39;école de 2040 et à la formation des enseignants. Selon les chiffres cités, les effectifs du primaire…</p>
   <p class="meta">Mis à jour le 2 avril 2026</p>
 </article>
-<article class="card card-pedagogie">
-<div class="card-art" aria-hidden="true"><span class="blob blob-pedagogie"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<article class="card card-debat" data-axes="debat" data-levels="tous">
+  <div class="card-head">
+<span class="blob blob-debat" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M8 10h32v20H22l-9 8v-8H8z"/>
+</svg>
+</span>  <ul class="tags">
+<li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
+
+  </div>
+  <h3><a href="/sujets/90-frais-professionnels-des-personnels-le-se-unsa-lance-une-enquete-natio/">Frais professionnels des personnels : le SE-Unsa lance une enquête nationale</a></h3>
+  <p>Le SE-Unsa a lancé une enquête auprès des personnels de l&#39;éducation pour chiffrer les frais professionnels qu&#39;ils paient eux-mêmes. Sont concernés le matériel de classe, les impressions, le téléphone, l&#39;équipement…</p>
+  <p class="meta">Mis à jour le 4 décembre 2026</p>
+</article>
+<article class="card card-pedagogie" data-axes="pedagogie numerique" data-levels="college lycee_general lycee_pro tous">
+  <div class="card-head">
+<span class="blob blob-pedagogie" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <path d="M24 6a12 12 0 0 0-7 21.7V32h14v-4.3A12 12 0 0 0 24 6z"/><path d="M18 38h12M20 43h8"/>
 </svg>
-</span></div>  <ul class="tags">
-<li class="tag tag-pedagogie"><a href="/sujets/theme/pedagogie/" title="Tous les sujets : Pédagogie et recherche">Pédagogie et recherche</a></li><li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
+</span>  <ul class="tags">
+<li class="tag tag-pedagogie"><a href="/sujets/theme/pedagogie/" title="Tous les sujets : Pédagogie et recherche">Pédagogie et recherche</a></li><li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-pro/" title="Tous les sujets : Voie professionnelle">Voie professionnelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
 
-  <h3><a href="/sujets/100-ia-generative-recentrer-l-enseignement-sur-le-raisonnement-et-les-fond/">IA générative : recentrer l&#39;enseignement sur le raisonnement et les fondamentaux</a></h3>
-  <p>Selon un ingénieur pédagogique d&#39;un établissement d&#39;enseignement supérieur, cité par la presse spécialisée début septembre 2026, l&#39;IA générative sait désormais réaliser seule de nombreuses tâches intellectuelles…</p>
-  <p class="meta">Mis à jour le 4 septembre 2026</p>
-</article>
-<article class="card card-programmes">
-<div class="card-art" aria-hidden="true"><span class="blob blob-programmes"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M6 12c6-3 12-3 18 1 6-4 12-4 18-1v24c-6-3-12-3-18 1-6-4-12-4-18-1z"/><path d="M24 13v24"/>
-</svg>
-</span></div>  <ul class="tags">
-<li class="tag tag-programmes"><a href="/sujets/theme/programmes/" title="Tous les sujets : Programmes et examens">Programmes et examens</a></li><li class="tag tag-organisation"><a href="/sujets/theme/organisation/" title="Tous les sujets : Organisation scolaire">Organisation scolaire</a></li><li class="tag tag-financement"><a href="/sujets/theme/financement/" title="Tous les sujets : Moyens et financement">Moyens et financement</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-pro/" title="Tous les sujets : Voie professionnelle">Voie professionnelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
-
-  <h3><a href="/sujets/8-elections-professionnelles-et-greve-du-1er-decembre-les-personnels-de/">Élections professionnelles et grève du 1er décembre : les personnels de l&#39;Éducation mobilisés</a></h3>
-  <p>Du 3 au 10 décembre 2026, les personnels de l&#39;Éducation nationale et de l&#39;enseignement supérieur, y compris les maîtres du privé sous contrat, élisent leurs représentants pour quatre ans. Le vote se déroule uniquement…</p>
+  </div>
+  <h3><a href="/sujets/89-orientation-l-enseignement-catholique-deploie-la-plateforme-avenir-s-d/">Orientation : l&#39;enseignement catholique déploie la plateforme Avenir(s) de l&#39;Onisep</a></h3>
+  <p>Le Secrétariat général de l&#39;enseignement catholique indique travailler avec l&#39;Onisep au déploiement de la plateforme Avenir(s), destinée à accompagner les élèves dans leur orientation. Sa page consacrée au Pôle…</p>
   <p class="meta">Mis à jour le 4 décembre 2026</p>
 </article>
-<article class="card card-programmes">
-<div class="card-art" aria-hidden="true"><span class="blob blob-programmes"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M6 12c6-3 12-3 18 1 6-4 12-4 18-1v24c-6-3-12-3-18 1-6-4-12-4-18-1z"/><path d="M24 13v24"/>
+<article class="card card-debat" data-axes="debat" data-levels="tous">
+  <div class="card-head">
+<span class="blob blob-debat" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M8 10h32v20H22l-9 8v-8H8z"/>
 </svg>
-</span></div>  <ul class="tags">
-<li class="tag tag-programmes"><a href="/sujets/theme/programmes/" title="Tous les sujets : Programmes et examens">Programmes et examens</a></li><li class="tag tag-pedagogie"><a href="/sujets/theme/pedagogie/" title="Tous les sujets : Pédagogie et recherche">Pédagogie et recherche</a></li><li class="tag tag-organisation"><a href="/sujets/theme/organisation/" title="Tous les sujets : Organisation scolaire">Organisation scolaire</a></li><li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/elementaire/" title="Tous les sujets : Élémentaire">Élémentaire</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-pro/" title="Tous les sujets : Voie professionnelle">Voie professionnelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
+</span>  <ul class="tags">
+<li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
 
-  <h3><a href="/sujets/55-violences-sexistes-et-sexuelles-des-questionnaires-papier-pour-les-ele/">Violences sexistes et sexuelles : des questionnaires papier pour les élèves dès 2026-2027</a></h3>
-  <p>Un décret et un guide ministériel prévoient la passation de questionnaires destinés aux élèves pour repérer les violences, notamment sexistes et sexuelles. Selon le Sgen-CFDT, la passation se fait sur papier, en binôme…</p>
+  </div>
+  <h3><a href="/sujets/88-sante-mentale-des-jeunes-prevention-co-education-et-formation-des-equi/">Santé mentale des jeunes : prévention, co-éducation et formation des équipes éducatives</a></h3>
+  <p>Le 19 novembre, l&#39;Apel a organisé un petit-déjeuner au Sénat consacré au mal-être des jeunes. Les échanges ont insisté sur la co-éducation, c&#39;est-à-dire la coopération entre familles et équipes éducatives, ainsi que…</p>
   <p class="meta">Mis à jour le 4 décembre 2026</p>
 </article>
-<article class="card card-organisation">
-<div class="card-art" aria-hidden="true"><span class="blob blob-organisation"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<article class="card card-pedagogie" data-axes="pedagogie numerique debat" data-levels="elementaire college lycee_general lycee_pro tous">
+  <div class="card-head">
+<span class="blob blob-pedagogie" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M24 6a12 12 0 0 0-7 21.7V32h14v-4.3A12 12 0 0 0 24 6z"/><path d="M18 38h12M20 43h8"/>
+</svg>
+</span>  <ul class="tags">
+<li class="tag tag-pedagogie"><a href="/sujets/theme/pedagogie/" title="Tous les sujets : Pédagogie et recherche">Pédagogie et recherche</a></li><li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/elementaire/" title="Tous les sujets : Élémentaire">Élémentaire</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-pro/" title="Tous les sujets : Voie professionnelle">Voie professionnelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
+
+  </div>
+  <h3><a href="/sujets/2-vie-privee-des-adolescents-eduquer-plutot-qu-interdire-selon-une-reche/">Vie privée des adolescents : éduquer plutôt qu&#39;interdire, selon une recherche</a></h3>
+  <p>Un ouvrage dirigé par Sophie Jehel, publié en 2026 aux Presses de l&#39;enssib, présente les résultats du projet de recherche Adoprivacy consacré à la vie privée des adolescents. Ses auteurs défendent une éducation à la…</p>
+  <p class="meta">Mis à jour le 4 décembre 2026</p>
+</article>
+<article class="card card-programmes" data-axes="programmes financement debat" data-levels="tous">
+  <div class="card-head">
+<span class="blob blob-programmes" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M6 12c6-3 12-3 18 1 6-4 12-4 18-1v24c-6-3-12-3-18 1-6-4-12-4-18-1z"/><path d="M24 13v24"/>
+</svg>
+</span>  <ul class="tags">
+<li class="tag tag-programmes"><a href="/sujets/theme/programmes/" title="Tous les sujets : Programmes et examens">Programmes et examens</a></li><li class="tag tag-financement"><a href="/sujets/theme/financement/" title="Tous les sujets : Moyens et financement">Moyens et financement</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
+
+  </div>
+  <h3><a href="/sujets/37-presidentielle-2027-neuf-organisations-lancent-un-pacte-educatif-pour/">Présidentielle 2027 : neuf organisations lancent un pacte éducatif pour les candidats</a></h3>
+  <p>La Ligue de l&#39;enseignement et huit autres organisations ont lancé un pacte éducatif en vue de l&#39;élection présidentielle de 2027. Ce texte s&#39;organise autour de trois piliers : les droits des enfants, l&#39;école publique et…</p>
+  <p class="meta">Mis à jour le 4 décembre 2026</p>
+</article>
+<article class="card card-pedagogie" data-axes="pedagogie debat" data-levels="tous">
+  <div class="card-head">
+<span class="blob blob-pedagogie" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M24 6a12 12 0 0 0-7 21.7V32h14v-4.3A12 12 0 0 0 24 6z"/><path d="M18 38h12M20 43h8"/>
+</svg>
+</span>  <ul class="tags">
+<li class="tag tag-pedagogie"><a href="/sujets/theme/pedagogie/" title="Tous les sujets : Pédagogie et recherche">Pédagogie et recherche</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
+
+  </div>
+  <h3><a href="/sujets/71-decrochage-scolaire-des-auteurs-alertent-sur-un-ralentissement-des-pro/">Décrochage scolaire : des auteurs alertent sur un ralentissement des progrès depuis 2023</a></h3>
+  <p>Delahaye et Weixler font paraître en 2026 une nouvelle édition de leur ouvrage consacré au décrochage scolaire. Selon la lettre de l&#39;Observatoire des zones prioritaires du 1er décembre 2026, ils constatent que les…</p>
+  <p class="meta">Mis à jour le 1er décembre 2026</p>
+</article>
+<article class="card card-financement" data-axes="financement" data-levels="tous">
+  <div class="card-head">
+<span class="blob blob-financement" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<ellipse cx="24" cy="14" rx="14" ry="6"/><path d="M10 14v10c0 3.3 6.3 6 14 6s14-2.7 14-6V14"/><path d="M10 24v10c0 3.3 6.3 6 14 6s14-2.7 14-6V24"/>
+</svg>
+</span>  <ul class="tags">
+<li class="tag tag-financement"><a href="/sujets/theme/financement/" title="Tous les sujets : Moyens et financement">Moyens et financement</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
+
+  </div>
+  <h3><a href="/sujets/67-depense-d-education-en-france-ce-que-coute-la-scolarite-d-un-eleve-en/">Dépense d&#39;éducation en France : ce que coûte la scolarité d&#39;un élève en 2025</a></h3>
+  <p>Selon la DEPP, la France consacre environ 6,7 % de son produit intérieur brut à l&#39;éducation en 2025, soit près de 200 milliards d&#39;euros. L&#39;État finance 55 % de cette dépense, les collectivités territoriales 23 % et les…</p>
+  <p class="meta">Mis à jour le 21 octobre 2026</p>
+</article>
+<article class="card card-organisation" data-axes="organisation debat" data-levels="tous">
+  <div class="card-head">
+<span class="blob blob-organisation" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <path d="M8 42V20l16-12 16 12v22z"/><path d="M19 42V30h10v12"/><path d="M8 42h32"/>
 </svg>
-</span></div>  <ul class="tags">
-<li class="tag tag-organisation"><a href="/sujets/theme/organisation/" title="Tous les sujets : Organisation scolaire">Organisation scolaire</a></li><li class="tag tag-financement"><a href="/sujets/theme/financement/" title="Tous les sujets : Moyens et financement">Moyens et financement</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/elementaire/" title="Tous les sujets : Élémentaire">Élémentaire</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-pro/" title="Tous les sujets : Voie professionnelle">Voie professionnelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
+</span>  <ul class="tags">
+<li class="tag tag-organisation"><a href="/sujets/theme/organisation/" title="Tous les sujets : Organisation scolaire">Organisation scolaire</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
 
-  <h3><a href="/sujets/92-baisse-des-effectifs-la-cour-des-comptes-appelle-a-anticiper-le-choc-d/">La Cour des comptes appelle à anticiper la baisse des effectifs scolaires</a></h3>
-  <p>La Cour des comptes a publié début décembre 2026 une note consacrée à l&#39;enseignement scolaire, qui met en regard les dépenses et l&#39;évolution démographique. Les effectifs d&#39;élèves reculent fortement depuis dix ans, et…</p>
-  <p class="meta">Mis à jour le 4 décembre 2026</p>
+  </div>
+  <h3><a href="/sujets/58-aesh-les-deputes-votent-la-creation-d-un-corps-de-fonctionnaires-de-ca/">AESH : les députés votent la création d&#39;un corps de fonctionnaires de catégorie B</a></h3>
+  <p>Le 29 octobre 2026, l&#39;Assemblée nationale a adopté en première lecture une proposition de loi visant à créer un corps de fonctionnaires de catégorie B pour les accompagnants d&#39;élèves en situation de handicap (AESH). Le…</p>
+  <p class="meta">Mis à jour le 21 novembre 2026</p>
 </article>
-<article class="card card-pedagogie">
-<div class="card-art" aria-hidden="true"><span class="blob blob-pedagogie"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<article class="card card-pedagogie" data-axes="pedagogie numerique debat" data-levels="college lycee_general lycee_pro tous">
+  <div class="card-head">
+<span class="blob blob-pedagogie" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <path d="M24 6a12 12 0 0 0-7 21.7V32h14v-4.3A12 12 0 0 0 24 6z"/><path d="M18 38h12M20 43h8"/>
 </svg>
-</span></div>  <ul class="tags">
+</span>  <ul class="tags">
 <li class="tag tag-pedagogie"><a href="/sujets/theme/pedagogie/" title="Tous les sujets : Pédagogie et recherche">Pédagogie et recherche</a></li><li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-pro/" title="Tous les sujets : Voie professionnelle">Voie professionnelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
 
+  </div>
   <h3><a href="/sujets/61-ia-generative-plus-de-la-moitie-des-eleves-de-cinquieme-l-utilisent-ch/">IA générative : plus de la moitié des élèves de cinquième l&#39;utilisent chaque mois</a></h3>
   <p>Selon un article signé d&#39;un inspecteur de l&#39;éducation nationale et de l&#39;observatoire de l&#39;IA du Grand Est, plus de la moitié des élèves de cinquième utilisent l&#39;IA générative plusieurs fois par mois. Dans une enquête…</p>
   <p class="meta">Mis à jour le 3 décembre 2026</p>
