@@ -178,3 +178,6 @@ section h2 a.hl:hover { text-decoration: underline; }
   .chip { white-space: nowrap; }
   .search-form button { padding: 0 16px; }
 }
+/* Renvois vers les billets cités par « Sur le terrain » (nom du blog au survol). */
+.ref { font-size: .8em; vertical-align: super; line-height: 0; text-decoration: none; white-space: nowrap; }
+.refs .ref { vertical-align: baseline; font-size: inherit; }
