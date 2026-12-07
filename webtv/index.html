@@ -1,0 +1,739 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Web TV · Observatoire de l&#39;éducation</title>
+  <meta name="description" content="Les vidéos sur l'école repérées par l'observatoire : pratiques de classe, conférences, outils, annonces.">
+  <link rel="canonical" href="https://education.keven.fr/webtv/">
+  <meta property="og:site_name" content="Observatoire de l&#39;éducation">
+  <meta property="og:title" content="Web TV">
+  <meta property="og:description" content="Les vidéos sur l'école repérées par l'observatoire : pratiques de classe, conférences, outils, annonces.">
+  <meta property="og:url" content="https://education.keven.fr/webtv/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <link rel="alternate" type="application/rss+xml" title="Observatoire de l&#39;éducation" href="/flux.xml">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/static/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/static/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
+  <link rel="preload" href="/static/fonts/montserrat-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/fonts-vif.css">
+  <link rel="stylesheet" href="/static/vif.css">
+</head>
+<body class="theme-vif">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img class="logo" src="/static/logo.png" width="103" height="112" alt="">Observatoire de l&#39;éducation</a>
+    <nav aria-label="Navigation principale">
+      <a href="/sujets/">Sujets</a>
+      <a href="/tendances/">Tendances</a>
+      <a href="/webtv/" aria-current="page">Web TV</a>
+      <a href="/barometre/">Baromètre</a>
+<a href="/ressources/">Ressources</a>      <a href="/marches/">Marchés</a>
+      <a href="/entreprises/">Entreprises</a>
+      <a href="/solutions/">Solutions</a>
+      <a href="/agenda/">Agenda</a>
+      <a href="/methode/">Méthode</a>
+      <a class="nav-search" href="/recherche/" title="Rechercher"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><span class="sr-only">Rechercher</span></a>
+    </nav>
+  </div>
+</header>
+<main id="contenu" class="wrap">
+<div class="page-intro">
+<h1><span class="hl">Web TV</span></h1>
+<p class="lead">Les vidéos sur l'école repérées par l'observatoire, de la plus récente à la plus ancienne.</p>
+<p>Pratiques de classe, conférences, outils présentés aux enseignants, annonces officielles. Chaque vidéo renvoie à sa chaîne d'origine.</p>
+<p class="meta">Le lecteur de la plateforme ne se charge qu'au clic sur une vignette (YouTube en mode sans cookie publicitaire, PeerTube sans pistage). Avant, rien n'est demandé à ces sites.</p>
+</div>
+<nav class="toc" aria-label="Dans cette page"><a href="#videos">Vidéos</a><a href="#tendances">Tendances</a></nav>
+<section id="videos">
+<form class="search-form vsearch" role="search" onsubmit="return false">
+  <label class="sr-only" for="vq">Rechercher une vidéo</label>
+  <input id="vq" name="q" type="search" placeholder="Rechercher une vidéo, une chaîne, un outil…">
+</form>
+<div class="vfilters" id="vfiltres" hidden>
+  <label><span class="filter-label">Thème</span>
+    <select data-filter="theme"><option value="">Tous</option><option value="programmes">Programmes et examens (14)</option><option value="pedagogie">Pédagogie et recherche (33)</option><option value="organisation">Organisation scolaire (27)</option><option value="numerique">Numérique et IA (21)</option><option value="debat">Débat public (10)</option><option value="marche">Marchés et entreprises (1)</option></select>
+  </label>
+  <label><span class="filter-label">Niveau</span>
+    <select data-filter="niveau"><option value="">Tous</option><option value="maternelle">Maternelle (2)</option><option value="elementaire">Élémentaire (5)</option><option value="college">Collège (6)</option><option value="lycee_general">Lycée (6)</option><option value="lycee_pro">Voie professionnelle (2)</option><option value="superieur">Supérieur (3)</option><option value="tous">Tous niveaux (2)</option></select>
+  </label>
+  <label><span class="filter-label">Discipline</span>
+    <select data-filter="discipline"><option value="">Tous</option><option value="francais">Français (3)</option><option value="mathematiques">Mathématiques (2)</option><option value="histoire_geo_emc">Histoire-géographie et EMC (2)</option><option value="sciences">Sciences (2)</option><option value="technologie">Technologie (1)</option><option value="langues">Langues vivantes (3)</option><option value="arts">Arts (2)</option><option value="eps">EPS (2)</option><option value="orientation">Orientation (2)</option><option value="transversal">Toutes disciplines (12)</option></select>
+  </label>
+  <label><span class="filter-label">Format</span>
+    <select data-filter="format"><option value="">Tous</option><option value="tutoriel">Tutoriel (8)</option><option value="temoignage">Témoignage (3)</option><option value="conference">Conférence (11)</option><option value="debat">Débat (13)</option><option value="presentation_outil">Présentation d&#39;outil (9)</option><option value="institutionnel">Institutionnel (3)</option><option value="autre">Autre (13)</option></select>
+  </label>
+  <label><span class="filter-label">Public</span>
+    <select data-filter="public"><option value="">Tous</option><option value="enseignants">Enseignants (32)</option><option value="cadres">Cadres et formateurs (21)</option><option value="eleves">Élèves (2)</option><option value="grand_public">Grand public (5)</option></select>
+  </label>
+  <label><span class="filter-label">Origine</span>
+    <select data-filter="origine"><option value="">Tous</option><option value="chaine">Institutions et médias (53)</option><option value="terrain">Chaînes d&#39;enseignants (7)</option></select>
+  </label>
+  <label><span class="filter-label">Période</span>
+    <select data-filter="periode"><option value="">Toutes</option><option value="30j">30 derniers jours</option><option value="3m">3 derniers mois</option><option value="12m">12 derniers mois</option><option value="2026">2026</option><option value="2025">2025</option><option value="2021">2021</option></select>
+  </label>
+  <label><span class="filter-label">Tri</span>
+    <select data-filter="tri"><option value="">Plus récentes</option><option value="repere">Dernières repérées</option><option value="vues">Plus vues ce mois-ci</option></select>
+  </label>
+  <button type="button" class="chip" id="vreset">Tout effacer</button>
+</div>
+<p class="filter-status" aria-live="polite">60 vidéos retenues.</p>
+<div class="vcards" id="liste-videos"><article class="vcard" id="v-peertube-nS7xD7SW337zjTTqq14FPq">
+  <a class="vplay" href="https://media.fsfe.org/w/nS7xD7SW337zjTTqq14FPq" data-embed="https://media.fsfe.org/videos/embed/nS7xD7SW337zjTTqq14FPq?autoplay=1&amp;warningTitle=0" rel="noopener" aria-label="Lire la vidéo : https://media.fsfe.org/w/nS7xD7SW337zjTTqq14FPq">
+<span class="vnothumb" aria-hidden="true"></span>    <span class="vplay-icon" aria-hidden="true"></span>
+  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-numerique"><a href="/webtv/?theme=numerique">Numérique et IA</a></li><li class="tag tag-pedagogie"><a href="/webtv/?theme=pedagogie">Pédagogie et recherche</a></li>    </ul>
+    <h3><a href="https://media.fsfe.org/w/nS7xD7SW337zjTTqq14FPq" rel="noopener">https://media.fsfe.org/w/nS7xD7SW337zjTTqq14FPq</a></h3>
+    <p class="vsrc"><a href="https://media.fsfe.org/" rel="noopener">Mastodon, mot-dièse</a> · PeerTube · chaîne d'enseignant</p>
+<p>Intervention à une conférence sur la souveraineté numérique commençant en classe.</p>    <p class="meta">Conférence<br>Publiée le 7 décembre 2026</p>
+  </div>
+</article>
+<article class="vcard" id="v-youtube-PgeFxCK6Rw4">
+  <a class="vplay" href="https://www.youtube.com/watch?v=PgeFxCK6Rw4" data-embed="https://www.youtube-nocookie.com/embed/PgeFxCK6Rw4?autoplay=1&amp;rel=0" rel="noopener" aria-label="Lire la vidéo : Educatech : Audran Le Baron dresse le bilan et ouvre le chantier d&#39;une nouvelle stratégie pour 2027">
+<img src="/webtv/vignettes/youtube-PgeFxCK6Rw4.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-numerique"><a href="/webtv/?theme=numerique">Numérique et IA</a></li><li class="tag tag-programmes"><a href="/webtv/?theme=programmes">Programmes et examens</a></li>    </ul>
+    <h3><a href="https://www.youtube.com/watch?v=PgeFxCK6Rw4" rel="noopener">Educatech : Audran Le Baron dresse le bilan et ouvre le chantier d&#39;une nouvelle stratégie pour 2027</a></h3>
+    <p class="vsrc"><a href="https://www.youtube.com/channel/UCT63sNURd61F0r0J-fxysJw" rel="noopener">LUDOVIAMAGAZINE</a> · YouTube · chaîne d'enseignant</p>
+<p>Bilan de la stratégie numérique pour l&#39;éducation 2023-2027 et perspectives pour 2027 (gouvernance, compétences, interopérabilité, IA).</p>    <p class="meta">Institutionnel<br>Publiée le 7 décembre 2026 · 1 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-youtube-DxaOHxlfEDw">
+  <a class="vplay" href="https://www.youtube.com/watch?v=DxaOHxlfEDw" data-embed="https://www.youtube-nocookie.com/embed/DxaOHxlfEDw?autoplay=1&amp;rel=0" rel="noopener" aria-label="Lire la vidéo : Le Grand JT de l’Éducation (04/12/26) – ASE : quel avenir pour les jeunes placés ?">
+<img src="/webtv/vignettes/youtube-DxaOHxlfEDw.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-pedagogie"><a href="/webtv/?theme=pedagogie">Pédagogie et recherche</a></li><li class="tag tag-numerique"><a href="/webtv/?theme=numerique">Numérique et IA</a></li><li class="tag tag-level"><a href="/webtv/?niveau=college">Collège</a></li><li class="tag tag-level"><a href="/webtv/?niveau=lycee_general">Lycée</a></li>    </ul>
+    <h3><a href="https://www.youtube.com/watch?v=DxaOHxlfEDw" rel="noopener">Le Grand JT de l’Éducation (04/12/26) – ASE : quel avenir pour les jeunes placés ?</a></h3>
+    <p class="vsrc"><a href="https://www.youtube.com/channel/UCaEqMbRYYOmI3WrALMhxuIg" rel="noopener">SQOOL TV</a> · YouTube · chaîne d'enseignant</p>
+<p>Présentation du jeu de cartes Kaïros pour réviser l&#39;histoire au brevet et au baccalauréat ; la première partie traite de l&#39;Aide sociale à l&#39;enfance.</p>    <p class="meta">Autre · Histoire-géographie et EMC<br>Publiée le 7 décembre 2026 · 1 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-peertube-92m83M9Pb6JUUGHFmMwVD3">
+  <a class="vplay" href="https://tube-education-physique-et-sportive.apps.education.fr/w/92m83M9Pb6JUUGHFmMwVD3" data-embed="https://tube-education-physique-et-sportive.apps.education.fr/videos/embed/92m83M9Pb6JUUGHFmMwVD3?autoplay=1&amp;warningTitle=0" rel="noopener" aria-label="Lire la vidéo : Teaser - Genèse des appsEPS">
+<img src="/webtv/vignettes/peertube-92m83M9Pb6JUUGHFmMwVD3.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+<span class="vdur">2:32</span>  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-numerique"><a href="/webtv/?theme=numerique">Numérique et IA</a></li><li class="tag tag-pedagogie"><a href="/webtv/?theme=pedagogie">Pédagogie et recherche</a></li>    </ul>
+    <h3><a href="https://tube-education-physique-et-sportive.apps.education.fr/w/92m83M9Pb6JUUGHFmMwVD3" rel="noopener">Teaser - Genèse des appsEPS</a></h3>
+    <p class="vsrc"><a href="https://tube-education-physique-et-sportive.apps.education.fr/" rel="noopener">barruyer_rodolphe</a> · PeerTube</p>
+<p>Teaser présentant la genèse des appsEPS, des applications numériques pour l&#39;éducation physique et sportive.</p>    <p class="meta">Présentation d&#39;outil · EPS<br>Publiée le 6 décembre 2026, repérée le 7 décembre 2026 · 3 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-peertube-d7ktTSgWn7swy3WVjvs9MR">
+  <a class="vplay" href="https://tube-arts-lettres-sciences-humaines.apps.education.fr/w/d7ktTSgWn7swy3WVjvs9MR" data-embed="https://tube-arts-lettres-sciences-humaines.apps.education.fr/videos/embed/d7ktTSgWn7swy3WVjvs9MR?autoplay=1&amp;warningTitle=0" rel="noopener" aria-label="Lire la vidéo : Musiques Ultramarines - BAC 2027">
+<span class="vnothumb" aria-hidden="true"></span>    <span class="vplay-icon" aria-hidden="true"></span>
+<span class="vdur">2:19</span>  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-programmes"><a href="/webtv/?theme=programmes">Programmes et examens</a></li><li class="tag tag-level"><a href="/webtv/?niveau=lycee_general">Lycée</a></li>    </ul>
+    <h3><a href="https://tube-arts-lettres-sciences-humaines.apps.education.fr/w/d7ktTSgWn7swy3WVjvs9MR" rel="noopener">Musiques Ultramarines - BAC 2027</a></h3>
+    <p class="vsrc"><a href="https://tube-arts-lettres-sciences-humaines.apps.education.fr/" rel="noopener">nikkojazz YT</a> · PeerTube</p>
+<p>Présentation du programme complémentaire de l&#39;enseignement optionnel de musique en classes de première et terminale pour l&#39;année scolaire 2026-2027, centré sur les musiques ultramarines et l&#39;échéance du baccalauréat 2027.</p>    <p class="meta">Autre · Arts<br>Publiée le 6 décembre 2026, repérée le 7 décembre 2026 · 1 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-peertube-bP4aTXtmLCzKSzTCHrwvPU">
+  <a class="vplay" href="https://tube-numerique-educatif.apps.education.fr/w/bP4aTXtmLCzKSzTCHrwvPU" data-embed="https://tube-numerique-educatif.apps.education.fr/videos/embed/bP4aTXtmLCzKSzTCHrwvPU?autoplay=1&amp;warningTitle=0" rel="noopener" aria-label="Lire la vidéo : Glagla_et_le_train_magique_partie_4_1280x720_H.264_q30.00">
+<img src="/webtv/vignettes/peertube-bP4aTXtmLCzKSzTCHrwvPU.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+<span class="vdur">2:08</span>  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-numerique"><a href="/webtv/?theme=numerique">Numérique et IA</a></li><li class="tag tag-pedagogie"><a href="/webtv/?theme=pedagogie">Pédagogie et recherche</a></li>    </ul>
+    <h3><a href="https://tube-numerique-educatif.apps.education.fr/w/bP4aTXtmLCzKSzTCHrwvPU" rel="noopener">Glagla_et_le_train_magique_partie_4_1280x720_H.264_q30.00</a></h3>
+    <p class="vsrc"><a href="https://tube-numerique-educatif.apps.education.fr/" rel="noopener">becquet_maxime</a> · PeerTube</p>
+<p>Épisode d&#39;une histoire illustrée présentée comme ressource pour la classe, avec une application en ligne et des marionnettes à imprimer.</p>    <p class="meta">Présentation d&#39;outil · Français<br>Publiée le 5 décembre 2026, repérée le 7 décembre 2026 · 19 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-peertube-hHCWizjRUoA9Tzf8eSMTpT">
+  <a class="vplay" href="https://tube-enseignement-professionnel.apps.education.fr/w/hHCWizjRUoA9Tzf8eSMTpT" data-embed="https://tube-enseignement-professionnel.apps.education.fr/videos/embed/hHCWizjRUoA9Tzf8eSMTpT?autoplay=1&amp;warningTitle=0" rel="noopener" aria-label="Lire la vidéo : L&#39;effet enseignant">
+<span class="vnothumb" aria-hidden="true"></span>    <span class="vplay-icon" aria-hidden="true"></span>
+<span class="vdur">13:38</span>  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-pedagogie"><a href="/webtv/?theme=pedagogie">Pédagogie et recherche</a></li><li class="tag tag-debat"><a href="/webtv/?theme=debat">Débat public</a></li>    </ul>
+    <h3><a href="https://tube-enseignement-professionnel.apps.education.fr/w/hHCWizjRUoA9Tzf8eSMTpT" rel="noopener">L&#39;effet enseignant</a></h3>
+    <p class="vsrc"><a href="https://tube-enseignement-professionnel.apps.education.fr/" rel="noopener">ducos_laetitia</a> · PeerTube</p>
+<p>Explique comment les pratiques enseignantes influencent la réussite et la progression des élèves, à partir de travaux de recherche en éducation.</p>    <p class="meta">Autre · Toutes disciplines<br>Publiée le 5 décembre 2026, repérée le 7 décembre 2026 · 4 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-youtube-s24Oazw9gLY">
+  <a class="vplay" href="https://www.youtube.com/watch?v=s24Oazw9gLY" data-embed="https://www.youtube-nocookie.com/embed/s24Oazw9gLY?autoplay=1&amp;rel=0" rel="noopener" aria-label="Lire la vidéo : Le Grand JT de l&#39;Éducation (03/12/2026) - Nouvelle-Aquitaine : quelles priorités pour l&#39;éducation ?">
+<img src="/webtv/vignettes/youtube-s24Oazw9gLY.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-organisation"><a href="/webtv/?theme=organisation">Organisation scolaire</a></li><li class="tag tag-debat"><a href="/webtv/?theme=debat">Débat public</a></li><li class="tag tag-level"><a href="/webtv/?niveau=lycee_general">Lycée</a></li><li class="tag tag-level"><a href="/webtv/?niveau=lycee_pro">Voie professionnelle</a></li>    </ul>
+    <h3><a href="https://www.youtube.com/watch?v=s24Oazw9gLY" rel="noopener">Le Grand JT de l&#39;Éducation (03/12/2026) - Nouvelle-Aquitaine : quelles priorités pour l&#39;éducation ?</a></h3>
+    <p class="vsrc"><a href="https://www.youtube.com/channel/UCaEqMbRYYOmI3WrALMhxuIg" rel="noopener">SQOOL TV</a> · YouTube · chaîne d'enseignant</p>
+<p>Échange sur les politiques régionales en faveur de la jeunesse et des lycées en Nouvelle-Aquitaine, puis sur la fatigue des jeunes.</p>    <p class="meta">Débat<br>Publiée le 4 décembre 2026, repérée le 6 décembre 2026 · 134 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-peertube-wcisLAhd5YiX9SbYq3MPUY">
+  <a class="vplay" href="https://tube-education-physique-et-sportive.apps.education.fr/w/wcisLAhd5YiX9SbYq3MPUY" data-embed="https://tube-education-physique-et-sportive.apps.education.fr/videos/embed/wcisLAhd5YiX9SbYq3MPUY?autoplay=1&amp;warningTitle=0" rel="noopener" aria-label="Lire la vidéo : Membre Inaptes Pre-comm Nuage">
+<img src="/webtv/vignettes/peertube-wcisLAhd5YiX9SbYq3MPUY.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+<span class="vdur">5:36</span>  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-organisation"><a href="/webtv/?theme=organisation">Organisation scolaire</a></li>    </ul>
+    <h3><a href="https://tube-education-physique-et-sportive.apps.education.fr/w/wcisLAhd5YiX9SbYq3MPUY" rel="noopener">Membre Inaptes Pre-comm Nuage</a></h3>
+    <p class="vsrc"><a href="https://tube-education-physique-et-sportive.apps.education.fr/" rel="noopener">Membres pré-commission</a> · PeerTube</p>
+<p>Explique comment chaque membre annote la liste officielle des inaptes Santorin en vue de la pré-commission.</p>    <p class="meta">Tutoriel<br>Publiée le 4 décembre 2026, repérée le 7 décembre 2026 · 4 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-peertube-oCxgZrEVQSa7WFk5cvJVUi">
+  <a class="vplay" href="https://tube-cycle-3.apps.education.fr/w/oCxgZrEVQSa7WFk5cvJVUi" data-embed="https://tube-cycle-3.apps.education.fr/videos/embed/oCxgZrEVQSa7WFk5cvJVUi?autoplay=1&amp;warningTitle=0" rel="noopener" aria-label="Lire la vidéo : Que sont les compétences psychosociales ?  Canotech">
+<img src="/webtv/vignettes/peertube-oCxgZrEVQSa7WFk5cvJVUi.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+<span class="vdur">5:28</span>  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-programmes"><a href="/webtv/?theme=programmes">Programmes et examens</a></li><li class="tag tag-pedagogie"><a href="/webtv/?theme=pedagogie">Pédagogie et recherche</a></li>    </ul>
+    <h3><a href="https://tube-cycle-3.apps.education.fr/w/oCxgZrEVQSa7WFk5cvJVUi" rel="noopener">Que sont les compétences psychosociales ?  Canotech</a></h3>
+    <p class="vsrc"><a href="https://tube-cycle-3.apps.education.fr/" rel="noopener">CPD EAC Aveyron</a> · PeerTube</p>
+<p>Explication de la notion de compétences psychosociales, avec un support intitulé Canotech.</p>    <p class="meta">Autre · Toutes disciplines<br>Publiée le 4 décembre 2026, repérée le 7 décembre 2026 · 7 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-peertube-fKaS56rZ2NbUkFBXVsB3m7">
+  <a class="vplay" href="https://tube-cycle-3.apps.education.fr/w/fKaS56rZ2NbUkFBXVsB3m7" data-embed="https://tube-cycle-3.apps.education.fr/videos/embed/fKaS56rZ2NbUkFBXVsB3m7?autoplay=1&amp;warningTitle=0" rel="noopener" aria-label="Lire la vidéo : Les compétences psychosociales (CPS), c&#39;est quoi ?">
+<img src="/webtv/vignettes/peertube-fKaS56rZ2NbUkFBXVsB3m7.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+<span class="vdur">2:26</span>  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-programmes"><a href="/webtv/?theme=programmes">Programmes et examens</a></li><li class="tag tag-pedagogie"><a href="/webtv/?theme=pedagogie">Pédagogie et recherche</a></li>    </ul>
+    <h3><a href="https://tube-cycle-3.apps.education.fr/w/fKaS56rZ2NbUkFBXVsB3m7" rel="noopener">Les compétences psychosociales (CPS), c&#39;est quoi ?</a></h3>
+    <p class="vsrc"><a href="https://tube-cycle-3.apps.education.fr/" rel="noopener">CPD EAC Aveyron</a> · PeerTube</p>
+<p>Présentation de ce que sont les compétences psychosociales (CPS), une notion éducative mise en avant dans l&#39;école.</p>    <p class="meta">Autre · Toutes disciplines<br>Publiée le 4 décembre 2026, repérée le 7 décembre 2026 · 2 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-peertube-5xjkMfT4KBYknPTm1q64mJ">
+  <a class="vplay" href="https://tube-education-physique-et-sportive.apps.education.fr/w/5xjkMfT4KBYknPTm1q64mJ" data-embed="https://tube-education-physique-et-sportive.apps.education.fr/videos/embed/5xjkMfT4KBYknPTm1q64mJ?autoplay=1&amp;warningTitle=0" rel="noopener" aria-label="Lire la vidéo : Membre Verif 2 listes">
+<img src="/webtv/vignettes/peertube-5xjkMfT4KBYknPTm1q64mJ.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+<span class="vdur">7:01</span>  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-organisation"><a href="/webtv/?theme=organisation">Organisation scolaire</a></li>    </ul>
+    <h3><a href="https://tube-education-physique-et-sportive.apps.education.fr/w/5xjkMfT4KBYknPTm1q64mJ" rel="noopener">Membre Verif 2 listes</a></h3>
+    <p class="vsrc"><a href="https://tube-education-physique-et-sportive.apps.education.fr/" rel="noopener">Membres pré-commission</a> · PeerTube</p>
+<p>Présente la vérification par chaque membre de l&#39;ensemble des dispenses, en comparant la liste du coordonnateur avec la liste officielle des inaptes Santorin.</p>    <p class="meta">Tutoriel<br>Publiée le 4 décembre 2026, repérée le 7 décembre 2026 · 3 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-peertube-hm382VjyyaZtyEzduKh1iq">
+  <a class="vplay" href="https://tube-education-physique-et-sportive.apps.education.fr/w/hm382VjyyaZtyEzduKh1iq" data-embed="https://tube-education-physique-et-sportive.apps.education.fr/videos/embed/hm382VjyyaZtyEzduKh1iq?autoplay=1&amp;warningTitle=0" rel="noopener" aria-label="Lire la vidéo : Membre CAHN Vérifi CM">
+<span class="vnothumb" aria-hidden="true"></span>    <span class="vplay-icon" aria-hidden="true"></span>
+<span class="vdur">8:39</span>  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-organisation"><a href="/webtv/?theme=organisation">Organisation scolaire</a></li><li class="tag tag-numerique"><a href="/webtv/?theme=numerique">Numérique et IA</a></li>    </ul>
+    <h3><a href="https://tube-education-physique-et-sportive.apps.education.fr/w/hm382VjyyaZtyEzduKh1iq" rel="noopener">Membre CAHN Vérifi CM</a></h3>
+    <p class="vsrc"><a href="https://tube-education-physique-et-sportive.apps.education.fr/" rel="noopener">Membres pré-commission</a> · PeerTube</p>
+<p>Décrit la vérification, par chaque membre de la commission, des justificatifs de dispense au regard de la liste des inaptes et des documents déposés dans Nuage.</p>    <p class="meta">Tutoriel<br>Publiée le 4 décembre 2026, repérée le 7 décembre 2026 · 4 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-peertube-7TeaK8trF61jVHLFgjWwmw">
+  <a class="vplay" href="https://tube-education-physique-et-sportive.apps.education.fr/w/7TeaK8trF61jVHLFgjWwmw" data-embed="https://tube-education-physique-et-sportive.apps.education.fr/videos/embed/7TeaK8trF61jVHLFgjWwmw?autoplay=1&amp;warningTitle=0" rel="noopener" aria-label="Lire la vidéo : Coordo CM Nuage">
+<span class="vnothumb" aria-hidden="true"></span>    <span class="vplay-icon" aria-hidden="true"></span>
+<span class="vdur">4:28</span>  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-organisation"><a href="/webtv/?theme=organisation">Organisation scolaire</a></li><li class="tag tag-numerique"><a href="/webtv/?theme=numerique">Numérique et IA</a></li>    </ul>
+    <h3><a href="https://tube-education-physique-et-sportive.apps.education.fr/w/7TeaK8trF61jVHLFgjWwmw" rel="noopener">Coordo CM Nuage</a></h3>
+    <p class="vsrc"><a href="https://tube-education-physique-et-sportive.apps.education.fr/" rel="noopener">Nuage Coordos Pré-commission</a> · PeerTube</p>
+<p>Présente la saisie par le coordonnateur des élèves dispensés dans la liste des inaptes et le dépôt des justificatifs dans le dossier Nuage.</p>    <p class="meta">Tutoriel<br>Publiée le 4 décembre 2026, repérée le 7 décembre 2026 · 14 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-peertube-p3ZKjQAaQzrWSqzWQwSLAW">
+  <a class="vplay" href="https://tube-education-physique-et-sportive.apps.education.fr/w/p3ZKjQAaQzrWSqzWQwSLAW" data-embed="https://tube-education-physique-et-sportive.apps.education.fr/videos/embed/p3ZKjQAaQzrWSqzWQwSLAW?autoplay=1&amp;warningTitle=0" rel="noopener" aria-label="Lire la vidéo : Coordo Inapte Total Nuage">
+<img src="/webtv/vignettes/peertube-p3ZKjQAaQzrWSqzWQwSLAW.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+<span class="vdur">3:19</span>  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-organisation"><a href="/webtv/?theme=organisation">Organisation scolaire</a></li>    </ul>
+    <h3><a href="https://tube-education-physique-et-sportive.apps.education.fr/w/p3ZKjQAaQzrWSqzWQwSLAW" rel="noopener">Coordo Inapte Total Nuage</a></h3>
+    <p class="vsrc"><a href="https://tube-education-physique-et-sportive.apps.education.fr/" rel="noopener">Nuage Coordos Pré-commission</a> · PeerTube</p>
+<p>Explique la démarche du coordonnateur pour gérer la liste des élèves inaptes (dispense totale) avant la pré-commission, à partir de l&#39;outil Nuage.</p>    <p class="meta">Tutoriel<br>Publiée le 4 décembre 2026, repérée le 7 décembre 2026 · 8 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-peertube-trwtzn6vge4ZVgec7TpqU2">
+  <a class="vplay" href="https://tube-cycle-2.apps.education.fr/w/trwtzn6vge4ZVgec7TpqU2" data-embed="https://tube-cycle-2.apps.education.fr/videos/embed/trwtzn6vge4ZVgec7TpqU2?autoplay=1&amp;warningTitle=0" rel="noopener" aria-label="Lire la vidéo : Capsule tutorat">
+<img src="/webtv/vignettes/peertube-trwtzn6vge4ZVgec7TpqU2.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+<span class="vdur">1:37</span>  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-pedagogie"><a href="/webtv/?theme=pedagogie">Pédagogie et recherche</a></li>    </ul>
+    <h3><a href="https://tube-cycle-2.apps.education.fr/w/trwtzn6vge4ZVgec7TpqU2" rel="noopener">Capsule tutorat</a></h3>
+    <p class="vsrc"><a href="https://tube-cycle-2.apps.education.fr/" rel="noopener">liliantynevez</a> · PeerTube</p>
+<p>Courte capsule consacrée au tutorat destiné aux élèves allophones.</p>    <p class="meta">Autre · Langues vivantes<br>Publiée le 3 décembre 2026, repérée le 7 décembre 2026 · 51 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-youtube-er2sw-BOSQI">
+  <a class="vplay" href="https://www.youtube.com/watch?v=er2sw-BOSQI" data-embed="https://www.youtube-nocookie.com/embed/er2sw-BOSQI?autoplay=1&amp;rel=0" rel="noopener" aria-label="Lire la vidéo : Educatech Expo 2026 - Entretien avec Sarah El Haïry">
+<img src="/webtv/vignettes/youtube-er2sw-BOSQI.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-debat"><a href="/webtv/?theme=debat">Débat public</a></li><li class="tag tag-numerique"><a href="/webtv/?theme=numerique">Numérique et IA</a></li>    </ul>
+    <h3><a href="https://www.youtube.com/watch?v=er2sw-BOSQI" rel="noopener">Educatech Expo 2026 - Entretien avec Sarah El Haïry</a></h3>
+    <p class="vsrc"><a href="https://www.youtube.com/channel/UCaEqMbRYYOmI3WrALMhxuIg" rel="noopener">SQOOL TV</a> · YouTube · chaîne d'enseignant</p>
+<p>Entretien à Educatech Expo sur la place de l&#39;intelligence artificielle à l&#39;école et l&#39;accompagnement des enfants.</p>    <p class="meta">Institutionnel<br>Publiée le 3 décembre 2026, repérée le 7 décembre 2026 · 75 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-youtube-UOqHsMkBEFE">
+  <a class="vplay" href="https://www.youtube.com/watch?v=UOqHsMkBEFE" data-embed="https://www.youtube-nocookie.com/embed/UOqHsMkBEFE?autoplay=1&amp;rel=0" rel="noopener" aria-label="Lire la vidéo : La Matinale (03/12/2026) - Félix Rouleau : &#34;Le malaise AESH&#34;">
+<img src="/webtv/vignettes/youtube-UOqHsMkBEFE.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-debat"><a href="/webtv/?theme=debat">Débat public</a></li><li class="tag tag-organisation"><a href="/webtv/?theme=organisation">Organisation scolaire</a></li>    </ul>
+    <h3><a href="https://www.youtube.com/watch?v=UOqHsMkBEFE" rel="noopener">La Matinale (03/12/2026) - Félix Rouleau : &#34;Le malaise AESH&#34;</a></h3>
+    <p class="vsrc"><a href="https://www.youtube.com/channel/UCaEqMbRYYOmI3WrALMhxuIg" rel="noopener">SQOOL TV</a> · YouTube · chaîne d'enseignant</p>
+<p>Discussion sur le malaise des AESH, accompagnants d&#39;élèves en situation de handicap, et sur l&#39;école inclusive.</p>    <p class="meta">Autre<br>Publiée le 3 décembre 2026, repérée le 7 décembre 2026 · 212 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-peertube-1QevZk5hNLMMbD6ytz81Gc">
+  <a class="vplay" href="https://tube-action-educative.apps.education.fr/w/1QevZk5hNLMMbD6ytz81Gc" data-embed="https://tube-action-educative.apps.education.fr/videos/embed/1QevZk5hNLMMbD6ytz81Gc?autoplay=1&amp;warningTitle=0" rel="noopener" aria-label="Lire la vidéo : Ce qui se joue vraiment dans la rencontre pédagogique en contexte interculturel">
+<img src="/webtv/vignettes/peertube-1QevZk5hNLMMbD6ytz81Gc.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+<span class="vdur">1:14</span>  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-pedagogie"><a href="/webtv/?theme=pedagogie">Pédagogie et recherche</a></li>    </ul>
+    <h3><a href="https://tube-action-educative.apps.education.fr/w/1QevZk5hNLMMbD6ytz81Gc" rel="noopener">Ce qui se joue vraiment dans la rencontre pédagogique en contexte interculturel</a></h3>
+    <p class="vsrc"><a href="https://tube-action-educative.apps.education.fr/" rel="noopener">ocazeaux1</a> · PeerTube</p>
+<p>Réflexion sur ce qui se joue dans la rencontre pédagogique en contexte interculturel.</p>    <p class="meta">Conférence · Toutes disciplines<br>Publiée le 3 décembre 2026, repérée le 7 décembre 2026 · 5 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-peertube-v9wrTCy3uWNupgPRvga6X8">
+  <a class="vplay" href="https://tube-cycle-3.apps.education.fr/w/v9wrTCy3uWNupgPRvga6X8" data-embed="https://tube-cycle-3.apps.education.fr/videos/embed/v9wrTCy3uWNupgPRvga6X8?autoplay=1&amp;warningTitle=0" rel="noopener" aria-label="Lire la vidéo : Learning.apps-TUTO 1">
+<img src="/webtv/vignettes/peertube-v9wrTCy3uWNupgPRvga6X8.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+<span class="vdur">5:53</span>  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-numerique"><a href="/webtv/?theme=numerique">Numérique et IA</a></li>    </ul>
+    <h3><a href="https://tube-cycle-3.apps.education.fr/w/v9wrTCy3uWNupgPRvga6X8" rel="noopener">Learning.apps-TUTO 1</a></h3>
+    <p class="vsrc"><a href="https://tube-cycle-3.apps.education.fr/" rel="noopener">iformatique_saint_julien</a> · PeerTube</p>
+<p>Tutoriel montrant comment créer un compte sur Learning.apps, sauvegarder des applications depuis la bibliothèque de partage et organiser ses applications en dossiers.</p>    <p class="meta">Tutoriel<br>Publiée le 2 décembre 2026, repérée le 7 décembre 2026 · 5 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-peertube-4592DQFXTjJMqe2jThnisV">
+  <a class="vplay" href="https://tube-action-educative.apps.education.fr/w/4592DQFXTjJMqe2jThnisV" data-embed="https://tube-action-educative.apps.education.fr/videos/embed/4592DQFXTjJMqe2jThnisV?autoplay=1&amp;warningTitle=0" rel="noopener" aria-label="Lire la vidéo : Evaluation &amp; Profils types - EANA - CASNAV de Lille">
+<img src="/webtv/vignettes/peertube-4592DQFXTjJMqe2jThnisV.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+<span class="vdur">2:35</span>  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-organisation"><a href="/webtv/?theme=organisation">Organisation scolaire</a></li><li class="tag tag-pedagogie"><a href="/webtv/?theme=pedagogie">Pédagogie et recherche</a></li>    </ul>
+    <h3><a href="https://tube-action-educative.apps.education.fr/w/4592DQFXTjJMqe2jThnisV" rel="noopener">Evaluation &amp; Profils types - EANA - CASNAV de Lille</a></h3>
+    <p class="vsrc"><a href="https://tube-action-educative.apps.education.fr/" rel="noopener">CASNAV de Lille - EANA</a> · PeerTube</p>
+<p>Présentation par le CASNAV de Lille de l&#39;évaluation et des profils types des élèves allophones nouvellement arrivés (EANA).</p>    <p class="meta">Présentation d&#39;outil · Langues vivantes<br>Publiée le 2 décembre 2026, repérée le 7 décembre 2026 · 1 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-peertube-vLZhz2yiWLk8mhScpG3Dyx">
+  <a class="vplay" href="https://tube-cycle-2.apps.education.fr/w/vLZhz2yiWLk8mhScpG3Dyx" data-embed="https://tube-cycle-2.apps.education.fr/videos/embed/vLZhz2yiWLk8mhScpG3Dyx?autoplay=1&amp;warningTitle=0" rel="noopener" aria-label="Lire la vidéo : Les boîtes de Leitner 1">
+<span class="vnothumb" aria-hidden="true"></span>    <span class="vplay-icon" aria-hidden="true"></span>
+<span class="vdur">1:24</span>  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-pedagogie"><a href="/webtv/?theme=pedagogie">Pédagogie et recherche</a></li><li class="tag tag-level"><a href="/webtv/?niveau=elementaire">Élémentaire</a></li>    </ul>
+    <h3><a href="https://tube-cycle-2.apps.education.fr/w/vLZhz2yiWLk8mhScpG3Dyx" rel="noopener">Les boîtes de Leitner 1</a></h3>
+    <p class="vsrc"><a href="https://tube-cycle-2.apps.education.fr/" rel="noopener">dupont_jerome</a> · PeerTube</p>
+<p>Présentation de la méthode des boîtes de Leitner, outil de révision espacée, pour une classe de CE2.</p>    <p class="meta">Autre<br>Publiée le 2 décembre 2026, repérée le 7 décembre 2026 · 7 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-youtube-DZQwsQRlKvI">
+  <a class="vplay" href="https://www.youtube.com/watch?v=DZQwsQRlKvI" data-embed="https://www.youtube-nocookie.com/embed/DZQwsQRlKvI?autoplay=1&amp;rel=0" rel="noopener" aria-label="Lire la vidéo : Comment s’organiser quand un élève travaille sur ordinateur dans sa classe ? - Entre profs #57">
+<img src="/webtv/vignettes/youtube-DZQwsQRlKvI.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-pedagogie"><a href="/webtv/?theme=pedagogie">Pédagogie et recherche</a></li><li class="tag tag-numerique"><a href="/webtv/?theme=numerique">Numérique et IA</a></li><li class="tag tag-level"><a href="/webtv/?niveau=college">Collège</a></li>    </ul>
+    <h3><a href="https://www.youtube.com/watch?v=DZQwsQRlKvI" rel="noopener">Comment s’organiser quand un élève travaille sur ordinateur dans sa classe ? - Entre profs #57</a></h3>
+    <p class="vsrc"><a href="https://www.youtube.com/channel/UCww2Dlet6IoU2_eXmVL0RJQ" rel="noopener">Réseau Canopé</a> · YouTube</p>
+<p>Une enseignante spécialisée coordinatrice d&#39;ULIS en collège donne des conseils pour organiser la classe lorsqu&#39;un élève utilise un ordinateur comme matériel pédagogique adapté. Elle insiste sur l&#39;accompagnement de l&#39;autonomie de l&#39;élève sur cet outil.</p>    <p class="meta">Autre<br>Publiée le 2 décembre 2026, repérée le 7 décembre 2026 · 649 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-youtube-w5lkk37o0bI">
+  <a class="vplay" href="https://www.youtube.com/watch?v=w5lkk37o0bI" data-embed="https://www.youtube-nocookie.com/embed/w5lkk37o0bI?autoplay=1&amp;rel=0" rel="noopener" aria-label="Lire la vidéo : L&#39;intelligence artificielle peut-elle aider les élèves à écrire ? - Entre profs #56">
+<img src="/webtv/vignettes/youtube-w5lkk37o0bI.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-numerique"><a href="/webtv/?theme=numerique">Numérique et IA</a></li><li class="tag tag-pedagogie"><a href="/webtv/?theme=pedagogie">Pédagogie et recherche</a></li>    </ul>
+    <h3><a href="https://www.youtube.com/watch?v=w5lkk37o0bI" rel="noopener">L&#39;intelligence artificielle peut-elle aider les élèves à écrire ? - Entre profs #56</a></h3>
+    <p class="vsrc"><a href="https://www.youtube.com/channel/UCww2Dlet6IoU2_eXmVL0RJQ" rel="noopener">Réseau Canopé</a> · YouTube</p>
+<p>Un professeur d&#39;histoire-géographie discute de la place de l&#39;intelligence artificielle dans l&#39;apprentissage de l&#39;écriture des élèves, entre inquiétude sur leurs compétences et usages déjà répandus. L&#39;épisode interroge l&#39;IA comme aide ou obstacle.</p>    <p class="meta">Débat · Français<br>Publiée le 2 décembre 2026, repérée le 7 décembre 2026 · 566 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-youtube-V93_CBTK2WA">
+  <a class="vplay" href="https://www.youtube.com/watch?v=V93_CBTK2WA" data-embed="https://www.youtube-nocookie.com/embed/V93_CBTK2WA?autoplay=1&amp;rel=0" rel="noopener" aria-label="Lire la vidéo : Quels outils numériques pour préparer mes cours ? - Entre profs #55">
+<img src="/webtv/vignettes/youtube-V93_CBTK2WA.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-numerique"><a href="/webtv/?theme=numerique">Numérique et IA</a></li><li class="tag tag-pedagogie"><a href="/webtv/?theme=pedagogie">Pédagogie et recherche</a></li><li class="tag tag-level"><a href="/webtv/?niveau=tous">Tous niveaux</a></li>    </ul>
+    <h3><a href="https://www.youtube.com/watch?v=V93_CBTK2WA" rel="noopener">Quels outils numériques pour préparer mes cours ? - Entre profs #55</a></h3>
+    <p class="vsrc"><a href="https://www.youtube.com/channel/UCww2Dlet6IoU2_eXmVL0RJQ" rel="noopener">Réseau Canopé</a> · YouTube</p>
+<p>Un enseignant référent aux usages du numérique passe en revue des outils pour concevoir, rédiger, stocker et adapter ses cours. L&#39;épisode s&#39;adresse aux enseignants qui cherchent des solutions pour préparer leurs séances.</p>    <p class="meta">Présentation d&#39;outil · Toutes disciplines<br>Publiée le 2 décembre 2026, repérée le 7 décembre 2026 · 445 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-peertube-3qpWJwdVhydPGcAZmFNmsy">
+  <a class="vplay" href="https://tube-institutionnel.apps.education.fr/w/3qpWJwdVhydPGcAZmFNmsy" data-embed="https://tube-institutionnel.apps.education.fr/videos/embed/3qpWJwdVhydPGcAZmFNmsy?autoplay=1&amp;warningTitle=0" rel="noopener" aria-label="Lire la vidéo : &#34;Le masculinisme une menace pour notre École&#34; - conférence du 24 novembre 2026">
+<img src="/webtv/vignettes/peertube-3qpWJwdVhydPGcAZmFNmsy.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+<span class="vdur">68:17</span>  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-debat"><a href="/webtv/?theme=debat">Débat public</a></li>    </ul>
+    <h3><a href="https://tube-institutionnel.apps.education.fr/w/3qpWJwdVhydPGcAZmFNmsy" rel="noopener">&#34;Le masculinisme une menace pour notre École&#34; - conférence du 24 novembre 2026</a></h3>
+    <p class="vsrc"><a href="https://tube-institutionnel.apps.education.fr/" rel="noopener">Académie de Reims</a> · PeerTube</p>
+<p>Conférence organisée par l&#39;académie de Reims sur le masculinisme comme menace pour l&#39;École.</p>    <p class="meta">Conférence<br>Publiée le 1er décembre 2026, repérée le 7 décembre 2026 · 4 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-youtube-uEZxKEDIJXE">
+  <a class="vplay" href="https://www.youtube.com/shorts/uEZxKEDIJXE" data-embed="https://www.youtube-nocookie.com/embed/uEZxKEDIJXE?autoplay=1&amp;rel=0" rel="noopener" aria-label="Lire la vidéo : eTwinning : et si on arrêtait de se trouver des excuses pour ne pas se lancer ?">
+<img src="/webtv/vignettes/youtube-uEZxKEDIJXE.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-pedagogie"><a href="/webtv/?theme=pedagogie">Pédagogie et recherche</a></li><li class="tag tag-numerique"><a href="/webtv/?theme=numerique">Numérique et IA</a></li>    </ul>
+    <h3><a href="https://www.youtube.com/shorts/uEZxKEDIJXE" rel="noopener">eTwinning : et si on arrêtait de se trouver des excuses pour ne pas se lancer ?</a></h3>
+    <p class="vsrc"><a href="https://www.youtube.com/channel/UCT63sNURd61F0r0J-fxysJw" rel="noopener">LUDOVIAMAGAZINE</a> · YouTube · chaîne d'enseignant</p>
+<p>Entretien avec un intervenant de Ludovia sur le dispositif eTwinning et les freins à se lancer dans un projet.</p>    <p class="meta">Témoignage · Toutes disciplines<br>Publiée le 30 novembre 2026, repérée le 7 décembre 2026 · 58 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-peertube-nTCpmTGu6FvYqMgoB7GQqY">
+  <a class="vplay" href="https://tube-education-physique-et-sportive.apps.education.fr/w/nTCpmTGu6FvYqMgoB7GQqY" data-embed="https://tube-education-physique-et-sportive.apps.education.fr/videos/embed/nTCpmTGu6FvYqMgoB7GQqY?autoplay=1&amp;warningTitle=0" rel="noopener" aria-label="Lire la vidéo : laser appeps">
+<img src="/webtv/vignettes/peertube-nTCpmTGu6FvYqMgoB7GQqY.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+<span class="vdur">0:26</span>  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-numerique"><a href="/webtv/?theme=numerique">Numérique et IA</a></li><li class="tag tag-pedagogie"><a href="/webtv/?theme=pedagogie">Pédagogie et recherche</a></li>    </ul>
+    <h3><a href="https://tube-education-physique-et-sportive.apps.education.fr/w/nTCpmTGu6FvYqMgoB7GQqY" rel="noopener">laser appeps</a></h3>
+    <p class="vsrc"><a href="https://tube-education-physique-et-sportive.apps.education.fr/" rel="noopener">Numérique et EPS</a> · PeerTube</p>
+<p>Présentation d&#39;une application numérique pour l&#39;enseignement du Laser Run en EPS, qui recueille automatiquement les tirs et affiche les résultats en temps réel.</p>    <p class="meta">Présentation d&#39;outil · EPS<br>Publiée le 29 novembre 2026, repérée le 7 décembre 2026 · 4 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-peertube-orGZNVPv2KtJcgMqynrmPe">
+  <a class="vplay" href="https://tube-action-educative.apps.education.fr/w/orGZNVPv2KtJcgMqynrmPe" data-embed="https://tube-action-educative.apps.education.fr/videos/embed/orGZNVPv2KtJcgMqynrmPe?autoplay=1&amp;warningTitle=0" rel="noopener" aria-label="Lire la vidéo : conference harcelement 10-11-26">
+<img src="/webtv/vignettes/peertube-orGZNVPv2KtJcgMqynrmPe.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+<span class="vdur">92:35</span>  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-debat"><a href="/webtv/?theme=debat">Débat public</a></li><li class="tag tag-organisation"><a href="/webtv/?theme=organisation">Organisation scolaire</a></li><li class="tag tag-level"><a href="/webtv/?niveau=college">Collège</a></li>    </ul>
+    <h3><a href="https://tube-action-educative.apps.education.fr/w/orGZNVPv2KtJcgMqynrmPe" rel="noopener">conference harcelement 10-11-26</a></h3>
+    <p class="vsrc"><a href="https://tube-action-educative.apps.education.fr/" rel="noopener">Robes&#39;Radio</a> · PeerTube</p>
+<p>Retour sur une table ronde contre le harcèlement organisée par un collège avec une maison de la justice et du droit.</p>    <p class="meta">Conférence · Toutes disciplines<br>Publiée le 29 novembre 2026, repérée le 7 décembre 2026 · 4 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-peertube-gw3X6K5pJTiuTzu433rcRf">
+  <a class="vplay" href="https://tube-action-educative.apps.education.fr/w/gw3X6K5pJTiuTzu433rcRf" data-embed="https://tube-action-educative.apps.education.fr/videos/embed/gw3X6K5pJTiuTzu433rcRf?autoplay=1&amp;warningTitle=0" rel="noopener" aria-label="Lire la vidéo : Podcast 26 novembre 2026">
+<img src="/webtv/vignettes/peertube-gw3X6K5pJTiuTzu433rcRf.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+<span class="vdur">5:56</span>  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-numerique"><a href="/webtv/?theme=numerique">Numérique et IA</a></li><li class="tag tag-debat"><a href="/webtv/?theme=debat">Débat public</a></li>    </ul>
+    <h3><a href="https://tube-action-educative.apps.education.fr/w/gw3X6K5pJTiuTzu433rcRf" rel="noopener">Podcast 26 novembre 2026</a></h3>
+    <p class="vsrc"><a href="https://tube-action-educative.apps.education.fr/" rel="noopener">cpdobservatoire84</a> · PeerTube</p>
+<p>Podcast d&#39;une rencontre au lycée de Valréas consacrée à l&#39;intelligence artificielle en éducation, avec des regards croisés sur l&#39;école augmentée.</p>    <p class="meta">Conférence · Toutes disciplines<br>Publiée le 27 novembre 2026, repérée le 7 décembre 2026 · 2 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-peertube-3z5n8wAT7x5RQh4AP1HZ6a">
+  <a class="vplay" href="https://tube-institutionnel.apps.education.fr/w/3z5n8wAT7x5RQh4AP1HZ6a" data-embed="https://tube-institutionnel.apps.education.fr/videos/embed/3z5n8wAT7x5RQh4AP1HZ6a?autoplay=1&amp;warningTitle=0" rel="noopener" aria-label="Lire la vidéo : Présentation du Guide STIAM">
+<img src="/webtv/vignettes/peertube-3z5n8wAT7x5RQh4AP1HZ6a.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+<span class="vdur">0:58</span>  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-programmes"><a href="/webtv/?theme=programmes">Programmes et examens</a></li><li class="tag tag-pedagogie"><a href="/webtv/?theme=pedagogie">Pédagogie et recherche</a></li><li class="tag tag-level"><a href="/webtv/?niveau=maternelle">Maternelle</a></li><li class="tag tag-level"><a href="/webtv/?niveau=elementaire">Élémentaire</a></li>    </ul>
+    <h3><a href="https://tube-institutionnel.apps.education.fr/w/3z5n8wAT7x5RQh4AP1HZ6a" rel="noopener">Présentation du Guide STIAM</a></h3>
+    <p class="vsrc"><a href="https://tube-institutionnel.apps.education.fr/" rel="noopener">DNE - Direction du numérique pour l&#39;éducation</a> · PeerTube</p>
+<p>Présente le guide STIAM, qui aide les équipes à mener des projets interdisciplinaires en sciences, technologie, ingénierie, arts et mathématiques du cycle 1 au cycle 3.</p>    <p class="meta">Présentation d&#39;outil · Sciences · Technologie · Arts · Mathématiques · Toutes disciplines<br>Publiée le 27 novembre 2026, repérée le 7 décembre 2026 · 18 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-peertube-cXF24FmQzMqoDTWr2q42Ss">
+  <a class="vplay" href="https://tube-institutionnel.apps.education.fr/w/cXF24FmQzMqoDTWr2q42Ss" data-embed="https://tube-institutionnel.apps.education.fr/videos/embed/cXF24FmQzMqoDTWr2q42Ss?autoplay=1&amp;warningTitle=0" rel="noopener" aria-label="Lire la vidéo : À la découverte des filières technologiques :  STL - Bio">
+<img src="/webtv/vignettes/peertube-cXF24FmQzMqoDTWr2q42Ss.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+<span class="vdur">3:43</span>  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-programmes"><a href="/webtv/?theme=programmes">Programmes et examens</a></li><li class="tag tag-organisation"><a href="/webtv/?theme=organisation">Organisation scolaire</a></li><li class="tag tag-level"><a href="/webtv/?niveau=lycee_general">Lycée</a></li>    </ul>
+    <h3><a href="https://tube-institutionnel.apps.education.fr/w/cXF24FmQzMqoDTWr2q42Ss" rel="noopener">À la découverte des filières technologiques :  STL - Bio</a></h3>
+    <p class="vsrc"><a href="https://tube-institutionnel.apps.education.fr/" rel="noopener">Académie de Nantes</a> · PeerTube</p>
+<p>Présente la filière STL spécialité biotechnologies à travers des explications sur ses contenus et débouchés.</p>    <p class="meta">Présentation d&#39;outil · Orientation<br>Publiée le 27 novembre 2026, repérée le 7 décembre 2026 · 93 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-peertube-8tUvHjG7AsJm2hjgEKsC32">
+  <a class="vplay" href="https://tube-institutionnel.apps.education.fr/w/8tUvHjG7AsJm2hjgEKsC32" data-embed="https://tube-institutionnel.apps.education.fr/videos/embed/8tUvHjG7AsJm2hjgEKsC32?autoplay=1&amp;warningTitle=0" rel="noopener" aria-label="Lire la vidéo : À la découverte des filières technologiques : STL - SPCL">
+<span class="vnothumb" aria-hidden="true"></span>    <span class="vplay-icon" aria-hidden="true"></span>
+<span class="vdur">2:39</span>  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-programmes"><a href="/webtv/?theme=programmes">Programmes et examens</a></li><li class="tag tag-organisation"><a href="/webtv/?theme=organisation">Organisation scolaire</a></li><li class="tag tag-level"><a href="/webtv/?niveau=lycee_general">Lycée</a></li>    </ul>
+    <h3><a href="https://tube-institutionnel.apps.education.fr/w/8tUvHjG7AsJm2hjgEKsC32" rel="noopener">À la découverte des filières technologiques : STL - SPCL</a></h3>
+    <p class="vsrc"><a href="https://tube-institutionnel.apps.education.fr/" rel="noopener">Académie de Nantes</a> · PeerTube</p>
+<p>Présente la filière STL spécialité SPCL (sciences physiques et chimiques en laboratoire) à travers des témoignages et explications.</p>    <p class="meta">Présentation d&#39;outil · Orientation<br>Publiée le 26 novembre 2026, repérée le 7 décembre 2026 · 41 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-peertube-hkh7vryfBLKcJ1WRGGSbX2">
+  <a class="vplay" href="https://tube-action-educative.apps.education.fr/w/hkh7vryfBLKcJ1WRGGSbX2" data-embed="https://tube-action-educative.apps.education.fr/videos/embed/hkh7vryfBLKcJ1WRGGSbX2?autoplay=1&amp;warningTitle=0" rel="noopener" aria-label="Lire la vidéo : Enseignement explicite des comportements : respect, solidarité, responsabilité">
+<img src="/webtv/vignettes/peertube-hkh7vryfBLKcJ1WRGGSbX2.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+<span class="vdur">0:18</span>  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-pedagogie"><a href="/webtv/?theme=pedagogie">Pédagogie et recherche</a></li><li class="tag tag-organisation"><a href="/webtv/?theme=organisation">Organisation scolaire</a></li>    </ul>
+    <h3><a href="https://tube-action-educative.apps.education.fr/w/hkh7vryfBLKcJ1WRGGSbX2" rel="noopener">Enseignement explicite des comportements : respect, solidarité, responsabilité</a></h3>
+    <p class="vsrc"><a href="https://tube-action-educative.apps.education.fr/" rel="noopener">Apprendre &amp; enseigner | Gwendolyn Carlier-Heissler</a> · PeerTube</p>
+<p>Une enseignante de SVT présente comment travailler explicitement les comportements autour des valeurs de respect, responsabilité et solidarité tout au long de l&#39;année.</p>    <p class="meta">Tutoriel · Sciences<br>Publiée le 26 novembre 2026, repérée le 7 décembre 2026 · 4 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-youtube-uiYypHbAC6k">
+  <a class="vplay" href="https://www.youtube.com/watch?v=uiYypHbAC6k" data-embed="https://www.youtube-nocookie.com/embed/uiYypHbAC6k?autoplay=1&amp;rel=0" rel="noopener" aria-label="Lire la vidéo : Instant Canopé 18/11 - Pratiques numériques des jeunes : quelle coeducation ?">
+<img src="/webtv/vignettes/youtube-uiYypHbAC6k.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-numerique"><a href="/webtv/?theme=numerique">Numérique et IA</a></li><li class="tag tag-pedagogie"><a href="/webtv/?theme=pedagogie">Pédagogie et recherche</a></li>    </ul>
+    <h3><a href="https://www.youtube.com/watch?v=uiYypHbAC6k" rel="noopener">Instant Canopé 18/11 - Pratiques numériques des jeunes : quelle coeducation ?</a></h3>
+    <p class="vsrc"><a href="https://www.youtube.com/channel/UCww2Dlet6IoU2_eXmVL0RJQ" rel="noopener">Réseau Canopé</a> · YouTube</p>
+<p>Un webinaire présente les pratiques numériques réelles des adolescents au-delà de la seule question des écrans, à partir de travaux de recherche. Il vise à outiller les adultes qui les accompagnent, dans une logique de coéducation.</p>    <p class="meta">Conférence · Toutes disciplines<br>Publiée le 25 novembre 2026, repérée le 7 décembre 2026 · 253 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-peertube-i2HAbexHXpX3jrVJUVM24i">
+  <a class="vplay" href="https://tube-institutionnel.apps.education.fr/w/i2HAbexHXpX3jrVJUVM24i" data-embed="https://tube-institutionnel.apps.education.fr/videos/embed/i2HAbexHXpX3jrVJUVM24i?autoplay=1&amp;warningTitle=0" rel="noopener" aria-label="Lire la vidéo : 7 - LSU - Nouveautes-26-27">
+<img src="/webtv/vignettes/peertube-i2HAbexHXpX3jrVJUVM24i.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+<span class="vdur">9:04</span>  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-numerique"><a href="/webtv/?theme=numerique">Numérique et IA</a></li><li class="tag tag-organisation"><a href="/webtv/?theme=organisation">Organisation scolaire</a></li><li class="tag tag-level"><a href="/webtv/?niveau=college">Collège</a></li><li class="tag tag-level"><a href="/webtv/?niveau=lycee_general">Lycée</a></li><li class="tag tag-level"><a href="/webtv/?niveau=lycee_pro">Voie professionnelle</a></li>    </ul>
+    <h3><a href="https://tube-institutionnel.apps.education.fr/w/i2HAbexHXpX3jrVJUVM24i" rel="noopener">7 - LSU - Nouveautes-26-27</a></h3>
+    <p class="vsrc"><a href="https://tube-institutionnel.apps.education.fr/" rel="noopener">Chaîne SCOLARITE 2d degré - Académie Orléans-Tours</a> · PeerTube</p>
+<p>Présente les nouveautés 2026-2027 du service national LSU (livret scolaire unique) pour le second degré.</p>    <p class="meta">Présentation d&#39;outil<br>Publiée le 25 novembre 2026, repérée le 7 décembre 2026 · 16 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-peertube-mw3dQY8eVQDW66djUpx73h">
+  <a class="vplay" href="https://tube-institutionnel.apps.education.fr/w/mw3dQY8eVQDW66djUpx73h" data-embed="https://tube-institutionnel.apps.education.fr/videos/embed/mw3dQY8eVQDW66djUpx73h?autoplay=1&amp;warningTitle=0" rel="noopener" aria-label="Lire la vidéo : Novembre 2026 : 4 pages_fractions">
+<span class="vnothumb" aria-hidden="true"></span>    <span class="vplay-icon" aria-hidden="true"></span>
+<span class="vdur">0:20</span>  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-programmes"><a href="/webtv/?theme=programmes">Programmes et examens</a></li><li class="tag tag-pedagogie"><a href="/webtv/?theme=pedagogie">Pédagogie et recherche</a></li>    </ul>
+    <h3><a href="https://tube-institutionnel.apps.education.fr/w/mw3dQY8eVQDW66djUpx73h" rel="noopener">Novembre 2026 : 4 pages_fractions</a></h3>
+    <p class="vsrc"><a href="https://tube-institutionnel.apps.education.fr/" rel="noopener">Circo Puy Haut-Velay</a> · PeerTube</p>
+<p>Partage d&#39;un document de travail sur les fractions, publié par une circonscription.</p>    <p class="meta">Autre · Mathématiques<br>Publiée le 25 novembre 2026, repérée le 7 décembre 2026 · 1 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-youtube-izIdXLP4Ecs">
+  <a class="vplay" href="https://www.youtube.com/watch?v=izIdXLP4Ecs" data-embed="https://www.youtube-nocookie.com/embed/izIdXLP4Ecs?autoplay=1&amp;rel=0" rel="noopener" aria-label="Lire la vidéo : L’ingénierie pédagogique, c’est le métier des profs ? - Parlons pratiques #68">
+<img src="/webtv/vignettes/youtube-izIdXLP4Ecs.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-pedagogie"><a href="/webtv/?theme=pedagogie">Pédagogie et recherche</a></li><li class="tag tag-debat"><a href="/webtv/?theme=debat">Débat public</a></li><li class="tag tag-level"><a href="/webtv/?niveau=tous">Tous niveaux</a></li>    </ul>
+    <h3><a href="https://www.youtube.com/watch?v=izIdXLP4Ecs" rel="noopener">L’ingénierie pédagogique, c’est le métier des profs ? - Parlons pratiques #68</a></h3>
+    <p class="vsrc"><a href="https://www.youtube.com/channel/UCww2Dlet6IoU2_eXmVL0RJQ" rel="noopener">Réseau Canopé</a> · YouTube</p>
+<p>Un chercheur en sciences de l&#39;éducation met en regard le vocabulaire de la recherche et celui de la classe pour concevoir une séquence : objectifs, découpage, modalités et temps de reprise. L&#39;épisode interroge l&#39;écart entre temps d&#39;enseignement et temps d&#39;apprentissage.</p>    <p class="meta">Autre · Toutes disciplines<br>Publiée le 25 novembre 2026, repérée le 7 décembre 2026 · 263 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-youtube-hfYAiw0DJHk">
+  <a class="vplay" href="https://www.youtube.com/watch?v=hfYAiw0DJHk" data-embed="https://www.youtube-nocookie.com/embed/hfYAiw0DJHk?autoplay=1&amp;rel=0" rel="noopener" aria-label="Lire la vidéo : Enseigner l’EMC en anglais pour prévenir le harcèlement scolaire - Les énergies scolaires #211">
+<img src="/webtv/vignettes/youtube-hfYAiw0DJHk.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-pedagogie"><a href="/webtv/?theme=pedagogie">Pédagogie et recherche</a></li><li class="tag tag-programmes"><a href="/webtv/?theme=programmes">Programmes et examens</a></li><li class="tag tag-level"><a href="/webtv/?niveau=elementaire">Élémentaire</a></li>    </ul>
+    <h3><a href="https://www.youtube.com/watch?v=hfYAiw0DJHk" rel="noopener">Enseigner l’EMC en anglais pour prévenir le harcèlement scolaire - Les énergies scolaires #211</a></h3>
+    <p class="vsrc"><a href="https://www.youtube.com/channel/UCww2Dlet6IoU2_eXmVL0RJQ" rel="noopener">Réseau Canopé</a> · YouTube</p>
+<p>Une professeure des écoles enseigne l&#39;EMC en anglais à des élèves de CM1-CM2 grâce à des jeux de rôle, des activités coopératives et un travail sur les émotions. L&#39;objectif est de prévenir le harcèlement scolaire dans le cadre du projet européen Emile.</p>    <p class="meta">Témoignage · Histoire-géographie et EMC · Langues vivantes<br>Publiée le 18 novembre 2026, repérée le 7 décembre 2026 · 636 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-youtube-jgymcJkLyk4">
+  <a class="vplay" href="https://www.youtube.com/watch?v=jgymcJkLyk4" data-embed="https://www.youtube-nocookie.com/embed/jgymcJkLyk4?autoplay=1&amp;rel=0" rel="noopener" aria-label="Lire la vidéo : Cérémonie de passage au CP : comment impliquer les parents pour une transition réussie ?">
+<img src="/webtv/vignettes/youtube-jgymcJkLyk4.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-pedagogie"><a href="/webtv/?theme=pedagogie">Pédagogie et recherche</a></li><li class="tag tag-organisation"><a href="/webtv/?theme=organisation">Organisation scolaire</a></li><li class="tag tag-level"><a href="/webtv/?niveau=maternelle">Maternelle</a></li><li class="tag tag-level"><a href="/webtv/?niveau=elementaire">Élémentaire</a></li>    </ul>
+    <h3><a href="https://www.youtube.com/watch?v=jgymcJkLyk4" rel="noopener">Cérémonie de passage au CP : comment impliquer les parents pour une transition réussie ?</a></h3>
+    <p class="vsrc"><a href="https://www.youtube.com/channel/UCww2Dlet6IoU2_eXmVL0RJQ" rel="noopener">Réseau Canopé</a> · YouTube</p>
+<p>Une école des Hautes-Alpes organise une cérémonie de passage de la grande section au CP, construite avec les familles et l&#39;équipe éducative. Le directeur explique comment ce rituel renforce la coéducation et apaise la transition maternelle-CP.</p>    <p class="meta">Témoignage · Toutes disciplines<br>Publiée le 11 novembre 2026, repérée le 7 décembre 2026 · 264 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-youtube-dYZqJUP9l04">
+  <a class="vplay" href="https://www.youtube.com/watch?v=dYZqJUP9l04" data-embed="https://www.youtube-nocookie.com/embed/dYZqJUP9l04?autoplay=1&amp;rel=0" rel="noopener" aria-label="Lire la vidéo : La cybersécurité à l’École et à l’université au périscope">
+<img src="/webtv/vignettes/youtube-dYZqJUP9l04.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-numerique"><a href="/webtv/?theme=numerique">Numérique et IA</a></li><li class="tag tag-organisation"><a href="/webtv/?theme=organisation">Organisation scolaire</a></li>    </ul>
+    <h3><a href="https://www.youtube.com/watch?v=dYZqJUP9l04" rel="noopener">La cybersécurité à l’École et à l’université au périscope</a></h3>
+    <p class="vsrc"><a href="https://www.youtube.com/channel/UClt-cCRNggm6ukSTOM5Cyig" rel="noopener">IH2EF - Institut des hautes études de l&#39;éducation et de la formation</a> · YouTube</p>
+<p>Émission sur les enjeux de cybersécurité pour l&#39;École et l&#39;université, leurs impacts sur la continuité pédagogique, la protection des données et la formation des personnels.</p>    <p class="meta">Débat<br>Publiée le 10 novembre 2026, repérée le 7 décembre 2026 · 222 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-youtube-Jwmi1RukY34">
+  <a class="vplay" href="https://www.youtube.com/watch?v=Jwmi1RukY34" data-embed="https://www.youtube-nocookie.com/embed/Jwmi1RukY34?autoplay=1&amp;rel=0" rel="noopener" aria-label="Lire la vidéo : Canotech - Les trois dimensions de la communication face à un public">
+<img src="/webtv/vignettes/youtube-Jwmi1RukY34.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-pedagogie"><a href="/webtv/?theme=pedagogie">Pédagogie et recherche</a></li>    </ul>
+    <h3><a href="https://www.youtube.com/watch?v=Jwmi1RukY34" rel="noopener">Canotech - Les trois dimensions de la communication face à un public</a></h3>
+    <p class="vsrc"><a href="https://www.youtube.com/channel/UCww2Dlet6IoU2_eXmVL0RJQ" rel="noopener">Réseau Canopé</a> · YouTube</p>
+<p>Présentation des trois dimensions de la communication (verbale, non verbale, paraverbale) et de techniques pour améliorer la communication en classe.</p>    <p class="meta">Conférence<br>Publiée le 9 novembre 2026, repérée le 7 décembre 2026 · 428 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-youtube-HXGfOK6hx2U">
+  <a class="vplay" href="https://www.youtube.com/watch?v=HXGfOK6hx2U" data-embed="https://www.youtube-nocookie.com/embed/HXGfOK6hx2U?autoplay=1&amp;rel=0" rel="noopener" aria-label="Lire la vidéo : Canotech - Qu’est-ce que l’enseignement explicite ?">
+<img src="/webtv/vignettes/youtube-HXGfOK6hx2U.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-pedagogie"><a href="/webtv/?theme=pedagogie">Pédagogie et recherche</a></li>    </ul>
+    <h3><a href="https://www.youtube.com/watch?v=HXGfOK6hx2U" rel="noopener">Canotech - Qu’est-ce que l’enseignement explicite ?</a></h3>
+    <p class="vsrc"><a href="https://www.youtube.com/channel/UCww2Dlet6IoU2_eXmVL0RJQ" rel="noopener">Réseau Canopé</a> · YouTube</p>
+<p>Présentation de l&#39;enseignement explicite, méthode en trois étapes visant à guider progressivement les élèves vers l&#39;autonomie en allégeant leur charge cognitive.</p>    <p class="meta">Autre<br>Publiée le 9 novembre 2026, repérée le 7 décembre 2026 · 1 412 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-youtube-mvNDwcpYT98">
+  <a class="vplay" href="https://www.youtube.com/watch?v=mvNDwcpYT98" data-embed="https://www.youtube-nocookie.com/embed/mvNDwcpYT98?autoplay=1&amp;rel=0" rel="noopener" aria-label="Lire la vidéo : Canotech - Quelles sont les postures enseignantes ?">
+<img src="/webtv/vignettes/youtube-mvNDwcpYT98.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-pedagogie"><a href="/webtv/?theme=pedagogie">Pédagogie et recherche</a></li>    </ul>
+    <h3><a href="https://www.youtube.com/watch?v=mvNDwcpYT98" rel="noopener">Canotech - Quelles sont les postures enseignantes ?</a></h3>
+    <p class="vsrc"><a href="https://www.youtube.com/channel/UCww2Dlet6IoU2_eXmVL0RJQ" rel="noopener">Réseau Canopé</a> · YouTube</p>
+<p>Film d&#39;animation présentant six postures enseignantes, leurs caractéristiques et leurs effets sur le climat de classe, inspiré des travaux de Dominique Bucheton.</p>    <p class="meta">Autre<br>Publiée le 9 novembre 2026, repérée le 7 décembre 2026 · 842 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-youtube-a8rlrSkjQhU">
+  <a class="vplay" href="https://www.youtube.com/watch?v=a8rlrSkjQhU" data-embed="https://www.youtube-nocookie.com/embed/a8rlrSkjQhU?autoplay=1&amp;rel=0" rel="noopener" aria-label="Lire la vidéo : Canotech - Les micros-gestes et postures de l’enseignant">
+<img src="/webtv/vignettes/youtube-a8rlrSkjQhU.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-pedagogie"><a href="/webtv/?theme=pedagogie">Pédagogie et recherche</a></li>    </ul>
+    <h3><a href="https://www.youtube.com/watch?v=a8rlrSkjQhU" rel="noopener">Canotech - Les micros-gestes et postures de l’enseignant</a></h3>
+    <p class="vsrc"><a href="https://www.youtube.com/channel/UCww2Dlet6IoU2_eXmVL0RJQ" rel="noopener">Réseau Canopé</a> · YouTube</p>
+<p>Présentation de l&#39;importance de la maîtrise des micro-gestes et de la posture de l&#39;enseignant pour instaurer une relation éducative de qualité.</p>    <p class="meta">Conférence<br>Publiée le 9 novembre 2026, repérée le 7 décembre 2026 · 679 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-youtube-iDHsmKUd450">
+  <a class="vplay" href="https://www.youtube.com/watch?v=iDHsmKUd450" data-embed="https://www.youtube-nocookie.com/embed/iDHsmKUd450?autoplay=1&amp;rel=0" rel="noopener" aria-label="Lire la vidéo : Canotech - L&#39;intelligence artificielle conversationnelle comme assistant du pédagogue">
+<img src="/webtv/vignettes/youtube-iDHsmKUd450.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-numerique"><a href="/webtv/?theme=numerique">Numérique et IA</a></li><li class="tag tag-pedagogie"><a href="/webtv/?theme=pedagogie">Pédagogie et recherche</a></li>    </ul>
+    <h3><a href="https://www.youtube.com/watch?v=iDHsmKUd450" rel="noopener">Canotech - L&#39;intelligence artificielle conversationnelle comme assistant du pédagogue</a></h3>
+    <p class="vsrc"><a href="https://www.youtube.com/channel/UCww2Dlet6IoU2_eXmVL0RJQ" rel="noopener">Réseau Canopé</a> · YouTube</p>
+<p>Tutoriel présentant comment utiliser les IA conversationnelles comme assistant du pédagogue pour proposer un apprentissage plus individualisé aux élèves.</p>    <p class="meta">Tutoriel<br>Publiée le 9 novembre 2026, repérée le 7 décembre 2026 · 601 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-youtube-1hZ7b-K87-Q">
+  <a class="vplay" href="https://www.youtube.com/watch?v=1hZ7b-K87-Q" data-embed="https://www.youtube-nocookie.com/embed/1hZ7b-K87-Q?autoplay=1&amp;rel=0" rel="noopener" aria-label="Lire la vidéo : Le bullshit managérial : de quoi parle-t-on ?">
+<img src="/webtv/vignettes/youtube-1hZ7b-K87-Q.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-organisation"><a href="/webtv/?theme=organisation">Organisation scolaire</a></li><li class="tag tag-debat"><a href="/webtv/?theme=debat">Débat public</a></li>    </ul>
+    <h3><a href="https://www.youtube.com/watch?v=1hZ7b-K87-Q" rel="noopener">Le bullshit managérial : de quoi parle-t-on ?</a></h3>
+    <p class="vsrc"><a href="https://www.youtube.com/channel/UClt-cCRNggm6ukSTOM5Cyig" rel="noopener">IH2EF - Institut des hautes études de l&#39;éducation et de la formation</a> · YouTube</p>
+<p>Intervention sur le phénomène du « bullshit management » dans les organisations, notamment éducatives, et sur les conditions d&#39;un pilotage plus ancré dans le travail réel et le dialogue professionnel.</p>    <p class="meta">Conférence<br>Publiée le 21 septembre 2026, repérée le 7 décembre 2026 · 570 vues</p>
+  </div>
+</article>
+<article class="vcard" id="v-youtube-7_ROfnavjjY">
+  <a class="vplay" href="https://www.youtube.com/watch?v=7_ROfnavjjY" data-embed="https://www.youtube-nocookie.com/embed/7_ROfnavjjY?autoplay=1&amp;rel=0" rel="noopener" aria-label="Lire la vidéo : Devenir personnel de direction troisième concours au périscope">
+<img src="/webtv/vignettes/youtube-7_ROfnavjjY.jpg" alt="" width="320" height="180" loading="lazy">    <span class="vplay-icon" aria-hidden="true"></span>
+  </a>
+  <div class="vbody">
+    <ul class="tags">
+<li class="tag tag-organisation"><a href="/webtv/?theme=organisation">Organisation scolaire</a></li><li class="tag tag-marche"><a href="/webtv/?theme=marche">Marchés et entreprises</a></li>    </ul>
+    <h3><a href="https://www.youtube.com/watch?v=7_ROfnavjjY" rel="noopener">Devenir personnel de direction troisième concours au périscope</a></h3>
+    <p class="vsrc"><a href="https://www.youtube.com/channel/UClt-cCRNggm6ukSTOM5Cyig" rel="noopener">IH2EF - Institut des hautes études de l&#39;éducation et de la formation</a> · YouTube</p>
+<p>Présentation du troisième concours de recrutement des personnels de direction, de son attractivité, de l&#39;accompagnement des candidats et de témoignages de binômes de terrain.</p>    <p class="meta">Débat<br>Publiée le 15 juillet 2026, repérée le 7 décembre 2026 · 843 vues</p>
+  </div>
+</article>
+</div>
+<p class="empty" id="aucune-video" hidden>Aucune vidéo ne correspond à cette recherche pour l'instant.</p>
+<p class="vmore-wrap"><button type="button" class="button" id="vmore" hidden>Afficher plus de vidéos</button></p>
+</section>
+
+<section id="tendances" class="vtrends">
+<h2><span class="hl">Tendances</span></h2>
+<ul class="figures">
+  <li><strong>60</strong>vidéos retenues</li>
+  <li><strong>60</strong>repérées ces 30 derniers jours</li>
+  <li><strong>27</strong>chaînes</li>
+</ul>
+<h3>Vidéos publiées par mois</h3>
+<p class="meta">De janv. 26 à déc. 26, selon la date de publication.</p>
+<div class="vbars" role="img" aria-label="Vidéos publiées par mois : janv. 26 0, févr. 26 1, mars 26 1, avr. 26 2, mai 26 1, juin 26 1, juil. 26 1, août 26 0, sept. 26 1, oct. 26 0, nov. 26 20, déc. 26 26">
+  <div class="vbar" title="janv. 26 : 0 vidéo"><span class="vbar-n"></span><span class="vbar-fill" style="height: 0.0%"></span><span class="vbar-m">janv. 26</span></div>
+  <div class="vbar" title="févr. 26 : 1 vidéo"><span class="vbar-n">1</span><span class="vbar-fill" style="height: 3.8%"></span><span class="vbar-m">févr. 26</span></div>
+  <div class="vbar" title="mars 26 : 1 vidéo"><span class="vbar-n">1</span><span class="vbar-fill" style="height: 3.8%"></span><span class="vbar-m">mars 26</span></div>
+  <div class="vbar" title="avr. 26 : 2 vidéos"><span class="vbar-n">2</span><span class="vbar-fill" style="height: 7.7%"></span><span class="vbar-m">avr. 26</span></div>
+  <div class="vbar" title="mai 26 : 1 vidéo"><span class="vbar-n">1</span><span class="vbar-fill" style="height: 3.8%"></span><span class="vbar-m">mai 26</span></div>
+  <div class="vbar" title="juin 26 : 1 vidéo"><span class="vbar-n">1</span><span class="vbar-fill" style="height: 3.8%"></span><span class="vbar-m">juin 26</span></div>
+  <div class="vbar" title="juil. 26 : 1 vidéo"><span class="vbar-n">1</span><span class="vbar-fill" style="height: 3.8%"></span><span class="vbar-m">juil. 26</span></div>
+  <div class="vbar" title="août 26 : 0 vidéo"><span class="vbar-n"></span><span class="vbar-fill" style="height: 0.0%"></span><span class="vbar-m">août 26</span></div>
+  <div class="vbar" title="sept. 26 : 1 vidéo"><span class="vbar-n">1</span><span class="vbar-fill" style="height: 3.8%"></span><span class="vbar-m">sept. 26</span></div>
+  <div class="vbar" title="oct. 26 : 0 vidéo"><span class="vbar-n"></span><span class="vbar-fill" style="height: 0.0%"></span><span class="vbar-m">oct. 26</span></div>
+  <div class="vbar" title="nov. 26 : 20 vidéos"><span class="vbar-n">20</span><span class="vbar-fill" style="height: 76.9%"></span><span class="vbar-m">nov. 26</span></div>
+  <div class="vbar" title="déc. 26 : 26 vidéos"><span class="vbar-n">26</span><span class="vbar-fill" style="height: 100.0%"></span><span class="vbar-m">déc. 26</span></div>
+</div>
+<h3>Thèmes : les trois derniers mois face aux trois précédents</h3>
+<div class="table-wrap">
+<table class="holders vthemes">
+  <thead><tr><th scope="col">Thème</th><th scope="col">Sur douze mois</th><th scope="col">3 derniers mois</th><th scope="col">3 mois précédents</th><th scope="col">Évolution</th></tr></thead>
+  <tbody>
+  <tr>
+    <th scope="row"><a href="/webtv/?theme=pedagogie">Pédagogie et recherche</a></th>
+    <td><span class="vspark" aria-hidden="true"><span title="janv. 26 : 0" style="height: 0.0%"></span><span title="févr. 26 : 0" style="height: 0.0%"></span><span title="mars 26 : 1" style="height: 7.1%"></span><span title="avr. 26 : 1" style="height: 7.1%"></span><span title="mai 26 : 1" style="height: 7.1%"></span><span title="juin 26 : 0" style="height: 0.0%"></span><span title="juil. 26 : 0" style="height: 0.0%"></span><span title="août 26 : 0" style="height: 0.0%"></span><span title="sept. 26 : 0" style="height: 0.0%"></span><span title="oct. 26 : 0" style="height: 0.0%"></span><span title="nov. 26 : 14" style="height: 100.0%"></span><span title="déc. 26 : 14" style="height: 100.0%"></span></span></td>
+    <td>28</td><td>0</td><td>nouveau</td>
+  </tr>
+  <tr>
+    <th scope="row"><a href="/webtv/?theme=numerique">Numérique et IA</a></th>
+    <td><span class="vspark" aria-hidden="true"><span title="janv. 26 : 0" style="height: 0.0%"></span><span title="févr. 26 : 0" style="height: 0.0%"></span><span title="mars 26 : 0" style="height: 0.0%"></span><span title="avr. 26 : 0" style="height: 0.0%"></span><span title="mai 26 : 1" style="height: 8.3%"></span><span title="juin 26 : 0" style="height: 0.0%"></span><span title="juil. 26 : 0" style="height: 0.0%"></span><span title="août 26 : 0" style="height: 0.0%"></span><span title="sept. 26 : 0" style="height: 0.0%"></span><span title="oct. 26 : 0" style="height: 0.0%"></span><span title="nov. 26 : 7" style="height: 58.3%"></span><span title="déc. 26 : 12" style="height: 100.0%"></span></span></td>
+    <td>19</td><td>0</td><td>nouveau</td>
+  </tr>
+  <tr>
+    <th scope="row"><a href="/webtv/?theme=organisation">Organisation scolaire</a></th>
+    <td><span class="vspark" aria-hidden="true"><span title="janv. 26 : 0" style="height: 0.0%"></span><span title="févr. 26 : 1" style="height: 12.5%"></span><span title="mars 26 : 1" style="height: 12.5%"></span><span title="avr. 26 : 2" style="height: 25.0%"></span><span title="mai 26 : 0" style="height: 0.0%"></span><span title="juin 26 : 1" style="height: 12.5%"></span><span title="juil. 26 : 1" style="height: 12.5%"></span><span title="août 26 : 0" style="height: 0.0%"></span><span title="sept. 26 : 1" style="height: 12.5%"></span><span title="oct. 26 : 0" style="height: 0.0%"></span><span title="nov. 26 : 7" style="height: 87.5%"></span><span title="déc. 26 : 8" style="height: 100.0%"></span></span></td>
+    <td>15</td><td>2</td><td>en hausse</td>
+  </tr>
+  <tr>
+    <th scope="row"><a href="/webtv/?theme=programmes">Programmes et examens</a></th>
+    <td><span class="vspark" aria-hidden="true"><span title="janv. 26 : 0" style="height: 0.0%"></span><span title="févr. 26 : 1" style="height: 20.0%"></span><span title="mars 26 : 0" style="height: 0.0%"></span><span title="avr. 26 : 1" style="height: 20.0%"></span><span title="mai 26 : 0" style="height: 0.0%"></span><span title="juin 26 : 1" style="height: 20.0%"></span><span title="juil. 26 : 0" style="height: 0.0%"></span><span title="août 26 : 0" style="height: 0.0%"></span><span title="sept. 26 : 0" style="height: 0.0%"></span><span title="oct. 26 : 0" style="height: 0.0%"></span><span title="nov. 26 : 5" style="height: 100.0%"></span><span title="déc. 26 : 4" style="height: 80.0%"></span></span></td>
+    <td>9</td><td>0</td><td>nouveau</td>
+  </tr>
+  <tr>
+    <th scope="row"><a href="/webtv/?theme=debat">Débat public</a></th>
+    <td><span class="vspark" aria-hidden="true"><span title="janv. 26 : 0" style="height: 0.0%"></span><span title="févr. 26 : 0" style="height: 0.0%"></span><span title="mars 26 : 0" style="height: 0.0%"></span><span title="avr. 26 : 0" style="height: 0.0%"></span><span title="mai 26 : 0" style="height: 0.0%"></span><span title="juin 26 : 0" style="height: 0.0%"></span><span title="juil. 26 : 0" style="height: 0.0%"></span><span title="août 26 : 0" style="height: 0.0%"></span><span title="sept. 26 : 1" style="height: 20.0%"></span><span title="oct. 26 : 0" style="height: 0.0%"></span><span title="nov. 26 : 3" style="height: 60.0%"></span><span title="déc. 26 : 5" style="height: 100.0%"></span></span></td>
+    <td>8</td><td>1</td><td>en hausse</td>
+  </tr>
+  <tr>
+    <th scope="row"><a href="/webtv/?theme=marche">Marchés et entreprises</a></th>
+    <td><span class="vspark" aria-hidden="true"><span title="janv. 26 : 0" style="height: 0.0%"></span><span title="févr. 26 : 0" style="height: 0.0%"></span><span title="mars 26 : 0" style="height: 0.0%"></span><span title="avr. 26 : 0" style="height: 0.0%"></span><span title="mai 26 : 0" style="height: 0.0%"></span><span title="juin 26 : 0" style="height: 0.0%"></span><span title="juil. 26 : 1" style="height: 100.0%"></span><span title="août 26 : 0" style="height: 0.0%"></span><span title="sept. 26 : 0" style="height: 0.0%"></span><span title="oct. 26 : 0" style="height: 0.0%"></span><span title="nov. 26 : 0" style="height: 0.0%"></span><span title="déc. 26 : 0" style="height: 0.0%"></span></span></td>
+    <td>0</td><td>1</td><td>trop peu de vidéos</td>
+  </tr>
+  </tbody>
+</table>
+</div>
+<p>Formats les plus fréquents ces trois derniers mois : autre (13), présentation d&#39;outil (9), conférence (8), tutoriel (8).</p>
+<p class="meta">Sources : chaînes YouTube et PeerTube suivies par l'observatoire, dont les tubes de l'Éducation nationale (apps.education.fr) et les chaînes d'enseignants trouvées sur leurs blogs. Le tri lit le titre et la description de chaque vidéo, pas son contenu.</p>
+</section>
+<script type="application/json" id="vlabels">{"di": {"arts": "Arts", "documentation": "Documentation et EMI", "eps": "EPS", "francais": "Fran\u00e7ais", "histoire_geo_emc": "Histoire-g\u00e9ographie et EMC", "informatique": "Informatique et NSI", "langues": "Langues vivantes", "mathematiques": "Math\u00e9matiques", "orientation": "Orientation", "philosophie": "Philosophie", "sciences": "Sciences", "ses_eco_gestion": "SES, \u00e9conomie, gestion", "technologie": "Technologie", "transversal": "Toutes disciplines", "voie_pro": "Enseignement professionnel"}, "f": {"autre": "Autre", "conference": "Conf\u00e9rence", "cours": "Cours", "debat": "D\u00e9bat", "institutionnel": "Institutionnel", "presentation_outil": "Pr\u00e9sentation d\u0027outil", "reportage": "Reportage", "seance_en_classe": "S\u00e9ance en classe", "temoignage": "T\u00e9moignage", "tutoriel": "Tutoriel"}, "lv": {"college": "Coll\u00e8ge", "elementaire": "\u00c9l\u00e9mentaire", "lycee_general": "Lyc\u00e9e", "lycee_pro": "Voie professionnelle", "maternelle": "Maternelle", "superieur": "Sup\u00e9rieur", "tous": "Tous niveaux"}, "th": {"debat": "D\u00e9bat public", "financement": "Moyens et financement", "marche": "March\u00e9s et entreprises", "numerique": "Num\u00e9rique et IA", "organisation": "Organisation scolaire", "pedagogie": "P\u00e9dagogie et recherche", "programmes": "Programmes et examens"}}</script>
+<script src="/static/webtv.js" defer></script>
+</main>
+<footer class="site-footer">
+<div class="footer-giant" aria-hidden="true">école</div>  <div class="wrap">
+    <p>Synthèses rédigées à partir de sources publiques, avec l'aide d'outils d'intelligence artificielle. Chaque fiche renvoie à ses sources : consultez-les avant toute décision.</p>
+    <p><a href="/methode/">Méthode</a> · <a href="/mentions-legales/">Mentions légales</a> · <a href="/flux.xml">Flux RSS</a></p>
+  </div>
+</footer>
+</body>
+</html>
