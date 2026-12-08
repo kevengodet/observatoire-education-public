@@ -190,3 +190,8 @@ section h2 a.hl:hover { text-decoration-color: currentColor; }
 .mchart .val { text-anchor: middle; fill: #222; }
 .inline-counts { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
 .inline-counts .count { color: #777; }
+
+/* Boîte à outils : « Pour aller plus loin » des notes et dossiers */
+.further { border-top: 1px solid var(--line); margin-top: 14px; padding-top: 8px; }
+.further-title { font: bold 12px/1.6 var(--sans); text-transform: uppercase; letter-spacing: .05em; margin: 4px 0; }
+.dossier-points li { margin: 8px 0; }

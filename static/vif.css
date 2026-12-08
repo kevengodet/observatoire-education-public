@@ -299,3 +299,9 @@ button.chip { border: 0; cursor: pointer; }
 .inline-counts .count { color: var(--soft); margin-left: 4px; }
 .inline-counts a { text-decoration: none; }
 @media (max-width: 640px) { .baro th:nth-child(4), .baro td:nth-child(4) { display: none; } .baro td:nth-child(2) { width: auto; } }
+
+/* Boîte à outils : « Pour aller plus loin » des notes et dossiers */
+.further { border-top: 1px solid var(--line, #e3ddd3); margin-top: 14px; padding-top: 8px; font-size: 15.5px; }
+.further-title { font: 600 13px/1.4 var(--display); text-transform: uppercase; letter-spacing: .08em; margin: 4px 0; }
+.further ul, .timeline-list, .method-list { margin: 4px 0; padding-left: 1.1em; }
+.dossier-points li { margin: 8px 0; }
