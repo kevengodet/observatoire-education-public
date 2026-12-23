@@ -17,29 +17,39 @@
   <link rel="icon" href="/static/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="icon" href="/static/icon-192.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
-  <link rel="preload" href="/static/fonts/montserrat-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/static/fonts-vif.css">
-  <link rel="stylesheet" href="/static/vif.css">
+  <link rel="preload" href="/static/fonts/public-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/fonts-sobre.css">
+  <link rel="stylesheet" href="/static/sobre.css">
+  <link rel="stylesheet" href="/static/commun.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
-<body class="theme-vif">
+<body class="theme-sobre">
 <a class="skip" href="#contenu">Aller au contenu</a>
 <header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="/"><img class="logo" src="/static/logo.png" width="103" height="112" alt="">Observatoire de l&#39;éducation</a>
-    <nav aria-label="Navigation principale">
-      <a href="/sujets/">Sujets</a>
-      <a href="/tendances/">Tendances</a>
-      <a href="/webtv/">Web TV</a>
-      <a href="/barometre/">Baromètre</a>
-      <a href="/boite-a-outils/">Boîte à outils</a>
-<a href="/ressources/">Ressources</a>      <a href="/marches/">Marchés</a>
-      <a href="/entreprises/">Entreprises</a>
-      <a href="/solutions/">Solutions</a>
-      <a href="/agenda/" aria-current="page">Agenda</a>
-      <a href="/methode/">Méthode</a>
-      <a class="nav-search" href="/recherche/" title="Rechercher"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><span class="sr-only">Rechercher</span></a>
-    </nav>
+  <div class="wrap header-row">
+    <a class="brand" href="/"><img class="logo" src="/static/logo.png" width="103" height="112" alt=""><span>Observatoire de l&#39;éducation<span class="brand-tag">La veille sur l'école en France, sourcée et datée</span></span></a>
+    <div class="header-tools">
+      <a class="nav-search header-search" href="/recherche/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><span>Rechercher</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu"><span class="bars-icon" aria-hidden="true"></span>Menu</button>
+    </div>
   </div>
+  <nav class="site-nav" id="menu" aria-label="Navigation principale">
+    <ul class="wrap">
+<li><a href="/sujets/">Sujets</a></li>
+<li><a href="/tendances/">Tendances</a></li>
+<li><a href="/guides/">Guides</a></li>
+<li><a href="/emploi/">Emploi</a></li>
+<li><a href="/barometre/">Baromètre</a></li>
+<li><a href="/boite-a-outils/">Boîte à outils</a></li>
+<li><a href="/ressources/">Ressources</a></li>
+<li><a href="/webtv/">Web TV</a></li>
+<li><a href="/marches/">Marchés</a></li>
+<li><a href="/entreprises/">Entreprises</a></li>
+<li><a href="/solutions/">Solutions</a></li>
+<li><a href="/agenda/" aria-current="page">Agenda</a></li>
+<li><a href="/methode/">Méthode</a></li>
+    </ul>
+  </nav>
 </header>
 <main id="contenu" class="wrap">
 <div class="page-intro">
@@ -58,15 +68,15 @@
   </li>
   <li>
     <time datetime="2026-12">décembre 2026</time>
-    <span>Déploiement annoncé des filigranes numériques pour les contenus IA <a class="meta" href="/sujets/634-ia-dans-le-superieur-des-regles-d-usage-encore-floues-des-pistes-pour/">IA dans le supérieur : des règles d&#39;usage encore floues, des pistes pour former plutôt que sanctionner</a></span>
-  </li>
-  <li>
-    <time datetime="2026-12">décembre 2026</time>
     <span>Création de la délégation à l&#39;aménagement du territoire et à l&#39;anticipation <a class="meta" href="/sujets/85-baisse-des-effectifs-des-fermetures-de-classes-et-d-ecoles-inquietent/">Baisse des effectifs : fermetures de classes en zone rurale et carte scolaire pluriannuelle</a></span>
   </li>
   <li>
     <time datetime="2026-12">décembre 2026</time>
-    <span>Publication de la note DEPP sur les choix de spécialités <a class="meta" href="/sujets/603-specialites-au-lycee-les-mathematiques-choisies-par-65-des-eleves-de-p/">Spécialités au lycée : les mathématiques choisies par 65 % des élèves de première</a></span>
+    <span>Déploiement annoncé des filigranes numériques pour les contenus IA <a class="meta" href="/sujets/634-ia-dans-le-superieur-des-regles-d-usage-encore-floues-des-pistes-pour/">IA dans le supérieur : des règles d&#39;usage encore floues, des pistes pour former plutôt que sanctionner</a></span>
+  </li>
+  <li>
+    <time datetime="2026-12">décembre 2026</time>
+    <span>Publication de la note DEPP sur les choix de spécialités <a class="meta" href="/sujets/603-specialites-au-lycee-les-mathematiques-choisies-par-65-des-eleves-de-p/">Spécialités au lycée : les mathématiques choisies par 65 % des élèves de première</a></span>
   </li>
   <li>
     <time datetime="2026-12">décembre 2026</time>
@@ -79,10 +89,6 @@
   <li>
     <time datetime="2026-12">décembre 2026</time>
     <span>Promulgation attendue du PLFG 2026 (mi-décembre) <a class="meta" href="/sujets/22-universites-mobilisation-etudiante-et-inquietudes-sur-le-budget-a-l-au/">Universités : mobilisation étudiante et inquiétudes sur le budget à l&#39;automne 2026</a></span>
-  </li>
-  <li>
-    <time datetime="2026-12-22">22 décembre 2026</time>
-    <span>Publication de l&#39;article dans Le Monde <a class="meta" href="/sujets/572-prive-sous-contrat-le-se-unsa-veut-lier-financements-et-mixite-sociale/">Privé sous contrat : faut-il lier les financements à la mixité sociale ?</a></span>
   </li>
   <li>
     <time datetime="2026-12-28">28 décembre 2026</time>
@@ -110,6 +116,14 @@
   </li>
   <li>
     <time datetime="2027">2027</time>
+    <span>Distribution annuelle des fiches parents annoncée <a class="meta" href="/sujets/662-douze-fiches-sur-la-scolarite-annoncees-pour-les-parents-a-partir-de-2/">Douze fiches sur la scolarité annoncées pour les parents à partir de 2027</a></span>
+  </li>
+  <li>
+    <time datetime="2027">2027</time>
+    <span>Sortie prévue de l&#39;expérimentation <a class="meta" href="/sujets/582-paris-saclay-le-vote-d-orsay-bloque-le-futur-statut-de-grand-etablisse/">Paris-Saclay : le vote d&#39;Orsay bloque le futur statut de grand établissement</a></span>
+  </li>
+  <li>
+    <time datetime="2027">2027</time>
     <span>Semaine de l&#39;écriture 2027 <a class="meta" href="/sujets/592-semaine-de-l-ecriture-2027-un-concours-pour-promouvoir-l-ecriture-manu/">Semaine de l&#39;écriture 2027 : un concours pour promouvoir l&#39;écriture manuscrite</a></span>
   </li>
   <li>
@@ -118,7 +132,11 @@
   </li>
   <li>
     <time datetime="2027">2027</time>
-    <span>Sortie prévue de l&#39;expérimentation <a class="meta" href="/sujets/582-paris-saclay-le-vote-d-orsay-bloque-le-futur-statut-de-grand-etablisse/">Paris-Saclay : le vote d&#39;Orsay bloque le futur statut de grand établissement</a></span>
+    <span>Publication attendue des résultats de l&#39;enquête SSES sur l&#39;empathie <a class="meta" href="/sujets/363-l-ocde-plaide-pour-mesurer-le-bien-etre-et-les-competences-sociales-de/">L&#39;OCDE plaide pour mesurer le bien-être et les compétences sociales des élèves</a></span>
+  </li>
+  <li>
+    <time datetime="2027">2027</time>
+    <span>Publication des nouvelles estimations d&#39;alphabétisation compatibles avec plusieurs niveaux de définition (GEM, UIS, IIASA) <a class="meta" href="/sujets/377-alphabetisation-les-chiffres-mondiaux-masquent-des-niveaux-de-lecture/">Alphabétisation : les chiffres mondiaux masquent des niveaux de lecture faibles</a></span>
   </li>
   <li>
     <time datetime="2027">2027</time>
@@ -130,19 +148,35 @@
   </li>
   <li>
     <time datetime="2027">2027</time>
-    <span>Publication des nouvelles estimations d&#39;alphabétisation compatibles avec plusieurs niveaux de définition (GEM, UIS, IIASA) <a class="meta" href="/sujets/377-alphabetisation-les-chiffres-mondiaux-masquent-des-niveaux-de-lecture/">Alphabétisation : les chiffres mondiaux masquent des niveaux de lecture faibles</a></span>
-  </li>
-  <li>
-    <time datetime="2027">2027</time>
-    <span>Publication attendue des résultats de l&#39;enquête SSES sur l&#39;empathie <a class="meta" href="/sujets/363-l-ocde-plaide-pour-mesurer-le-bien-etre-et-les-competences-sociales-de/">L&#39;OCDE plaide pour mesurer le bien-être et les compétences sociales des élèves</a></span>
-  </li>
-  <li>
-    <time datetime="2027">2027</time>
     <span>Fermeture programmée de l&#39;INSPÉ de Chambéry <a class="meta" href="/sujets/280-inspe-de-chambery-un-depute-interroge-le-ministre-sur-sa-fermeture-en/">INSPÉ de Chambéry : un député interroge le ministre sur sa fermeture en 2027</a></span>
   </li>
   <li>
     <time datetime="2027">2027</time>
     <span>Suppression prévue de 95 ETP supplémentaires <a class="meta" href="/sujets/148-reseau-canope-le-sgen-cfdt-alerte-sur-des-suppressions-de-postes-et-un/">Réseau Canopé : le Sgen-CFDT alerte sur des suppressions de postes et une réorganisation</a></span>
+  </li>
+  <li>
+    <time datetime="2027-01">janvier 2027</time>
+    <span>Débat avec les organisations syndicales sur spécialités et coefficients <a class="meta" href="/sujets/1-mobilisation-lyceenne-blocus-sanctions-et-inquietudes-des-familles-dep/">Mouvement lycéen : un projet sur les conseils de discipline rejeté à l&#39;unanimité</a></span>
+  </li>
+  <li>
+    <time datetime="2027-01">janvier 2027</time>
+    <span>Retour à la normale attendu à la rentrée de janvier <a class="meta" href="/sujets/1-mobilisation-lyceenne-blocus-sanctions-et-inquietudes-des-familles-dep/">Mouvement lycéen : un projet sur les conseils de discipline rejeté à l&#39;unanimité</a></span>
+  </li>
+  <li>
+    <time datetime="2027-01">janvier 2027</time>
+    <span>CSA ministériel possible après le vote du budget, puis CSA académiques et conseils d&#39;administration <a class="meta" href="/sujets/532-elections-professionnelles-2026-la-fsu-en-tete-au-comite-social-du-min/">Élections professionnelles 2026 : la FSU reste en tête à l&#39;Éducation nationale</a></span>
+  </li>
+  <li>
+    <time datetime="2027-01">janvier 2027</time>
+    <span>Préavis de grève hebdomadaires annoncés par le SNES-FSU <a class="meta" href="/sujets/532-elections-professionnelles-2026-la-fsu-en-tete-au-comite-social-du-min/">Élections professionnelles 2026 : la FSU reste en tête à l&#39;Éducation nationale</a></span>
+  </li>
+  <li>
+    <time datetime="2027-01">janvier 2027</time>
+    <span>Envoi du questionnaire aux candidats (début 2027) <a class="meta" href="/sujets/508-presidentielle-2027-ce-que-disent-les-candidats-sur-l-autonomie-et-le/">Présidentielle 2027 : autonomie, statut des enseignants et chèque éducation en débat</a></span>
+  </li>
+  <li>
+    <time datetime="2027-01">janvier 2027</time>
+    <span>Budget 2027 de la Région Île-de-France (vote à confirmer) <a class="meta" href="/sujets/509-lycees-plusieurs-regions-revoient-leur-budget-a-la-baisse-ou-le-defend/">Budgets régionaux 2027 : des choix contrastés pour les lycées</a></span>
   </li>
   <li>
     <time datetime="2027-01">janvier 2027</time>
@@ -162,39 +196,15 @@
   </li>
   <li>
     <time datetime="2027-01">janvier 2027</time>
+    <span>Vote des conseils d&#39;école sur la semaine de quatre ou cinq jours (début 2027) <a class="meta" href="/sujets/638-paris-les-conseils-d-ecole-voteront-debut-2027-sur-la-semaine-de-4-ou/">Paris : les conseils d&#39;école voteront début 2027 sur la semaine de 4 ou 5 jours</a></span>
+  </li>
+  <li>
+    <time datetime="2027-01">janvier 2027</time>
     <span>Début de la co-construction des offres entre facultés et IFSI <a class="meta" href="/sujets/628-etudes-de-sante-la-licence-portail-sante-remplacera-pass-et-las-en-202/">Études de santé : la licence portail santé remplacera PASS et LAS à la rentrée 2027</a></span>
   </li>
   <li>
     <time datetime="2027-01">janvier 2027</time>
     <span>Politique IA attendue dans le district de Decatur (Géorgie) <a class="meta" href="/sujets/633-ia-et-eleves-google-revoit-les-possibilites-de-desactivation-a-l-ecole/">IA et élèves : Google revoit les possibilités de désactivation à l&#39;école</a></span>
-  </li>
-  <li>
-    <time datetime="2027-01">janvier 2027</time>
-    <span>Envoi du questionnaire aux candidats (début 2027) <a class="meta" href="/sujets/508-presidentielle-2027-ce-que-disent-les-candidats-sur-l-autonomie-et-le/">Présidentielle 2027 : l&#39;école s&#39;installe dans le débat entre candidats</a></span>
-  </li>
-  <li>
-    <time datetime="2027-01">janvier 2027</time>
-    <span>Budget 2027 de la Région Île-de-France (vote à confirmer) <a class="meta" href="/sujets/509-lycees-plusieurs-regions-revoient-leur-budget-a-la-baisse-ou-le-defend/">Budgets régionaux 2027 : des choix contrastés pour les lycées</a></span>
-  </li>
-  <li>
-    <time datetime="2027-01">janvier 2027</time>
-    <span>Vote des conseils d&#39;école sur la semaine de quatre ou cinq jours (début 2027) <a class="meta" href="/sujets/638-paris-les-conseils-d-ecole-voteront-debut-2027-sur-la-semaine-de-4-ou/">Paris : les conseils d&#39;école voteront début 2027 sur la semaine de 4 ou 5 jours</a></span>
-  </li>
-  <li>
-    <time datetime="2027-01">janvier 2027</time>
-    <span>CSA ministériel possible après le vote du budget, puis CSA académiques et conseils d&#39;administration <a class="meta" href="/sujets/532-elections-professionnelles-2026-la-fsu-en-tete-au-comite-social-du-min/">Élections professionnelles 2026 : la FSU en tête, participation de 41,78 %</a></span>
-  </li>
-  <li>
-    <time datetime="2027-01">janvier 2027</time>
-    <span>Préavis de grève hebdomadaires annoncés par le SNES-FSU <a class="meta" href="/sujets/532-elections-professionnelles-2026-la-fsu-en-tete-au-comite-social-du-min/">Élections professionnelles 2026 : la FSU en tête, participation de 41,78 %</a></span>
-  </li>
-  <li>
-    <time datetime="2027-01">janvier 2027</time>
-    <span>Débat avec les organisations syndicales sur spécialités et coefficients <a class="meta" href="/sujets/1-mobilisation-lyceenne-blocus-sanctions-et-inquietudes-des-familles-dep/">Mobilisation lycéenne : où en est-on après neuf semaines de blocages ?</a></span>
-  </li>
-  <li>
-    <time datetime="2027-01">janvier 2027</time>
-    <span>Retour à la normale attendu à la rentrée de janvier <a class="meta" href="/sujets/1-mobilisation-lyceenne-blocus-sanctions-et-inquietudes-des-familles-dep/">Mobilisation lycéenne : où en est-on après neuf semaines de blocages ?</a></span>
   </li>
   <li>
     <time datetime="2027-01">janvier 2027</time>
@@ -210,7 +220,7 @@
   </li>
   <li>
     <time datetime="2027-01">janvier 2027</time>
-    <span>Budget des lycées de la Région Sud prévu pour 2027 <a class="meta" href="/sujets/504-lycees-la-region-sud-annonce-364-m-pour-2027-et-l-etat-un-plan-contre/">Lycées : les Régions annoncent leurs budgets 2027 et le ministère un plan pour le confort thermique</a></span>
+    <span>Dévoilement de la marraine et du parrain de la SOP <a class="meta" href="/sujets/556-semaine-olympique-et-paralympique-2027-rendez-vous-du-30-mars-au-3-avr/">Semaine olympique et paralympique 2027 : rendez-vous du 30 mars au 3 avril</a></span>
   </li>
   <li>
     <time datetime="2027-01">janvier 2027</time>
@@ -218,11 +228,11 @@
   </li>
   <li>
     <time datetime="2027-01">janvier 2027</time>
-    <span>Dévoilement de la marraine et du parrain de la SOP <a class="meta" href="/sujets/556-semaine-olympique-et-paralympique-2027-rendez-vous-du-30-mars-au-3-avr/">Semaine olympique et paralympique 2027 : rendez-vous du 30 mars au 3 avril</a></span>
+    <span>Budget des lycées de la Région Sud prévu pour 2027 <a class="meta" href="/sujets/504-lycees-la-region-sud-annonce-364-m-pour-2027-et-l-etat-un-plan-contre/">Lycées : les Régions annoncent leurs budgets 2027 et le ministère un plan pour le confort thermique</a></span>
   </li>
   <li>
     <time datetime="2027-01">janvier 2027</time>
-    <span>Efforts supplémentaires attendus pour Canopé en 2027 (date indicative) <a class="meta" href="/sujets/552-reseau-canope-le-ministere-confirme-des-suppressions-de-postes-et-un-n/">Réseau Canopé : le ministère confirme des suppressions de postes et un nouveau contrat</a></span>
+    <span>Début des financements Caisse des Dépôts pour bâtiments publics (5 milliards dès 2027) <a class="meta" href="/sujets/476-chaleur-10-000-etablissements-scolaires-a-adapter-et-examens-le-matin/">Chaleur à l&#39;école : 10 000 établissements à adapter d&#39;ici l&#39;été prochain</a></span>
   </li>
   <li>
     <time datetime="2027-01">janvier 2027</time>
@@ -230,7 +240,7 @@
   </li>
   <li>
     <time datetime="2027-01">janvier 2027</time>
-    <span>Début des financements Caisse des Dépôts pour bâtiments publics (5 milliards dès 2027) <a class="meta" href="/sujets/476-chaleur-10-000-etablissements-scolaires-a-adapter-et-examens-le-matin/">Chaleur à l&#39;école : 10 000 établissements à adapter d&#39;ici l&#39;été prochain</a></span>
+    <span>Efforts supplémentaires attendus pour Canopé en 2027 (date indicative) <a class="meta" href="/sujets/552-reseau-canope-le-ministere-confirme-des-suppressions-de-postes-et-un-n/">Réseau Canopé : le ministère confirme des suppressions de postes et un nouveau contrat</a></span>
   </li>
   <li>
     <time datetime="2027-01">janvier 2027</time>
@@ -258,6 +268,10 @@
   </li>
   <li>
     <time datetime="2027-01">janvier 2027</time>
+    <span>Prochaine note de surveillance (suivi du vote du budget et réforme de l&#39;accès au supérieur) <a class="meta" href="/sujets/24-que-recouvre-le-mot-orientation-dans-les-textes-officiels-de-2026/">Que recouvre le mot « orientation » dans les textes officiels de 2026 ?</a></span>
+  </li>
+  <li>
+    <time datetime="2027-01">janvier 2027</time>
     <span>Fin de la formation au lycée Ledoux <a class="meta" href="/sujets/131-a-besancon-des-lyceens-se-preparent-a-parcoursup-grace-a-un-jeu-de-car/">À Besançon, des lycéens se préparent à Parcoursup grâce à un jeu de cartes</a></span>
   </li>
   <li>
@@ -266,19 +280,15 @@
   </li>
   <li>
     <time datetime="2027-01">janvier 2027</time>
-    <span>Prochaine note de surveillance (suivi du vote du budget et réforme de l&#39;accès au supérieur) <a class="meta" href="/sujets/24-que-recouvre-le-mot-orientation-dans-les-textes-officiels-de-2026/">Que recouvre le mot « orientation » dans les textes officiels de 2026 ?</a></span>
-  </li>
-  <li>
-    <time datetime="2027-01">janvier 2027</time>
     <span>Reprise des discussions ministère et syndicats sur la fonctionnarisation des AESH <a class="meta" href="/sujets/58-aesh-les-deputes-votent-la-creation-d-un-corps-de-fonctionnaires-de-ca/">AESH : les députés votent la création d&#39;un corps de fonctionnaires de catégorie B</a></span>
   </li>
   <li>
     <time datetime="2027-01-01">1er janvier 2027</time>
-    <span>Budget 2027 : crédits couvrant 100 emplois seulement, sans assurance pour 2028 <a class="meta" href="/sujets/493-lycee-et-superieur-ce-que-le-gouvernement-annonce-pour-2027-et-2028/">Lycée et université : contrôle continu ajusté et 60 000 places annoncées</a></span>
+    <span>Préparation de la rentrée 2027 : concertations annoncées dès janvier <a class="meta" href="/sujets/1-mobilisation-lyceenne-blocus-sanctions-et-inquietudes-des-familles-dep/">Mouvement lycéen : un projet sur les conseils de discipline rejeté à l&#39;unanimité</a></span>
   </li>
   <li>
     <time datetime="2027-01-01">1er janvier 2027</time>
-    <span>Début de la préparation de rentrée 2027 selon le communiqué <a class="meta" href="/sujets/493-lycee-et-superieur-ce-que-le-gouvernement-annonce-pour-2027-et-2028/">Lycée et université : contrôle continu ajusté et 60 000 places annoncées</a></span>
+    <span>Reprise des groupes de travail académiques, objectif de concrétisations avant la fin de l&#39;année scolaire <a class="meta" href="/sujets/1-mobilisation-lyceenne-blocus-sanctions-et-inquietudes-des-familles-dep/">Mouvement lycéen : un projet sur les conseils de discipline rejeté à l&#39;unanimité</a></span>
   </li>
   <li>
     <time datetime="2027-01-01">1er janvier 2027</time>
@@ -294,15 +304,15 @@
   </li>
   <li>
     <time datetime="2027-01-01">1er janvier 2027</time>
-    <span>Actualisation prévue de la carte de l&#39;éducation prioritaire (horizon 2027) <a class="meta" href="/sujets/398-education-prioritaire-un-ouvrage-collectif-defend-la-politique-et-inte/">Éducation prioritaire : la révision de la carte attendue au plus tôt à la rentrée 2027</a></span>
-  </li>
-  <li>
-    <time datetime="2027-01-01">1er janvier 2027</time>
-    <span>Horizon de révision de la carte de l&#39;éducation prioritaire (2027) <a class="meta" href="/sujets/398-education-prioritaire-un-ouvrage-collectif-defend-la-politique-et-inte/">Éducation prioritaire : la révision de la carte attendue au plus tôt à la rentrée 2027</a></span>
-  </li>
-  <li>
-    <time datetime="2027-01-01">1er janvier 2027</time>
     <span>Application du nouveau taux de FCTVA pour les attributions versées <a class="meta" href="/sujets/512-budget-2027-ce-qui-est-prevu-pour-les-lycees-le-superieur-et-les-batim/">Budget 2027 adopté : ce qu&#39;il prévoit pour les lycéens et les étudiants</a></span>
+  </li>
+  <li>
+    <time datetime="2027-01-01">1er janvier 2027</time>
+    <span>Budget 2027 : crédits couvrant 100 emplois seulement, sans assurance pour 2028 <a class="meta" href="/sujets/493-lycee-et-superieur-ce-que-le-gouvernement-annonce-pour-2027-et-2028/">Lycée et université : contrôle continu ajusté et 60 000 places annoncées</a></span>
+  </li>
+  <li>
+    <time datetime="2027-01-01">1er janvier 2027</time>
+    <span>Début de la préparation de rentrée 2027 selon le communiqué <a class="meta" href="/sujets/493-lycee-et-superieur-ce-que-le-gouvernement-annonce-pour-2027-et-2028/">Lycée et université : contrôle continu ajusté et 60 000 places annoncées</a></span>
   </li>
   <li>
     <time datetime="2027-01-01">1er janvier 2027</time>
@@ -314,11 +324,11 @@
   </li>
   <li>
     <time datetime="2027-01-01">1er janvier 2027</time>
-    <span>Préparation de la rentrée 2027 : concertations annoncées dès janvier <a class="meta" href="/sujets/1-mobilisation-lyceenne-blocus-sanctions-et-inquietudes-des-familles-dep/">Mobilisation lycéenne : où en est-on après neuf semaines de blocages ?</a></span>
+    <span>Actualisation prévue de la carte de l&#39;éducation prioritaire (horizon 2027) <a class="meta" href="/sujets/398-education-prioritaire-un-ouvrage-collectif-defend-la-politique-et-inte/">Éducation prioritaire : la révision de la carte attendue au plus tôt à la rentrée 2027</a></span>
   </li>
   <li>
     <time datetime="2027-01-01">1er janvier 2027</time>
-    <span>Reprise des groupes de travail académiques, objectif de concrétisations avant la fin de l&#39;année scolaire <a class="meta" href="/sujets/1-mobilisation-lyceenne-blocus-sanctions-et-inquietudes-des-familles-dep/">Mobilisation lycéenne : où en est-on après neuf semaines de blocages ?</a></span>
+    <span>Horizon de révision de la carte de l&#39;éducation prioritaire (2027) <a class="meta" href="/sujets/398-education-prioritaire-un-ouvrage-collectif-defend-la-politique-et-inte/">Éducation prioritaire : la révision de la carte attendue au plus tôt à la rentrée 2027</a></span>
   </li>
   <li>
     <time datetime="2027-01-01">1er janvier 2027</time>
@@ -338,14 +348,6 @@
   </li>
   <li>
     <time datetime="2027-01-01">1er janvier 2027</time>
-    <span>Épreuves du bac et du brevet uniquement le matin à partir de la session 2027 <a class="meta" href="/sujets/194-canicule-a-l-ecole-plan-du-ministere-aides-financieres-et-examens-le-m/">Canicule à l&#39;école : plan du ministère, aides financières et examens le matin dès 2027</a></span>
-  </li>
-  <li>
-    <time datetime="2027-01-01">1er janvier 2027</time>
-    <span>Examens du bac et du brevet uniquement le matin à compter de la session 2027 <a class="meta" href="/sujets/194-canicule-a-l-ecole-plan-du-ministere-aides-financieres-et-examens-le-m/">Canicule à l&#39;école : plan du ministère, aides financières et examens le matin dès 2027</a></span>
-  </li>
-  <li>
-    <time datetime="2027-01-01">1er janvier 2027</time>
     <span>Échéance PLF 2027 pour le maintien du Pacte (négociations en cours) <a class="meta" href="/sujets/180-enseignement-agricole-le-ministere-veut-maintenir-le-pacte-enseignant/">Enseignement agricole : le ministère veut maintenir le Pacte enseignant en 2027</a></span>
   </li>
   <li>
@@ -362,15 +364,15 @@
   </li>
   <li>
     <time datetime="2027-01-01">1er janvier 2027</time>
-    <span>Association du Royaume-Uni à Erasmus+ prévue <a class="meta" href="/sujets/300-erasmus-le-royaume-uni-associe-au-programme-des-le-1er-janvier-2027/">Erasmus+ : le Royaume-Uni associé au programme dès le 1er janvier 2027</a></span>
+    <span>Épreuves du bac et du brevet uniquement le matin à partir de la session 2027 <a class="meta" href="/sujets/194-canicule-a-l-ecole-plan-du-ministere-aides-financieres-et-examens-le-m/">Canicule à l&#39;école : plan du ministère, aides financières et examens le matin dès 2027</a></span>
+  </li>
+  <li>
+    <time datetime="2027-01-01">1er janvier 2027</time>
+    <span>Examens du bac et du brevet uniquement le matin à compter de la session 2027 <a class="meta" href="/sujets/194-canicule-a-l-ecole-plan-du-ministere-aides-financieres-et-examens-le-m/">Canicule à l&#39;école : plan du ministère, aides financières et examens le matin dès 2027</a></span>
   </li>
   <li>
     <time datetime="2027-01-01">1er janvier 2027</time>
     <span>Date visée par la question pour une éventuelle revalorisation <a class="meta" href="/sujets/249-prime-d-equipement-informatique-des-enseignants-pas-de-hausse-prevue-e/">Prime d&#39;équipement informatique des enseignants : pas de hausse prévue en 2027</a></span>
-  </li>
-  <li>
-    <time datetime="2027-01-01">1er janvier 2027</time>
-    <span>Reprise nette prévue de 1 588 emplois d&#39;enseignants dans le PLF 2027 (selon la question) <a class="meta" href="/sujets/183-remplacement-des-enseignants-questions-de-deputes-et-reponse-du-minist/">Remplacement des enseignants : questions de députés et réponse du ministère</a></span>
   </li>
   <li>
     <time datetime="2027-01-01">1er janvier 2027</time>
@@ -386,6 +388,14 @@
   </li>
   <li>
     <time datetime="2027-01-01">1er janvier 2027</time>
+    <span>Reprise nette prévue de 1 588 emplois d&#39;enseignants dans le PLF 2027 (selon la question) <a class="meta" href="/sujets/183-remplacement-des-enseignants-questions-de-deputes-et-reponse-du-minist/">Remplacement des enseignants : questions de députés et réponse du ministère</a></span>
+  </li>
+  <li>
+    <time datetime="2027-01-01">1er janvier 2027</time>
+    <span>Association du Royaume-Uni à Erasmus+ prévue <a class="meta" href="/sujets/300-erasmus-le-royaume-uni-associe-au-programme-des-le-1er-janvier-2027/">Erasmus+ : le Royaume-Uni associé au programme dès le 1er janvier 2027</a></span>
+  </li>
+  <li>
+    <time datetime="2027-01-01">1er janvier 2027</time>
     <span>Dévoilement de la marraine et du parrain de la SOP 2027 (janvier 2027) <a class="meta" href="/sujets/164-semaine-olympique-et-paralympique-2027-les-inscriptions-sont-ouvertes/">Semaine olympique et paralympique 2027 : les inscriptions sont ouvertes</a></span>
   </li>
   <li>
@@ -398,11 +408,7 @@
   </li>
   <li>
     <time datetime="2027-01-01">1er janvier 2027</time>
-    <span>Budget 2027 : baisse de 19 % de la ligne Information et orientation <a class="meta" href="/sujets/27-orientation-et-formation-moins-de-moyens-prevus-pour-l-onisep-et-resea/">Orientation et formation : moins de moyens prévus pour l&#39;ONISEP et Réseau Canopé</a></span>
-  </li>
-  <li>
-    <time datetime="2027-01-01">1er janvier 2027</time>
-    <span>Budget 2027 de la Région Île-de-France applicable (date indicative, à vérifier) <a class="meta" href="/sujets/39-ile-de-france-la-region-annonce-2-milliards-d-euros-pour-les-lycees-en/">Île-de-France : la Région annonce 2 milliards d&#39;euros pour les lycées en 2027</a></span>
+    <span>Budget 2027 : baisse de 19 % de la ligne Information et orientation <a class="meta" href="/sujets/27-orientation-et-formation-moins-de-moyens-prevus-pour-l-onisep-et-resea/">Orientation et formation : moins de moyens prévus pour l&#39;ONISEP et Réseau Canopé</a></span>
   </li>
   <li>
     <time datetime="2027-01-01">1er janvier 2027</time>
@@ -410,7 +416,19 @@
   </li>
   <li>
     <time datetime="2027-01-01">1er janvier 2027</time>
+    <span>Budget 2027 de la Région Île-de-France applicable (date indicative, à vérifier) <a class="meta" href="/sujets/39-ile-de-france-la-region-annonce-2-milliards-d-euros-pour-les-lycees-en/">Île-de-France : la Région annonce 2 milliards d&#39;euros pour les lycées en 2027</a></span>
+  </li>
+  <li>
+    <time datetime="2027-01-01">1er janvier 2027</time>
     <span>Congrès académiques du SNES-FSU entre janvier et mars (approx.) <a class="meta" href="/sujets/48-langues-vivantes-le-snes-fsu-debat-de-la-notion-de-mediation-et-reclam/">Langues vivantes : le SNES-FSU débat de la notion de médiation et réclame des moyens</a></span>
+  </li>
+  <li>
+    <time datetime="2027-01-11">11 janvier 2027</time>
+    <span>Date limite de réception des demandes tardives ou de modification au mouvement interdépartemental <a class="meta" href="/sujets/754-mutations-2027-des-professeurs-des-ecoles-les-dates-a-retenir/">Mutations 2027 des professeurs des écoles : les dates à retenir</a></span>
+  </li>
+  <li>
+    <time datetime="2027-01-11">11 janvier 2027</time>
+    <span>Reprise de la chronique hebdomadaire <a class="meta" href="/sujets/649-ia-generative-a-l-ecole-ce-que-dit-la-recherche/">IA générative à l&#39;école : en 2026, la recherche appelle à la prudence</a></span>
   </li>
   <li>
     <time datetime="2027-01-11">11 janvier 2027</time>
@@ -423,6 +441,10 @@
   <li>
     <time datetime="2027-01-14">14 janvier 2027</time>
     <span>Date limite de réponse <a class="meta" href="/sujets/490-universite-de-limoges-appel-d-offres-pour-etendre-et-maintenir-son-res/">Université de Limoges : appel d&#39;offres pour étendre et maintenir son réseau Wi-Fi</a></span>
+  </li>
+  <li>
+    <time datetime="2027-01-15">15 janvier 2027</time>
+    <span>Date limite de dépôt des propositions d&#39;intervention <a class="meta" href="/sujets/748-ludoviales-2027-appel-a-communications-sur-l-ia-et-les-stiam/">LUDOVIALES 2027 : appel à communications sur l&#39;IA et les STIAM</a></span>
   </li>
   <li>
     <time datetime="2027-01-15">15 janvier 2027</time>
@@ -461,6 +483,10 @@
     <span>Début de la 4e session du MOOC (jusqu&#39;au 1er février 2027) <a class="meta" href="/sujets/55-violences-sexistes-et-sexuelles-des-questionnaires-papier-pour-les-ele/">Questionnaires sur les violences sexistes et sexuelles : modalités et réactions</a></span>
   </li>
   <li>
+    <time datetime="2027-01-20">20 janvier 2027</time>
+    <span>Date limite de remise des offres (12h), après report <a class="meta" href="/sujets/750-francais-langue-etrangere-france-education-international-cherche-un-pr/">Français langue étrangère : France Éducation International cherche un prestataire web</a></span>
+  </li>
+  <li>
     <time datetime="2027-01-23">23 janvier 2027</time>
     <span>Journée nationale de l&#39;écriture manuscrite <a class="meta" href="/sujets/592-semaine-de-l-ecriture-2027-un-concours-pour-promouvoir-l-ecriture-manu/">Semaine de l&#39;écriture 2027 : un concours pour promouvoir l&#39;écriture manuscrite</a></span>
   </li>
@@ -486,6 +512,10 @@
   </li>
   <li>
     <time datetime="2027-02-01">1er février 2027</time>
+    <span>Début de la programmation internationale en ligne (jusqu&#39;au 3 février) <a class="meta" href="/sujets/748-ludoviales-2027-appel-a-communications-sur-l-ia-et-les-stiam/">LUDOVIALES 2027 : appel à communications sur l&#39;IA et les STIAM</a></span>
+  </li>
+  <li>
+    <time datetime="2027-02-01">1er février 2027</time>
     <span>Publication de l&#39;offre de formation de master sur Mon Master <a class="meta" href="/sujets/579-mon-master-2027-les-dates-cles-de-la-campagne-de-candidature/">Mon Master 2027 : les dates clés de la campagne de candidature</a></span>
   </li>
   <li>
@@ -499,6 +529,10 @@
   <li>
     <time datetime="2027-02-01">1er février 2027</time>
     <span>Ouverture des LUDOVIALES #4 (jusqu&#39;au 4 février 2027) <a class="meta" href="/sujets/14-les-ludoviales-4-rendez-vous-du-1er-au-4-fevrier-2027-a-casablanca-et/">Les LUDOVIALES #4 : rendez-vous du 1er au 4 février 2027, à Casablanca et en ligne</a></span>
+  </li>
+  <li>
+    <time datetime="2027-02-02">2 février 2027</time>
+    <span>Date limite d&#39;annulation de la participation au mouvement interdépartemental <a class="meta" href="/sujets/754-mutations-2027-des-professeurs-des-ecoles-les-dates-a-retenir/">Mutations 2027 des professeurs des écoles : les dates à retenir</a></span>
   </li>
   <li>
     <time datetime="2027-02-02">2 février 2027</time>
@@ -526,7 +560,7 @@
   </li>
   <li>
     <time datetime="2027-02-16">16 février 2027</time>
-    <span>Date limite de réponse (15 h) <a class="meta" href="/sujets/639-lille-lance-un-marche-de-650-000-pour-equiper-en-ecrans-interactifs/">Lille lance un marché de 650 000 € pour équiper en écrans interactifs</a></span>
+    <span>Date limite de réponse (15 h) <a class="meta" href="/sujets/639-lille-lance-un-marche-de-650-000-pour-equiper-en-ecrans-interactifs/">Lille lance un marché de 650 000 € pour équiper en écrans interactifs</a></span>
   </li>
   <li>
     <time datetime="2027-02-26">26 février 2027</time>
@@ -554,11 +588,11 @@
   </li>
   <li>
     <time datetime="2027-03-01">1er mars 2027</time>
-    <span>Ouverture définitive de la plateforme Hélio (mars 2027) <a class="meta" href="/sujets/78-helio-un-assistant-d-ia-pour-guider-la-formation-continue-des-enseigna/">Hélio : un assistant d&#39;IA pour guider la formation continue des enseignants</a></span>
+    <span>Nouveaux cours en humanités avec Nantes Université (printemps 2027) <a class="meta" href="/sujets/25-ecoles-de-commerce-nouveaux-campus-et-formations-a-l-ia-annonces-pour/">Écoles de commerce : nouveaux campus et formations à l&#39;IA annoncés pour 2027</a></span>
   </li>
   <li>
     <time datetime="2027-03-01">1er mars 2027</time>
-    <span>Nouveaux cours en humanités avec Nantes Université (printemps 2027) <a class="meta" href="/sujets/25-ecoles-de-commerce-nouveaux-campus-et-formations-a-l-ia-annonces-pour/">Écoles de commerce : nouveaux campus et formations à l&#39;IA annoncés pour 2027</a></span>
+    <span>Ouverture définitive de la plateforme Hélio (mars 2027) <a class="meta" href="/sujets/78-helio-un-assistant-d-ia-pour-guider-la-formation-continue-des-enseigna/">Hélio : un assistant d&#39;IA pour guider la formation continue des enseignants</a></span>
   </li>
   <li>
     <time datetime="2027-03-06">6 mars 2027</time>
@@ -601,6 +635,14 @@
     <span>Date limite de dépôt des productions <a class="meta" href="/sujets/9-concours-la-flamme-de-l-egalite-inscriptions-ouvertes-pour-l-edition-2/">Concours La Flamme de l&#39;égalité : inscriptions ouvertes pour l&#39;édition 2027</a></span>
   </li>
   <li>
+    <time datetime="2027-03-23">23 mars 2027</time>
+    <span>Épreuves écrites du CAPLP 2027 (23 et 24 mars) <a class="meta" href="/sujets/765-caplp-2027-les-epreuves-ecrites-annoncees-les-23-et-24-mars-2027/">CAPLP 2027 : les épreuves écrites annoncées les 23 et 24 mars 2027</a></span>
+  </li>
+  <li>
+    <time datetime="2027-03-24">24 mars 2027</time>
+    <span>Épreuves écrites du CAPLP 2027 (deuxième jour) <a class="meta" href="/sujets/765-caplp-2027-les-epreuves-ecrites-annoncees-les-23-et-24-mars-2027/">CAPLP 2027 : les épreuves écrites annoncées les 23 et 24 mars 2027</a></span>
+  </li>
+  <li>
     <time datetime="2027-03-30">30 mars 2027</time>
     <span>Début de la Semaine olympique et paralympique 2027 <a class="meta" href="/sujets/556-semaine-olympique-et-paralympique-2027-rendez-vous-du-30-mars-au-3-avr/">Semaine olympique et paralympique 2027 : rendez-vous du 30 mars au 3 avril</a></span>
   </li>
@@ -626,15 +668,19 @@
   </li>
   <li>
     <time datetime="2027-04">avril 2027</time>
-    <span>Élection présidentielle 2027 (échéance de référence) <a class="meta" href="/sujets/508-presidentielle-2027-ce-que-disent-les-candidats-sur-l-autonomie-et-le/">Présidentielle 2027 : l&#39;école s&#39;installe dans le débat entre candidats</a></span>
+    <span>Élection présidentielle évoquée par les élèves <a class="meta" href="/sujets/1-mobilisation-lyceenne-blocus-sanctions-et-inquietudes-des-familles-dep/">Mouvement lycéen : un projet sur les conseils de discipline rejeté à l&#39;unanimité</a></span>
   </li>
   <li>
     <time datetime="2027-04">avril 2027</time>
-    <span>Échéance de l&#39;élection présidentielle (candidatures en avril 2027) <a class="meta" href="/sujets/508-presidentielle-2027-ce-que-disent-les-candidats-sur-l-autonomie-et-le/">Présidentielle 2027 : l&#39;école s&#39;installe dans le débat entre candidats</a></span>
+    <span>Mouvement intra-départemental 2027 (participation obligatoire des PES) <a class="meta" href="/sujets/720-professeurs-des-ecoles-stagiaires-un-mouvement-obligatoire-en-avril-20/">Professeurs des écoles stagiaires : un mouvement obligatoire en avril 2027</a></span>
   </li>
   <li>
     <time datetime="2027-04">avril 2027</time>
-    <span>Élection présidentielle évoquée par les élèves <a class="meta" href="/sujets/1-mobilisation-lyceenne-blocus-sanctions-et-inquietudes-des-familles-dep/">Mobilisation lycéenne : où en est-on après neuf semaines de blocages ?</a></span>
+    <span>Élection présidentielle 2027 (échéance de référence) <a class="meta" href="/sujets/508-presidentielle-2027-ce-que-disent-les-candidats-sur-l-autonomie-et-le/">Présidentielle 2027 : autonomie, statut des enseignants et chèque éducation en débat</a></span>
+  </li>
+  <li>
+    <time datetime="2027-04">avril 2027</time>
+    <span>Échéance de l&#39;élection présidentielle (candidatures en avril 2027) <a class="meta" href="/sujets/508-presidentielle-2027-ce-que-disent-les-candidats-sur-l-autonomie-et-le/">Présidentielle 2027 : autonomie, statut des enseignants et chèque éducation en débat</a></span>
   </li>
   <li>
     <time datetime="2027-04">avril 2027</time>
@@ -646,11 +692,11 @@
   </li>
   <li>
     <time datetime="2027-04-01">1er avril 2027</time>
-    <span>Élection présidentielle 2027 (date indicative) <a class="meta" href="/sujets/508-presidentielle-2027-ce-que-disent-les-candidats-sur-l-autonomie-et-le/">Présidentielle 2027 : l&#39;école s&#39;installe dans le débat entre candidats</a></span>
+    <span>Élection présidentielle 2027 (date indicative) <a class="meta" href="/sujets/508-presidentielle-2027-ce-que-disent-les-candidats-sur-l-autonomie-et-le/">Présidentielle 2027 : autonomie, statut des enseignants et chèque éducation en débat</a></span>
   </li>
   <li>
     <time datetime="2027-04-01">1er avril 2027</time>
-    <span>Élection présidentielle 2027 (échéance du programme) <a class="meta" href="/sujets/508-presidentielle-2027-ce-que-disent-les-candidats-sur-l-autonomie-et-le/">Présidentielle 2027 : l&#39;école s&#39;installe dans le débat entre candidats</a></span>
+    <span>Élection présidentielle 2027 (échéance du programme) <a class="meta" href="/sujets/508-presidentielle-2027-ce-que-disent-les-candidats-sur-l-autonomie-et-le/">Présidentielle 2027 : autonomie, statut des enseignants et chèque éducation en débat</a></span>
   </li>
   <li>
     <time datetime="2027-04-01">1er avril 2027</time>
@@ -698,6 +744,10 @@
   </li>
   <li>
     <time datetime="2027-06">juin 2027</time>
+    <span>Vote visé en conseil d&#39;administration sur l&#39;accord local de temps de travail <a class="meta" href="/sujets/738-cfa-et-cfppa-agricoles-un-nouveau-cadre-pour-le-temps-de-travail-des-c/">CFA et CFPPA agricoles : un nouveau cadre pour le temps de travail des contractuels</a></span>
+  </li>
+  <li>
+    <time datetime="2027-06">juin 2027</time>
     <span>Objectif ministériel de passation de tous les élèves <a class="meta" href="/sujets/591-questionnaire-sur-les-violences-sexistes-et-sexuelles-le-sgen-cfdt-pos/">Questionnaire sur les violences sexistes et sexuelles : la CFDT demande des conditions</a></span>
   </li>
   <li>
@@ -714,7 +764,7 @@
   </li>
   <li>
     <time datetime="2027-06">juin 2027</time>
-    <span>Fin de la prime EDF de 10 000 € pour une salle refuge <a class="meta" href="/sujets/194-canicule-a-l-ecole-plan-du-ministere-aides-financieres-et-examens-le-m/">Canicule à l&#39;école : plan du ministère, aides financières et examens le matin dès 2027</a></span>
+    <span>Passage du baccalauréat concerné par la demande d&#39;un dispositif ajusté <a class="meta" href="/sujets/33-reforme-du-lycee-controle-continu-et-specialites-en-discussion-au-mini/">Lycée : contrôle continu et spécialités, les pistes en discussion pour le bac 2027</a></span>
   </li>
   <li>
     <time datetime="2027-06">juin 2027</time>
@@ -722,7 +772,7 @@
   </li>
   <li>
     <time datetime="2027-06">juin 2027</time>
-    <span>Passage du baccalauréat concerné par la demande d&#39;un dispositif ajusté <a class="meta" href="/sujets/33-reforme-du-lycee-controle-continu-et-specialites-en-discussion-au-mini/">Lycée : contrôle continu et spécialités, les pistes en discussion pour le bac 2027</a></span>
+    <span>Fin de la prime EDF de 10 000 € pour une salle refuge <a class="meta" href="/sujets/194-canicule-a-l-ecole-plan-du-ministere-aides-financieres-et-examens-le-m/">Canicule à l&#39;école : plan du ministère, aides financières et examens le matin dès 2027</a></span>
   </li>
   <li>
     <time datetime="2027-06">juin 2027</time>
@@ -758,23 +808,23 @@
   </li>
   <li>
     <time datetime="2027-06-30">30 juin 2027</time>
-    <span>Fin de la prime EDF de 10 000 € pour dispositif fixe de rafraîchissement <a class="meta" href="/sujets/194-canicule-a-l-ecole-plan-du-ministere-aides-financieres-et-examens-le-m/">Canicule à l&#39;école : plan du ministère, aides financières et examens le matin dès 2027</a></span>
+    <span>Fin de la prime EDF de 10 000 € pour dispositif fixe de rafraîchissement <a class="meta" href="/sujets/194-canicule-a-l-ecole-plan-du-ministere-aides-financieres-et-examens-le-m/">Canicule à l&#39;école : plan du ministère, aides financières et examens le matin dès 2027</a></span>
   </li>
   <li>
     <time datetime="2027-06-30">30 juin 2027</time>
-    <span>Fin de la prime EDF de 10 000 € pour un dispositif fixe de rafraîchissement <a class="meta" href="/sujets/194-canicule-a-l-ecole-plan-du-ministere-aides-financieres-et-examens-le-m/">Canicule à l&#39;école : plan du ministère, aides financières et examens le matin dès 2027</a></span>
+    <span>Fin de la prime EDF de 10 000 € pour un dispositif fixe de rafraîchissement <a class="meta" href="/sujets/194-canicule-a-l-ecole-plan-du-ministere-aides-financieres-et-examens-le-m/">Canicule à l&#39;école : plan du ministère, aides financières et examens le matin dès 2027</a></span>
   </li>
   <li>
     <time datetime="2027-06-30">30 juin 2027</time>
-    <span>Date limite de la prime EDF de 10 000 € pour une salle refuge <a class="meta" href="/sujets/194-canicule-a-l-ecole-plan-du-ministere-aides-financieres-et-examens-le-m/">Canicule à l&#39;école : plan du ministère, aides financières et examens le matin dès 2027</a></span>
+    <span>Date limite de la prime EDF de 10 000 € pour une salle refuge <a class="meta" href="/sujets/194-canicule-a-l-ecole-plan-du-ministere-aides-financieres-et-examens-le-m/">Canicule à l&#39;école : plan du ministère, aides financières et examens le matin dès 2027</a></span>
   </li>
   <li>
     <time datetime="2027-06-30">30 juin 2027</time>
-    <span>Fin de la prime forfaitaire EDF de 10 000 € pour un dispositif fixe de rafraîchissement <a class="meta" href="/sujets/194-canicule-a-l-ecole-plan-du-ministere-aides-financieres-et-examens-le-m/">Canicule à l&#39;école : plan du ministère, aides financières et examens le matin dès 2027</a></span>
+    <span>Fin de la prime forfaitaire EDF de 10 000 € pour un dispositif fixe de rafraîchissement <a class="meta" href="/sujets/194-canicule-a-l-ecole-plan-du-ministere-aides-financieres-et-examens-le-m/">Canicule à l&#39;école : plan du ministère, aides financières et examens le matin dès 2027</a></span>
   </li>
   <li>
     <time datetime="2027-06-30">30 juin 2027</time>
-    <span>Fin de la prime EDF de 10 000 € pour rafraîchissement fixe <a class="meta" href="/sujets/194-canicule-a-l-ecole-plan-du-ministere-aides-financieres-et-examens-le-m/">Canicule à l&#39;école : plan du ministère, aides financières et examens le matin dès 2027</a></span>
+    <span>Fin de la prime EDF de 10 000 € pour rafraîchissement fixe <a class="meta" href="/sujets/194-canicule-a-l-ecole-plan-du-ministere-aides-financieres-et-examens-le-m/">Canicule à l&#39;école : plan du ministère, aides financières et examens le matin dès 2027</a></span>
   </li>
   <li>
     <time datetime="2027-07">juillet 2027</time>
@@ -791,6 +841,10 @@
   <li>
     <time datetime="2027-08-31">31 août 2027</time>
     <span>Fin des réaffectations provisoires des agents de Canopé <a class="meta" href="/sujets/148-reseau-canope-le-sgen-cfdt-alerte-sur-des-suppressions-de-postes-et-un/">Réseau Canopé : le Sgen-CFDT alerte sur des suppressions de postes et une réorganisation</a></span>
+  </li>
+  <li>
+    <time datetime="2027-09">septembre 2027</time>
+    <span>Rentrée 2027 : création des 30.000 places supplémentaires dans le supérieur <a class="meta" href="/sujets/512-budget-2027-ce-qui-est-prevu-pour-les-lycees-le-superieur-et-les-batim/">Budget 2027 adopté : ce qu&#39;il prévoit pour les lycéens et les étudiants</a></span>
   </li>
   <li>
     <time datetime="2027-09">septembre 2027</time>
@@ -818,15 +872,11 @@
   </li>
   <li>
     <time datetime="2027-09">septembre 2027</time>
-    <span>Fermeture de Geilles et Paul-Rivet à la rentrée <a class="meta" href="/sujets/533-fermetures-et-regroupements-d-ecoles-des-parents-mobilises-des-departe/">Fermetures d&#39;écoles : parents et enseignants mobilisés dans plusieurs communes</a></span>
-  </li>
-  <li>
-    <time datetime="2027-09">septembre 2027</time>
     <span>Rentrée 2027 : révision de la carte de l&#39;éducation prioritaire non effective avant cette date <a class="meta" href="/sujets/398-education-prioritaire-un-ouvrage-collectif-defend-la-politique-et-inte/">Éducation prioritaire : la révision de la carte attendue au plus tôt à la rentrée 2027</a></span>
   </li>
   <li>
     <time datetime="2027-09">septembre 2027</time>
-    <span>Rentrée 2027 : création des 30.000 places supplémentaires dans le supérieur <a class="meta" href="/sujets/512-budget-2027-ce-qui-est-prevu-pour-les-lycees-le-superieur-et-les-batim/">Budget 2027 adopté : ce qu&#39;il prévoit pour les lycéens et les étudiants</a></span>
+    <span>Fermeture de Geilles et Paul-Rivet à la rentrée <a class="meta" href="/sujets/533-fermetures-et-regroupements-d-ecoles-des-parents-mobilises-des-departe/">Fermetures d&#39;écoles : parents et enseignants mobilisés dans plusieurs communes</a></span>
   </li>
   <li>
     <time datetime="2027-09">septembre 2027</time>
@@ -850,27 +900,31 @@
   </li>
   <li>
     <time datetime="2027-09">septembre 2027</time>
+    <span>Plafond d&#39;exonération abaissé à 25 % <a class="meta" href="/sujets/174-droits-d-inscription-a-l-universite-ce-que-dit-le-gouvernement-aux-dep/">Droits d&#39;inscription à l&#39;université : ce que dit le Gouvernement aux députés</a></span>
+  </li>
+  <li>
+    <time datetime="2027-09">septembre 2027</time>
+    <span>Plafond d&#39;exonérations abaissé à 25 % (2027-2028) <a class="meta" href="/sujets/174-droits-d-inscription-a-l-universite-ce-que-dit-le-gouvernement-aux-dep/">Droits d&#39;inscription à l&#39;université : ce que dit le Gouvernement aux députés</a></span>
+  </li>
+  <li>
+    <time datetime="2027-09">septembre 2027</time>
+    <span>Plafond ramené à 25 % pour 2027-2028 <a class="meta" href="/sujets/174-droits-d-inscription-a-l-universite-ce-que-dit-le-gouvernement-aux-dep/">Droits d&#39;inscription à l&#39;université : ce que dit le Gouvernement aux députés</a></span>
+  </li>
+  <li>
+    <time datetime="2027-09">septembre 2027</time>
+    <span>Plafond des exonérations à 25 % <a class="meta" href="/sujets/262-etudiants-etrangers-le-decret-du-19-mai-2026-plafonne-les-exonerations/">Étudiants étrangers : le décret du 19 mai 2026 plafonne les exonérations de droits</a></span>
+  </li>
+  <li>
+    <time datetime="2027-09">septembre 2027</time>
+    <span>Création envisagée d&#39;un second PPPE à Rennes <a class="meta" href="/sujets/179-rennes-une-licence-professorat-des-ecoles-avec-parcours-langue-bretonn/">Rennes : une licence professorat des écoles avec parcours langue bretonne</a></span>
+  </li>
+  <li>
+    <time datetime="2027-09">septembre 2027</time>
     <span>Rentrée 2027 : une heure hebdomadaire d&#39;enseignement de l&#39;IA en seconde <a class="meta" href="/sujets/206-ia-en-seconde-une-heure-par-semaine-prevue-a-la-rentree-2027/">IA en seconde : une heure par semaine prévue à la rentrée 2027</a></span>
   </li>
   <li>
     <time datetime="2027-09">septembre 2027</time>
     <span>Rentrée 2027 : début annoncé de l&#39;enseignement de l&#39;IA en seconde <a class="meta" href="/sujets/206-ia-en-seconde-une-heure-par-semaine-prevue-a-la-rentree-2027/">IA en seconde : une heure par semaine prévue à la rentrée 2027</a></span>
-  </li>
-  <li>
-    <time datetime="2027-09">septembre 2027</time>
-    <span>Plafond des exonérations à 25 % <a class="meta" href="/sujets/262-etudiants-etrangers-le-decret-du-19-mai-2026-plafonne-les-exonerations/">Étudiants étrangers : le décret du 19 mai 2026 plafonne les exonérations de droits</a></span>
-  </li>
-  <li>
-    <time datetime="2027-09">septembre 2027</time>
-    <span>Plafond d&#39;exonération abaissé à 25 % <a class="meta" href="/sujets/174-droits-d-inscription-a-l-universite-ce-que-dit-le-gouvernement-aux-dep/">Droits d&#39;inscription à l&#39;université : ce que dit le Gouvernement aux députés</a></span>
-  </li>
-  <li>
-    <time datetime="2027-09">septembre 2027</time>
-    <span>Plafond d&#39;exonérations abaissé à 25 % (2027-2028) <a class="meta" href="/sujets/174-droits-d-inscription-a-l-universite-ce-que-dit-le-gouvernement-aux-dep/">Droits d&#39;inscription à l&#39;université : ce que dit le Gouvernement aux députés</a></span>
-  </li>
-  <li>
-    <time datetime="2027-09">septembre 2027</time>
-    <span>Plafond ramené à 25 % pour 2027-2028 <a class="meta" href="/sujets/174-droits-d-inscription-a-l-universite-ce-que-dit-le-gouvernement-aux-dep/">Droits d&#39;inscription à l&#39;université : ce que dit le Gouvernement aux députés</a></span>
   </li>
   <li>
     <time datetime="2027-09">septembre 2027</time>
@@ -882,15 +936,19 @@
   </li>
   <li>
     <time datetime="2027-09">septembre 2027</time>
-    <span>Création envisagée d&#39;un second PPPE à Rennes <a class="meta" href="/sujets/179-rennes-une-licence-professorat-des-ecoles-avec-parcours-langue-bretonn/">Rennes : une licence professorat des écoles avec parcours langue bretonne</a></span>
-  </li>
-  <li>
-    <time datetime="2027-09">septembre 2027</time>
     <span>Premiers étudiants du campus australien de Skema (si le calendrier est tenu) <a class="meta" href="/sujets/25-ecoles-de-commerce-nouveaux-campus-et-formations-a-l-ia-annonces-pour/">Écoles de commerce : nouveaux campus et formations à l&#39;IA annoncés pour 2027</a></span>
   </li>
   <li>
     <time datetime="2027-09">septembre 2027</time>
     <span>Entrée en vigueur prévue des nouveaux programmes de 5e et 6e à la rentrée, avant décalage demandé par le CSE <a class="meta" href="/sujets/139-histoire-geographie-au-college-un-report-des-nouveaux-programmes-vote/">Histoire-géographie au collège : un report des nouveaux programmes voté au CSE</a></span>
+  </li>
+  <li>
+    <time datetime="2027-09">septembre 2027</time>
+    <span>Obligation de formation à l&#39;IA à partir de la classe de seconde (2027) <a class="meta" href="/sujets/31-ia-a-l-ecole-former-eleves-et-personnels-avant-d-equiper-selon-des-act/">IA à l&#39;école : former élèves et personnels avant d&#39;équiper, selon des acteurs éducatifs</a></span>
+  </li>
+  <li>
+    <time datetime="2027-09">septembre 2027</time>
+    <span>Entrée en vigueur de la licence portail santé (rentrée 2027) <a class="meta" href="/sujets/29-licence-portail-sante-les-doyens-de-medecine-demandent-un-report-a-202/">Licence portail santé : les doyens de médecine demandent un report à 2028</a></span>
   </li>
   <li>
     <time datetime="2027-09">septembre 2027</time>
@@ -905,16 +963,12 @@
     <span>Ouverture des 10.000 places de BTS (rentrée 2027) <a class="meta" href="/sujets/30-10-000-places-de-bts-en-plus-en-2027-les-syndicats-de-la-voie-pro-s-ex/">10 000 places de BTS en plus en 2027 : les syndicats de la voie pro s&#39;expriment</a></span>
   </li>
   <li>
-    <time datetime="2027-09">septembre 2027</time>
-    <span>Obligation de formation à l&#39;IA à partir de la classe de seconde (2027) <a class="meta" href="/sujets/31-ia-a-l-ecole-former-eleves-et-personnels-avant-d-equiper-selon-des-act/">IA à l&#39;école : former élèves et personnels avant d&#39;équiper, selon des acteurs éducatifs</a></span>
-  </li>
-  <li>
-    <time datetime="2027-09">septembre 2027</time>
-    <span>Entrée en vigueur de la licence portail santé (rentrée 2027) <a class="meta" href="/sujets/29-licence-portail-sante-les-doyens-de-medecine-demandent-un-report-a-202/">Licence portail santé : les doyens de médecine demandent un report à 2028</a></span>
+    <time datetime="2027-09-01">1er septembre 2027</time>
+    <span>Rentrée 2027 concernée (date indicative) <a class="meta" href="/sujets/572-prive-sous-contrat-le-se-unsa-veut-lier-financements-et-mixite-sociale/">Privé sous contrat : faut-il lier les financements à la mixité sociale ?</a></span>
   </li>
   <li>
     <time datetime="2027-09-01">1er septembre 2027</time>
-    <span>Rentrée prochaine : plafonnement à 28 élèves des classes de seconde dans les 50 % d&#39;établissements les plus en difficulté (annonce, date indicative) <a class="meta" href="/sujets/493-lycee-et-superieur-ce-que-le-gouvernement-annonce-pour-2027-et-2028/">Lycée et université : contrôle continu ajusté et 60 000 places annoncées</a></span>
+    <span>Rentrée prochaine : plafonnement à 28 élèves des classes de seconde dans les 50 % d&#39;établissements les plus en difficulté (annonce, date indicative) <a class="meta" href="/sujets/493-lycee-et-superieur-ce-que-le-gouvernement-annonce-pour-2027-et-2028/">Lycée et université : contrôle continu ajusté et 60 000 places annoncées</a></span>
   </li>
   <li>
     <time datetime="2027-09-01">1er septembre 2027</time>
@@ -930,19 +984,27 @@
   </li>
   <li>
     <time datetime="2027-09-01">1er septembre 2027</time>
-    <span>Rentrée 2027 concernée (date indicative) <a class="meta" href="/sujets/572-prive-sous-contrat-le-se-unsa-veut-lier-financements-et-mixite-sociale/">Privé sous contrat : faut-il lier les financements à la mixité sociale ?</a></span>
-  </li>
-  <li>
-    <time datetime="2027-09-01">1er septembre 2027</time>
     <span>Révision de la carte REP/REP+ au plus tôt (rentrée 2027) <a class="meta" href="/sujets/398-education-prioritaire-un-ouvrage-collectif-defend-la-politique-et-inte/">Éducation prioritaire : la révision de la carte attendue au plus tôt à la rentrée 2027</a></span>
   </li>
   <li>
     <time datetime="2027-09-01">1er septembre 2027</time>
-    <span>Plafond d&#39;exonération de 25 % pour 2027-2028 <a class="meta" href="/sujets/262-etudiants-etrangers-le-decret-du-19-mai-2026-plafonne-les-exonerations/">Étudiants étrangers : le décret du 19 mai 2026 plafonne les exonérations de droits</a></span>
+    <span>Rentrée 2027 : renouvellement prévu pour 100 nouvelles écoles orphelines, sous réserve de la loi de finances 2027 <a class="meta" href="/sujets/177-education-prioritaire-une-carte-inchangee-depuis-2014-des-mesures-cibl/">Éducation prioritaire : une carte inchangée depuis 2014, des mesures ciblées en 2026</a></span>
   </li>
   <li>
     <time datetime="2027-09-01">1er septembre 2027</time>
-    <span>Plafond de 25 % pour l&#39;année universitaire 2027-2028 <a class="meta" href="/sujets/262-etudiants-etrangers-le-decret-du-19-mai-2026-plafonne-les-exonerations/">Étudiants étrangers : le décret du 19 mai 2026 plafonne les exonérations de droits</a></span>
+    <span>Plafond d&#39;exonérations abaissé à 25 % (2027-2028) <a class="meta" href="/sujets/174-droits-d-inscription-a-l-universite-ce-que-dit-le-gouvernement-aux-dep/">Droits d&#39;inscription à l&#39;université : ce que dit le Gouvernement aux députés</a></span>
+  </li>
+  <li>
+    <time datetime="2027-09-01">1er septembre 2027</time>
+    <span>Plafond d&#39;exonération abaissé à 25 % (2027-2028) <a class="meta" href="/sujets/174-droits-d-inscription-a-l-universite-ce-que-dit-le-gouvernement-aux-dep/">Droits d&#39;inscription à l&#39;université : ce que dit le Gouvernement aux députés</a></span>
+  </li>
+  <li>
+    <time datetime="2027-09-01">1er septembre 2027</time>
+    <span>Plafond des exonérations individuelles à 25 % <a class="meta" href="/sujets/174-droits-d-inscription-a-l-universite-ce-que-dit-le-gouvernement-aux-dep/">Droits d&#39;inscription à l&#39;université : ce que dit le Gouvernement aux députés</a></span>
+  </li>
+  <li>
+    <time datetime="2027-09-01">1er septembre 2027</time>
+    <span>Plafond d&#39;exonération de 25 % pour 2027-2028 <a class="meta" href="/sujets/174-droits-d-inscription-a-l-universite-ce-que-dit-le-gouvernement-aux-dep/">Droits d&#39;inscription à l&#39;université : ce que dit le Gouvernement aux députés</a></span>
   </li>
   <li>
     <time datetime="2027-09-01">1er septembre 2027</time>
@@ -950,23 +1012,11 @@
   </li>
   <li>
     <time datetime="2027-09-01">1er septembre 2027</time>
-    <span>Plafond d&#39;exonérations abaissé à 25 % (2027-2028) <a class="meta" href="/sujets/174-droits-d-inscription-a-l-universite-ce-que-dit-le-gouvernement-aux-dep/">Droits d&#39;inscription à l&#39;université : ce que dit le Gouvernement aux députés</a></span>
+    <span>Plafond d&#39;exonération de 25 % pour 2027-2028 <a class="meta" href="/sujets/262-etudiants-etrangers-le-decret-du-19-mai-2026-plafonne-les-exonerations/">Étudiants étrangers : le décret du 19 mai 2026 plafonne les exonérations de droits</a></span>
   </li>
   <li>
     <time datetime="2027-09-01">1er septembre 2027</time>
-    <span>Plafond d&#39;exonération abaissé à 25 % (2027-2028) <a class="meta" href="/sujets/174-droits-d-inscription-a-l-universite-ce-que-dit-le-gouvernement-aux-dep/">Droits d&#39;inscription à l&#39;université : ce que dit le Gouvernement aux députés</a></span>
-  </li>
-  <li>
-    <time datetime="2027-09-01">1er septembre 2027</time>
-    <span>Plafond des exonérations individuelles à 25 % <a class="meta" href="/sujets/174-droits-d-inscription-a-l-universite-ce-que-dit-le-gouvernement-aux-dep/">Droits d&#39;inscription à l&#39;université : ce que dit le Gouvernement aux députés</a></span>
-  </li>
-  <li>
-    <time datetime="2027-09-01">1er septembre 2027</time>
-    <span>Plafond d&#39;exonération de 25 % pour 2027-2028 <a class="meta" href="/sujets/174-droits-d-inscription-a-l-universite-ce-que-dit-le-gouvernement-aux-dep/">Droits d&#39;inscription à l&#39;université : ce que dit le Gouvernement aux députés</a></span>
-  </li>
-  <li>
-    <time datetime="2027-09-01">1er septembre 2027</time>
-    <span>Rentrée 2027 : renouvellement prévu pour 100 nouvelles écoles orphelines, sous réserve de la loi de finances 2027 <a class="meta" href="/sujets/177-education-prioritaire-une-carte-inchangee-depuis-2014-des-mesures-cibl/">Éducation prioritaire : une carte inchangée depuis 2014, des mesures ciblées en 2026</a></span>
+    <span>Plafond de 25 % pour l&#39;année universitaire 2027-2028 <a class="meta" href="/sujets/262-etudiants-etrangers-le-decret-du-19-mai-2026-plafonne-les-exonerations/">Étudiants étrangers : le décret du 19 mai 2026 plafonne les exonérations de droits</a></span>
   </li>
   <li>
     <time datetime="2027-09-01">1er septembre 2027</time>
@@ -982,6 +1032,10 @@
   </li>
   <li>
     <time datetime="2027-09-01">1er septembre 2027</time>
+    <span>Entrée en vigueur prévue de la nouvelle circulaire CAFIPEMF (rentrée 2027) <a class="meta" href="/sujets/3-formation-au-numerique-une-association-d-enseignants-entendue-sur-le-f/">Formation au numérique : une association d&#39;enseignants entendue sur le futur CAFIPEMF</a></span>
+  </li>
+  <li>
+    <time datetime="2027-09-01">1er septembre 2027</time>
     <span>TEDS totalement effective à l&#39;UPVD (dont L2 disciplinaire) <a class="meta" href="/sujets/122-enseignement-teds-30-heures-de-cours-en-licence-dans-trois-universites/">Enseignement TEDS : 30 heures de cours en licence dans trois universités</a></span>
   </li>
   <li>
@@ -989,12 +1043,8 @@
     <span>Remise systématique prévue des fiches à la rentrée 2027 <a class="meta" href="/sujets/50-fiches-ce-que-votre-enfant-va-apprendre-le-se-unsa-emet-des-reserves/">Fiches « Ce que votre enfant va apprendre » : le SE-Unsa émet des réserves</a></span>
   </li>
   <li>
-    <time datetime="2027-09-01">1er septembre 2027</time>
-    <span>Entrée en vigueur prévue de la nouvelle circulaire CAFIPEMF (rentrée 2027) <a class="meta" href="/sujets/3-formation-au-numerique-une-association-d-enseignants-entendue-sur-le-f/">Formation au numérique : une association d&#39;enseignants entendue sur le futur CAFIPEMF</a></span>
-  </li>
-  <li>
     <time datetime="2027-09-18">18 septembre 2027</time>
-    <span>Renouvellement probable (fin de la durée de 12 mois) <a class="meta" href="/sujets/332-centre-val-de-loire-64-800-pour-une-ressource-numerique-dans-les-lycee/">Centre-Val de Loire : 64 800 € pour une ressource numérique dans les lycées</a></span>
+    <span>Renouvellement probable (fin de la durée de 12 mois) <a class="meta" href="/sujets/332-centre-val-de-loire-64-800-pour-une-ressource-numerique-dans-les-lycee/">Centre-Val de Loire : 64 800 € pour une ressource numérique dans les lycées</a></span>
   </li>
   <li>
     <time datetime="2027-10">octobre 2027</time>
@@ -1038,6 +1088,10 @@
   </li>
   <li>
     <time datetime="2028">2028</time>
+    <span>Déconcentration de la gestion des carrières des ITRF de catégories C et B <a class="meta" href="/sujets/745-personnels-itrf-1-101-agents-promus-aux-tableaux-d-avancement-2026/">Personnels ITRF : 1 101 agents promus aux tableaux d&#39;avancement 2026</a></span>
+  </li>
+  <li>
+    <time datetime="2028">2028</time>
     <span>Suppression de Parcoursup annoncée (non précisée) <a class="meta" href="/sujets/493-lycee-et-superieur-ce-que-le-gouvernement-annonce-pour-2027-et-2028/">Lycée et université : contrôle continu ajusté et 60 000 places annoncées</a></span>
   </li>
   <li>
@@ -1058,11 +1112,11 @@
   </li>
   <li>
     <time datetime="2028-01">janvier 2028</time>
-    <span>Horizon visé par la demande d&#39;équipement des classes en ventilateurs (non engagé) <a class="meta" href="/sujets/194-canicule-a-l-ecole-plan-du-ministere-aides-financieres-et-examens-le-m/">Canicule à l&#39;école : plan du ministère, aides financières et examens le matin dès 2027</a></span>
+    <span>Part exonérable abaissée à 20 % <a class="meta" href="/sujets/262-etudiants-etrangers-le-decret-du-19-mai-2026-plafonne-les-exonerations/">Étudiants étrangers : le décret du 19 mai 2026 plafonne les exonérations de droits</a></span>
   </li>
   <li>
     <time datetime="2028-01">janvier 2028</time>
-    <span>Part exonérable abaissée à 20 % <a class="meta" href="/sujets/262-etudiants-etrangers-le-decret-du-19-mai-2026-plafonne-les-exonerations/">Étudiants étrangers : le décret du 19 mai 2026 plafonne les exonérations de droits</a></span>
+    <span>Horizon visé par la demande d&#39;équipement des classes en ventilateurs (non engagé) <a class="meta" href="/sujets/194-canicule-a-l-ecole-plan-du-ministere-aides-financieres-et-examens-le-m/">Canicule à l&#39;école : plan du ministère, aides financières et examens le matin dès 2027</a></span>
   </li>
   <li>
     <time datetime="2028-01-01">1er janvier 2028</time>
@@ -1078,11 +1132,11 @@
   </li>
   <li>
     <time datetime="2028-01-01">1er janvier 2028</time>
-    <span>Session 2028 : épreuves de spécialité possibles en langue régionale pour les cursus bilingues <a class="meta" href="/sujets/254-latin-grec-langues-regionales-pas-de-retour-des-points-bonus-au-bac-et/">Latin, grec, langues régionales : pas de retour des points bonus au bac et au brevet</a></span>
+    <span>Disparition définitive des concours de niveau master <a class="meta" href="/sujets/149-concours-enseignants-2027-dates-des-epreuves-et-double-session/">Concours enseignants 2027 : dates des épreuves et double inscription</a></span>
   </li>
   <li>
     <time datetime="2028-01-01">1er janvier 2028</time>
-    <span>Disparition définitive des concours de niveau master <a class="meta" href="/sujets/149-concours-enseignants-2027-dates-des-epreuves-et-double-session/">Concours enseignants 2027 : dates des épreuves et double inscription</a></span>
+    <span>Session 2028 : épreuves de spécialité possibles en langue régionale pour les cursus bilingues <a class="meta" href="/sujets/254-latin-grec-langues-regionales-pas-de-retour-des-points-bonus-au-bac-et/">Latin, grec, langues régionales : pas de retour des points bonus au bac et au brevet</a></span>
   </li>
   <li>
     <time datetime="2028-01-01">1er janvier 2028</time>
@@ -1090,7 +1144,7 @@
   </li>
   <li>
     <time datetime="2028-08-17">17 août 2028</time>
-    <span>Renouvellement probable <a class="meta" href="/sujets/343-grand-est-un-marche-de-15-710-pour-des-equipements-audiovisuels/">Grand Est : un marché de 15 710 € pour des équipements audiovisuels</a></span>
+    <span>Renouvellement probable <a class="meta" href="/sujets/343-grand-est-un-marche-de-15-710-pour-des-equipements-audiovisuels/">Grand Est : un marché de 15 710 € pour des équipements audiovisuels</a></span>
   </li>
   <li>
     <time datetime="2028-08-31">31 août 2028</time>
@@ -1110,15 +1164,15 @@
   </li>
   <li>
     <time datetime="2028-09">septembre 2028</time>
-    <span>Plafond des exonérations à 20 % <a class="meta" href="/sujets/262-etudiants-etrangers-le-decret-du-19-mai-2026-plafonne-les-exonerations/">Étudiants étrangers : le décret du 19 mai 2026 plafonne les exonérations de droits</a></span>
+    <span>Plafond d&#39;exonérations de 20 % à la rentrée <a class="meta" href="/sujets/174-droits-d-inscription-a-l-universite-ce-que-dit-le-gouvernement-aux-dep/">Droits d&#39;inscription à l&#39;université : ce que dit le Gouvernement aux députés</a></span>
   </li>
   <li>
     <time datetime="2028-09">septembre 2028</time>
-    <span>Plafond d&#39;exonérations de 20 % à la rentrée <a class="meta" href="/sujets/174-droits-d-inscription-a-l-universite-ce-que-dit-le-gouvernement-aux-dep/">Droits d&#39;inscription à l&#39;université : ce que dit le Gouvernement aux députés</a></span>
+    <span>Plafond ramené à 20 % à compter de la rentrée 2028 <a class="meta" href="/sujets/174-droits-d-inscription-a-l-universite-ce-que-dit-le-gouvernement-aux-dep/">Droits d&#39;inscription à l&#39;université : ce que dit le Gouvernement aux députés</a></span>
   </li>
   <li>
     <time datetime="2028-09">septembre 2028</time>
-    <span>Plafond ramené à 20 % à compter de la rentrée 2028 <a class="meta" href="/sujets/174-droits-d-inscription-a-l-universite-ce-que-dit-le-gouvernement-aux-dep/">Droits d&#39;inscription à l&#39;université : ce que dit le Gouvernement aux députés</a></span>
+    <span>Plafond des exonérations à 20 % <a class="meta" href="/sujets/262-etudiants-etrangers-le-decret-du-19-mai-2026-plafonne-les-exonerations/">Étudiants étrangers : le décret du 19 mai 2026 plafonne les exonérations de droits</a></span>
   </li>
   <li>
     <time datetime="2028-09">septembre 2028</time>
@@ -1130,27 +1184,27 @@
   </li>
   <li>
     <time datetime="2028-09-01">1er septembre 2028</time>
-    <span>Plafond ramené à 20 % à la rentrée 2028 <a class="meta" href="/sujets/262-etudiants-etrangers-le-decret-du-19-mai-2026-plafonne-les-exonerations/">Étudiants étrangers : le décret du 19 mai 2026 plafonne les exonérations de droits</a></span>
+    <span>Plafond d&#39;exonérations à 20 % <a class="meta" href="/sujets/174-droits-d-inscription-a-l-universite-ce-que-dit-le-gouvernement-aux-dep/">Droits d&#39;inscription à l&#39;université : ce que dit le Gouvernement aux députés</a></span>
   </li>
   <li>
     <time datetime="2028-09-01">1er septembre 2028</time>
-    <span>Plafond d&#39;exonération de 20 % à partir de la rentrée 2028 <a class="meta" href="/sujets/262-etudiants-etrangers-le-decret-du-19-mai-2026-plafonne-les-exonerations/">Étudiants étrangers : le décret du 19 mai 2026 plafonne les exonérations de droits</a></span>
+    <span>Plafond d&#39;exonération abaissé à 20 % <a class="meta" href="/sujets/174-droits-d-inscription-a-l-universite-ce-que-dit-le-gouvernement-aux-dep/">Droits d&#39;inscription à l&#39;université : ce que dit le Gouvernement aux députés</a></span>
   </li>
   <li>
     <time datetime="2028-09-01">1er septembre 2028</time>
-    <span>Plafond d&#39;exonérations à 20 % <a class="meta" href="/sujets/174-droits-d-inscription-a-l-universite-ce-que-dit-le-gouvernement-aux-dep/">Droits d&#39;inscription à l&#39;université : ce que dit le Gouvernement aux députés</a></span>
+    <span>Plafond des exonérations individuelles à 20 % <a class="meta" href="/sujets/174-droits-d-inscription-a-l-universite-ce-que-dit-le-gouvernement-aux-dep/">Droits d&#39;inscription à l&#39;université : ce que dit le Gouvernement aux députés</a></span>
   </li>
   <li>
     <time datetime="2028-09-01">1er septembre 2028</time>
-    <span>Plafond d&#39;exonération abaissé à 20 % <a class="meta" href="/sujets/174-droits-d-inscription-a-l-universite-ce-que-dit-le-gouvernement-aux-dep/">Droits d&#39;inscription à l&#39;université : ce que dit le Gouvernement aux députés</a></span>
+    <span>Plafond d&#39;exonération de 20 % <a class="meta" href="/sujets/174-droits-d-inscription-a-l-universite-ce-que-dit-le-gouvernement-aux-dep/">Droits d&#39;inscription à l&#39;université : ce que dit le Gouvernement aux députés</a></span>
   </li>
   <li>
     <time datetime="2028-09-01">1er septembre 2028</time>
-    <span>Plafond des exonérations individuelles à 20 % <a class="meta" href="/sujets/174-droits-d-inscription-a-l-universite-ce-que-dit-le-gouvernement-aux-dep/">Droits d&#39;inscription à l&#39;université : ce que dit le Gouvernement aux députés</a></span>
+    <span>Plafond ramené à 20 % à la rentrée 2028 <a class="meta" href="/sujets/262-etudiants-etrangers-le-decret-du-19-mai-2026-plafonne-les-exonerations/">Étudiants étrangers : le décret du 19 mai 2026 plafonne les exonérations de droits</a></span>
   </li>
   <li>
     <time datetime="2028-09-01">1er septembre 2028</time>
-    <span>Plafond d&#39;exonération de 20 % <a class="meta" href="/sujets/174-droits-d-inscription-a-l-universite-ce-que-dit-le-gouvernement-aux-dep/">Droits d&#39;inscription à l&#39;université : ce que dit le Gouvernement aux députés</a></span>
+    <span>Plafond d&#39;exonération de 20 % à partir de la rentrée 2028 <a class="meta" href="/sujets/262-etudiants-etrangers-le-decret-du-19-mai-2026-plafonne-les-exonerations/">Étudiants étrangers : le décret du 19 mai 2026 plafonne les exonérations de droits</a></span>
   </li>
   <li>
     <time datetime="2028-09-13">13 septembre 2028</time>
@@ -1190,11 +1244,11 @@
   </li>
   <li>
     <time datetime="2030-01-01">1er janvier 2030</time>
-    <span>Objectifs régionalisés du plan logement étudiant <a class="meta" href="/sujets/259-vie-etudiante-repas-a-1-euro-pour-tous-et-plan-logement-annonces/">Vie étudiante : repas à 1 euro pour tous et plan logement annoncés</a></span>
+    <span>Horizon de la baisse de 4 600 élèves dans le Valenciennois <a class="meta" href="/sujets/199-valenciennois-un-depute-s-interroge-sur-la-baisse-du-nombre-d-eleves-d/">Valenciennois : un député s&#39;interroge sur la baisse du nombre d&#39;élèves d&#39;ici 2030</a></span>
   </li>
   <li>
     <time datetime="2030-01-01">1er janvier 2030</time>
-    <span>Horizon de la baisse de 4 600 élèves dans le Valenciennois <a class="meta" href="/sujets/199-valenciennois-un-depute-s-interroge-sur-la-baisse-du-nombre-d-eleves-d/">Valenciennois : un député s&#39;interroge sur la baisse du nombre d&#39;élèves d&#39;ici 2030</a></span>
+    <span>Objectifs régionalisés du plan logement étudiant <a class="meta" href="/sujets/259-vie-etudiante-repas-a-1-euro-pour-tous-et-plan-logement-annonces/">Vie étudiante : repas à 1 euro pour tous et plan logement annoncés</a></span>
   </li>
   <li>
     <time datetime="2030-06-19">19 juin 2030</time>
@@ -1218,7 +1272,7 @@
   </li>
   <li>
     <time datetime="2030-10-01">1er octobre 2030</time>
-    <span>Renouvellement probable de l&#39;accord-cadre <a class="meta" href="/sujets/326-l-universite-de-lorraine-attribue-un-marche-de-132-611-pour-detecter-l/">L&#39;Université de Lorraine attribue un marché de 132 611 € pour détecter le plagiat</a></span>
+    <span>Renouvellement probable de l&#39;accord-cadre <a class="meta" href="/sujets/326-l-universite-de-lorraine-attribue-un-marche-de-132-611-pour-detecter-l/">L&#39;Université de Lorraine attribue un marché de 132 611 € pour détecter le plagiat</a></span>
   </li>
   <li>
     <time datetime="2030-10-07">7 octobre 2030</time>
@@ -1264,10 +1318,12 @@
 </div>
 </main>
 <footer class="site-footer">
-<div class="footer-giant" aria-hidden="true">école</div>  <div class="wrap">
+  <div class="wrap">
     <p>Synthèses rédigées à partir de sources publiques, avec l'aide d'outils d'intelligence artificielle. Chaque fiche renvoie à ses sources : consultez-les avant toute décision.</p>
+    <p>Site indépendant, sans lien avec l'État ni le ministère de l'Éducation nationale.</p>
     <p><a href="/methode/">Méthode</a> · <a href="/mentions-legales/">Mentions légales</a> · <a href="/flux.xml">Flux RSS</a></p>
   </div>
 </footer>
+<script src="/static/menu.js" defer></script>
 </body>
 </html>

@@ -17,29 +17,39 @@
   <link rel="icon" href="/static/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="icon" href="/static/icon-192.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
-  <link rel="preload" href="/static/fonts/montserrat-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/static/fonts-vif.css">
-  <link rel="stylesheet" href="/static/vif.css">
+  <link rel="preload" href="/static/fonts/public-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/fonts-sobre.css">
+  <link rel="stylesheet" href="/static/sobre.css">
+  <link rel="stylesheet" href="/static/commun.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
-<body class="theme-vif">
+<body class="theme-sobre">
 <a class="skip" href="#contenu">Aller au contenu</a>
 <header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="/"><img class="logo" src="/static/logo.png" width="103" height="112" alt="">Observatoire de l&#39;éducation</a>
-    <nav aria-label="Navigation principale">
-      <a href="/sujets/">Sujets</a>
-      <a href="/tendances/">Tendances</a>
-      <a href="/webtv/">Web TV</a>
-      <a href="/barometre/">Baromètre</a>
-      <a href="/boite-a-outils/">Boîte à outils</a>
-<a href="/ressources/">Ressources</a>      <a href="/marches/">Marchés</a>
-      <a href="/entreprises/">Entreprises</a>
-      <a href="/solutions/">Solutions</a>
-      <a href="/agenda/">Agenda</a>
-      <a href="/methode/">Méthode</a>
-      <a class="nav-search" href="/recherche/" title="Rechercher"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><span class="sr-only">Rechercher</span></a>
-    </nav>
+  <div class="wrap header-row">
+    <a class="brand" href="/"><img class="logo" src="/static/logo.png" width="103" height="112" alt=""><span>Observatoire de l&#39;éducation<span class="brand-tag">La veille sur l'école en France, sourcée et datée</span></span></a>
+    <div class="header-tools">
+      <a class="nav-search header-search" href="/recherche/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><span>Rechercher</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu"><span class="bars-icon" aria-hidden="true"></span>Menu</button>
+    </div>
   </div>
+  <nav class="site-nav" id="menu" aria-label="Navigation principale">
+    <ul class="wrap">
+<li><a href="/sujets/">Sujets</a></li>
+<li><a href="/tendances/">Tendances</a></li>
+<li><a href="/guides/">Guides</a></li>
+<li><a href="/emploi/">Emploi</a></li>
+<li><a href="/barometre/">Baromètre</a></li>
+<li><a href="/boite-a-outils/">Boîte à outils</a></li>
+<li><a href="/ressources/">Ressources</a></li>
+<li><a href="/webtv/">Web TV</a></li>
+<li><a href="/marches/">Marchés</a></li>
+<li><a href="/entreprises/">Entreprises</a></li>
+<li><a href="/solutions/">Solutions</a></li>
+<li><a href="/agenda/">Agenda</a></li>
+<li><a href="/methode/">Méthode</a></li>
+    </ul>
+  </nav>
 </header>
 <main id="contenu" class="wrap">
 <section class="hero">
@@ -47,19 +57,6 @@
 <p class="kicker">Veille éducation</p>    <h1><span class="hl">Programmes, pédagogie, organisation scolaire et numérique : ce qui change à l&#39;école</span></h1>
     <p class="lead">Une veille sur l'école en France, de la maternelle au supérieur : textes officiels, réformes, recherche, débats. Chaque semaine, une sélection résumée et sourcée.</p>
 <p><a class="button" href="/sujets/">Voir les sujets</a></p>  </div>
-  <div class="hero-art" aria-hidden="true">
-    <svg viewBox="0 0 400 380">
-      <path class="b-yellow" d="M300 40c50 20 80 80 70 140s-40 120-100 150-140 30-190-10S10 220 30 160 120 50 180 30s70-10 120 10z"/>
-      <path class="b-coral" d="M290 70c40 25 60 75 50 125s-45 100-100 120-120 5-155-35-40-100-10-150S140 50 190 45s60 0 100 25z"/>
-      <path class="b-sage" d="M330 250c25 20 30 60 5 85s-70 30-95 10-25-60 0-85 65-30 90-10z"/>
-      <path class="b-sky" d="M70 60c20-15 50-10 60 10s0 50-25 55-50-5-55-25 0-25 20-40z"/>
-      <g fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M110 150c35-18 70-18 105 6 35-24 70-24 105-6v120c-35-18-70-18-105 6-35-24-70-24-105-6z"/>
-        <path d="M215 156v120"/>
-      </g>
-      <circle class="b-yellow" cx="345" cy="120" r="16"/>
-    </svg>
-  </div>
 </section>
 
 <section class="trend-box">
@@ -78,125 +75,113 @@
   <a class="more" href="/tendances/2026-semaine-52/">Lire la note</a>
 </section>
 
+<section class="trend-box">
+  <p class="kicker">Guide du mois · novembre 2026</p>
+  <h2><a href="/guides/2026-11-anticiper-une-fermeture-de-classe/">Anticiper une fermeture de classe</a></h2>
+  <p>Ce guide s&#39;adresse aux élus, aux directions d&#39;école, aux enseignants et aux parents confrontés à la baisse des effectifs, surtout dans le premier degré. Il aide à comprendre qui décide, à préparer des arguments vérifiables et à prévoir les conséquences d&#39;une fermeture.</p>
+  <a class="more" href="/guides/2026-11-anticiper-une-fermeture-de-classe/">Lire le guide</a>
+</section>
+
 <div class="split">
   <section>
     <h2><span class="hl">Derniers sujets</span></h2>
-    <div class="cards"><article class="card card-numerique" data-axes="numerique debat" data-levels="college lycee_general lycee_pro">
+    <div class="cards"><article class="card card-debat" data-axes="debat" data-levels="tous">
   <div class="card-head">
-<span class="blob blob-numerique" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<rect x="6" y="9" width="36" height="24" rx="3"/><path d="M17 41h14M24 33v8"/>
-</svg>
-</span>  <ul class="tags">
-<li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-pro/" title="Tous les sujets : Voie professionnelle">Voie professionnelle</a></li></ul>
+  <ul class="tags">
+<li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
 
   </div>
-  <h3><a href="/sujets/695-rentree-2026-des-applications-numeriques-ont-manque-dans-certaines-aca/">Rentrée 2026 : des applications numériques ont manqué dans certaines académies</a></h3>
-  <p>Le SNPDEN-Unsa, syndicat de personnels de direction, signale que certaines académies ont effectué la rentrée 2026 sans disposer de nombreuses applications numériques. Ce constat figure dans l&#39;éditorial de sa revue,…</p>
-  <p class="meta">Mis à jour le 29 septembre 2026</p>
+  <h3><a href="/sujets/662-douze-fiches-sur-la-scolarite-annoncees-pour-les-parents-a-partir-de-2/">Douze fiches sur la scolarité annoncées pour les parents à partir de 2027</a></h3>
+  <p>Selon un article relevé le 18 novembre 2026, douze fiches consacrées à la scolarité seraient remises chaque année aux parents à partir de 2027.
+
+Un billet de blog publié à la même date indique qu&#39;elles aideraient à…</p>
+  <p class="meta">Mis à jour le 18 novembre 2026</p>
 </article>
-<article class="card card-pedagogie" data-axes="pedagogie numerique" data-levels="tous">
+<article class="card card-programmes" data-axes="programmes organisation financement debat emploi" data-levels="college lycee_general lycee_pro superieur tous">
   <div class="card-head">
-<span class="blob blob-pedagogie" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M24 6a12 12 0 0 0-7 21.7V32h14v-4.3A12 12 0 0 0 24 6z"/><path d="M18 38h12M20 43h8"/>
-</svg>
-</span>  <ul class="tags">
-<li class="tag tag-pedagogie"><a href="/sujets/theme/pedagogie/" title="Tous les sujets : Pédagogie et recherche">Pédagogie et recherche</a></li><li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
+  <ul class="tags">
+<li class="tag tag-programmes"><a href="/sujets/theme/programmes/" title="Tous les sujets : Programmes et examens">Programmes et examens</a></li><li class="tag tag-organisation"><a href="/sujets/theme/organisation/" title="Tous les sujets : Organisation scolaire">Organisation scolaire</a></li><li class="tag tag-financement"><a href="/sujets/theme/financement/" title="Tous les sujets : Moyens et financement">Moyens et financement</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-emploi"><a href="/sujets/theme/emploi/" title="Tous les sujets : Emploi et formation">Emploi et formation</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-pro/" title="Tous les sujets : Voie professionnelle">Voie professionnelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/superieur/" title="Tous les sujets : Supérieur">Supérieur</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
 
   </div>
-  <h3><a href="/sujets/712-memoire-de-travail-trois-pratiques-qui-peuvent-surcharger-les-eleves-e/">Mémoire de travail : trois pratiques qui peuvent surcharger les élèves en cours</a></h3>
-  <p>Dans une publication du 17 février 2025 sur le site américain Cult of Pedagogy, consacré aux pratiques de classe, Blake Harvard signale trois habitudes qui encombrent la mémoire de travail des élèves. Cette mémoire est…</p>
-  <p class="meta">Mis à jour le 17 février 2025</p>
+  <h3><a href="/sujets/1-mobilisation-lyceenne-blocus-sanctions-et-inquietudes-des-familles-dep/">Mouvement lycéen : un projet sur les conseils de discipline rejeté à l&#39;unanimité</a></h3>
+  <p>Parti de Créteil à la mi-septembre 2026, le mouvement lycéen a porté notamment sur l&#39;état des locaux, les effectifs, Parcoursup et les perspectives d&#39;avenir. Le 15 décembre, le ministre de l&#39;Éducation nationale,…</p>
+  <p class="meta">Mis à jour le 22 décembre 2026</p>
 </article>
-<article class="card card-programmes" data-axes="programmes pedagogie" data-levels="college lycee_general">
+<article class="card card-emploi" data-axes="emploi" data-levels="lycee_pro">
   <div class="card-head">
-<span class="blob blob-programmes" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M6 12c6-3 12-3 18 1 6-4 12-4 18-1v24c-6-3-12-3-18 1-6-4-12-4-18-1z"/><path d="M24 13v24"/>
-</svg>
-</span>  <ul class="tags">
-<li class="tag tag-programmes"><a href="/sujets/theme/programmes/" title="Tous les sujets : Programmes et examens">Programmes et examens</a></li><li class="tag tag-pedagogie"><a href="/sujets/theme/pedagogie/" title="Tous les sujets : Pédagogie et recherche">Pédagogie et recherche</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li></ul>
+  <ul class="tags">
+<li class="tag tag-emploi"><a href="/sujets/theme/emploi/" title="Tous les sujets : Emploi et formation">Emploi et formation</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-pro/" title="Tous les sujets : Voie professionnelle">Voie professionnelle</a></li></ul>
 
   </div>
-  <h3><a href="/sujets/714-lecture-dans-toutes-les-disciplines-une-seance-courte-de-lecture-rappr/">Lecture dans toutes les disciplines : une séance courte de lecture rapprochée</a></h3>
-  <p>Le site américain Cult of Pedagogy, consacré aux pratiques de classe, a relayé le 20 janvier 2025 une démarche proposée par Jen Serravallo. Dans son ouvrage Teaching Reading Across the Day, elle décrit neuf structures…</p>
-  <p class="meta">Mis à jour le 20 janvier 2025</p>
+  <h3><a href="/sujets/765-caplp-2027-les-epreuves-ecrites-annoncees-les-23-et-24-mars-2027/">CAPLP 2027 : les épreuves écrites annoncées les 23 et 24 mars 2027</a></h3>
+  <p>Les épreuves écrites du CAPLP 2027, le concours qui permet de devenir professeur de lycée professionnel, sont annoncées pour les 23 et 24 mars 2027.
+
+Les inscriptions étaient annoncées comme ouvertes jusqu&#39;au 25…</p>
+  <p class="meta">Mis à jour le 18 novembre 2026</p>
 </article>
-<article class="card card-pedagogie" data-axes="pedagogie numerique" data-levels="college lycee_general">
+<article class="card card-numerique" data-axes="numerique" data-levels="tous">
   <div class="card-head">
-<span class="blob blob-pedagogie" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M24 6a12 12 0 0 0-7 21.7V32h14v-4.3A12 12 0 0 0 24 6z"/><path d="M18 38h12M20 43h8"/>
-</svg>
-</span>  <ul class="tags">
-<li class="tag tag-pedagogie"><a href="/sujets/theme/pedagogie/" title="Tous les sujets : Pédagogie et recherche">Pédagogie et recherche</a></li><li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li></ul>
+  <ul class="tags">
+<li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
 
   </div>
-  <h3><a href="/sujets/711-eleves-absents-de-courtes-videos-de-cours-pour-faciliter-le-rattrapage/">Élèves absents : de courtes vidéos de cours pour faciliter le rattrapage</a></h3>
-  <p>Dans un article publié en mars 2025 par le site américain Cult of Pedagogy, consacré aux pratiques de classe, Robert Barnett, associé à la méthode Modern Classroom, propose de filmer la partie magistrale du cours. Les…</p>
-  <p class="meta">Mis à jour le 2 mars 2025</p>
+  <h3><a href="/sujets/170-filtre-anti-arnaque-une-deputee-interroge-le-gouvernement-sur-son-bloc/">Filtre anti-arnaque : une députée interroge le Gouvernement sur son blocage</a></h3>
+  <p>Dans une question écrite publiée le 1er septembre 2026, une députée demande au Gouvernement où en est le filtre national de cybersécurité, destiné à lutter contre les arnaques en ligne.
+
+Selon elle, le projet est…</p>
+  <p class="meta">Mis à jour le 1er septembre 2026</p>
 </article>
-<article class="card card-pedagogie" data-axes="pedagogie" data-levels="lycee_general">
+<article class="card card-emploi" data-axes="emploi" data-levels="tous">
   <div class="card-head">
-<span class="blob blob-pedagogie" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M24 6a12 12 0 0 0-7 21.7V32h14v-4.3A12 12 0 0 0 24 6z"/><path d="M18 38h12M20 43h8"/>
-</svg>
-</span>  <ul class="tags">
-<li class="tag tag-pedagogie"><a href="/sujets/theme/pedagogie/" title="Tous les sujets : Pédagogie et recherche">Pédagogie et recherche</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li></ul>
+  <ul class="tags">
+<li class="tag tag-emploi"><a href="/sujets/theme/emploi/" title="Tous les sujets : Emploi et formation">Emploi et formation</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
 
   </div>
-  <h3><a href="/sujets/710-evaluer-la-maitrise-plutot-que-noter-l-exemple-des-releves-aux-etats-u/">Évaluer la maîtrise plutôt que noter : l&#39;exemple des relevés aux États-Unis</a></h3>
-  <p>Un article du site américain Cult of Pedagogy, consacré aux pratiques de classe et daté du 13 avril 2025, présente l&#39;apprentissage par compétences. Dans cette approche, l&#39;élève est évalué sur sa maîtrise d&#39;attendus…</p>
-  <p class="meta">Mis à jour le 13 avril 2025</p>
+  <h3><a href="/sujets/763-indemnites-et-primes-des-enseignants-cpe-et-psy-en-le-recapitulatif-du/">Indemnités et primes des enseignants, CPE et Psy-ÉN : le récapitulatif du SNES-FSU</a></h3>
+  <p>Le syndicat SNES-FSU a publié un récapitulatif des indemnités et primes destinées aux enseignants, aux conseillers principaux d&#39;éducation (CPE) et aux psychologues de l&#39;Éducation nationale (Psy-ÉN). Les montants…</p>
+  <p class="meta">Mis à jour le 4 décembre 2026</p>
 </article>
-<article class="card card-pedagogie" data-axes="pedagogie" data-levels="college lycee_general superieur">
+<article class="card card-emploi" data-axes="emploi" data-levels="elementaire">
   <div class="card-head">
-<span class="blob blob-pedagogie" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M24 6a12 12 0 0 0-7 21.7V32h14v-4.3A12 12 0 0 0 24 6z"/><path d="M18 38h12M20 43h8"/>
-</svg>
-</span>  <ul class="tags">
-<li class="tag tag-pedagogie"><a href="/sujets/theme/pedagogie/" title="Tous les sujets : Pédagogie et recherche">Pédagogie et recherche</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/superieur/" title="Tous les sujets : Supérieur">Supérieur</a></li></ul>
+  <ul class="tags">
+<li class="tag tag-emploi"><a href="/sujets/theme/emploi/" title="Tous les sujets : Emploi et formation">Emploi et formation</a></li><li class="tag tag-level"><a href="/sujets/niveau/elementaire/" title="Tous les sujets : Élémentaire">Élémentaire</a></li></ul>
 
   </div>
-  <h3><a href="/sujets/709-memorisation-des-gestes-simples-pour-faire-retrouver-les-notions-en-cl/">Mémorisation : des gestes simples pour faire retrouver les notions en classe</a></h3>
-  <p>Le site américain Cult of Pedagogy, consacré aux pratiques de classe, propose des manières de mettre en œuvre la « pratique de la récupération ». Le principe consiste à demander aux élèves d&#39;aller chercher dans leur…</p>
-  <p class="meta">Mis à jour le 27 avril 2025</p>
+  <h3><a href="/sujets/720-professeurs-des-ecoles-stagiaires-un-mouvement-obligatoire-en-avril-20/">Professeurs des écoles stagiaires : un mouvement obligatoire en avril 2027</a></h3>
+  <p>Les professeurs des écoles stagiaires doivent obligatoirement participer au mouvement intra-départemental d&#39;avril 2027. Cette procédure vise à leur attribuer un poste pour la rentrée de septembre 2027.
+
+Plusieurs…</p>
+  <p class="meta">Mis à jour le 4 décembre 2026</p>
 </article>
-<article class="card card-pedagogie" data-axes="pedagogie numerique" data-levels="college lycee_general superieur">
+<article class="card card-organisation" data-axes="organisation financement debat emploi" data-levels="college lycee_general lycee_pro tous">
   <div class="card-head">
-<span class="blob blob-pedagogie" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M24 6a12 12 0 0 0-7 21.7V32h14v-4.3A12 12 0 0 0 24 6z"/><path d="M18 38h12M20 43h8"/>
-</svg>
-</span>  <ul class="tags">
-<li class="tag tag-pedagogie"><a href="/sujets/theme/pedagogie/" title="Tous les sujets : Pédagogie et recherche">Pédagogie et recherche</a></li><li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/superieur/" title="Tous les sujets : Supérieur">Supérieur</a></li></ul>
+  <ul class="tags">
+<li class="tag tag-organisation"><a href="/sujets/theme/organisation/" title="Tous les sujets : Organisation scolaire">Organisation scolaire</a></li><li class="tag tag-financement"><a href="/sujets/theme/financement/" title="Tous les sujets : Moyens et financement">Moyens et financement</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-emploi"><a href="/sujets/theme/emploi/" title="Tous les sujets : Emploi et formation">Emploi et formation</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-pro/" title="Tous les sujets : Voie professionnelle">Voie professionnelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
 
   </div>
-  <h3><a href="/sujets/708-triche-et-ia-en-classe-miser-sur-la-transparence-plutot-que-sur-la-tra/">Triche et IA en classe : miser sur la transparence plutôt que sur la traque</a></h3>
-  <p>Le site américain Cult of Pedagogy, consacré aux pratiques de classe, a publié le 11 mai 2025 une réflexion sur la triche à l&#39;aide de l&#39;intelligence artificielle. Son auteur s&#39;appuie sur une comparaison avec l&#39;affaire…</p>
-  <p class="meta">Mis à jour le 11 mai 2025</p>
+  <h3><a href="/sujets/532-elections-professionnelles-2026-la-fsu-en-tete-au-comite-social-du-min/">Élections professionnelles 2026 : la FSU reste en tête à l&#39;Éducation nationale</a></h3>
+  <p>Les personnels de l&#39;Éducation nationale ont voté en ligne du 3 au 10 décembre 2026 pour désigner leurs représentants. La participation au scrutin du comité social d&#39;administration ministériel, l&#39;une des principales…</p>
+  <p class="meta">Mis à jour le 22 décembre 2026</p>
 </article>
-<article class="card card-numerique" data-axes="numerique marche" data-levels="tous">
+<article class="card card-emploi" data-axes="emploi" data-levels="maternelle elementaire">
   <div class="card-head">
-<span class="blob blob-numerique" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<rect x="6" y="9" width="36" height="24" rx="3"/><path d="M17 41h14M24 33v8"/>
-</svg>
-</span>  <ul class="tags">
-<li class="tag tag-numerique"><a href="/sujets/theme/numerique/" title="Tous les sujets : Numérique et IA">Numérique et IA</a></li><li class="tag tag-marche"><a href="/sujets/theme/marche/" title="Tous les sujets : Marchés et entreprises">Marchés et entreprises</a></li><li class="tag tag-level"><a href="/sujets/niveau/tous/" title="Tous les sujets : Tous niveaux">Tous niveaux</a></li></ul>
+  <ul class="tags">
+<li class="tag tag-emploi"><a href="/sujets/theme/emploi/" title="Tous les sujets : Emploi et formation">Emploi et formation</a></li><li class="tag tag-level"><a href="/sujets/niveau/maternelle/" title="Tous les sujets : Maternelle">Maternelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/elementaire/" title="Tous les sujets : Élémentaire">Élémentaire</a></li></ul>
 
   </div>
-  <h3><a href="/sujets/715-outils-numeriques-pour-la-classe-la-selection-2025-d-un-site-pedagogiq/">Outils numériques pour la classe : la sélection 2025 d&#39;un site pédagogique américain</a></h3>
-  <p>En janvier 2025, le site américain Cult of Pedagogy, consacré aux pratiques de classe, a présenté les outils numériques qu&#39;il conseillait aux enseignants pour l&#39;année. La liste comprend SchoolAI, Snorkl, NotebookLM,…</p>
-  <p class="meta">Mis à jour le 8 janvier 2025</p>
+  <h3><a href="/sujets/722-maternelle-une-recherche-relie-l-usure-des-personnels-a-leurs-conditio/">Maternelle : une recherche relie l&#39;usure des personnels à leurs conditions de travail</a></h3>
+  <p>Une recherche conduite en 2025-2026 a porté sur 89 professeurs des écoles, 33 Atsem (agents territoriaux spécialisés des écoles maternelles) et 59 autres professionnels de la petite enfance. Ses résultats sont…</p>
+  <p class="meta">Mis à jour le 31 octobre 2026</p>
 </article>
-<article class="card card-programmes" data-axes="programmes organisation financement debat" data-levels="college lycee_general lycee_pro superieur">
+<article class="card card-emploi" data-axes="emploi" data-levels="lycee_pro">
   <div class="card-head">
-<span class="blob blob-programmes" aria-hidden="true"><svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M6 12c6-3 12-3 18 1 6-4 12-4 18-1v24c-6-3-12-3-18 1-6-4-12-4-18-1z"/><path d="M24 13v24"/>
-</svg>
-</span>  <ul class="tags">
-<li class="tag tag-programmes"><a href="/sujets/theme/programmes/" title="Tous les sujets : Programmes et examens">Programmes et examens</a></li><li class="tag tag-organisation"><a href="/sujets/theme/organisation/" title="Tous les sujets : Organisation scolaire">Organisation scolaire</a></li><li class="tag tag-financement"><a href="/sujets/theme/financement/" title="Tous les sujets : Moyens et financement">Moyens et financement</a></li><li class="tag tag-debat"><a href="/sujets/theme/debat/" title="Tous les sujets : Débat public">Débat public</a></li><li class="tag tag-level"><a href="/sujets/niveau/college/" title="Tous les sujets : Collège">Collège</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-general/" title="Tous les sujets : Lycée">Lycée</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-pro/" title="Tous les sujets : Voie professionnelle">Voie professionnelle</a></li><li class="tag tag-level"><a href="/sujets/niveau/superieur/" title="Tous les sujets : Supérieur">Supérieur</a></li></ul>
+  <ul class="tags">
+<li class="tag tag-emploi"><a href="/sujets/theme/emploi/" title="Tous les sujets : Emploi et formation">Emploi et formation</a></li><li class="tag tag-level"><a href="/sujets/niveau/lycee-pro/" title="Tous les sujets : Voie professionnelle">Voie professionnelle</a></li></ul>
 
   </div>
-  <h3><a href="/sujets/493-lycee-et-superieur-ce-que-le-gouvernement-annonce-pour-2027-et-2028/">Lycée et université : contrôle continu ajusté et 60 000 places annoncées</a></h3>
-  <p>Le 7 décembre 2026, après un mouvement lycéen, le Premier ministre Sébastien Lecornu a annoncé 60 000 places supplémentaires dans l&#39;enseignement supérieur, dont 30 000 à la rentrée 2027, ainsi que 100 000 boursiers de…</p>
-  <p class="meta">Mis à jour le 20 décembre 2026</p>
+  <h3><a href="/sujets/724-concours-internes-la-situation-des-professeurs-de-cma-soulevee-a-l-ass/">Concours internes : la situation des professeurs de CMA soulevée à l&#39;Assemblée</a></h3>
+  <p>Un député a interrogé le Gouvernement, dans une question écrite à l&#39;Assemblée nationale, sur l&#39;accès des professeurs des chambres de métiers et de l&#39;artisanat (CMA) aux concours internes de l&#39;enseignement. Il demande…</p>
+  <p class="meta">Mis à jour le 24 novembre 2026</p>
 </article>
 </div>
     <a class="more" href="/sujets/">Tous les sujets</a>
@@ -214,15 +199,15 @@
   </li>
   <li>
     <time datetime="2026-12">décembre 2026</time>
-    <span>Déploiement annoncé des filigranes numériques pour les contenus IA <a class="meta" href="/sujets/634-ia-dans-le-superieur-des-regles-d-usage-encore-floues-des-pistes-pour/">IA dans le supérieur : des règles d&#39;usage encore floues, des pistes pour former plutôt que sanctionner</a></span>
-  </li>
-  <li>
-    <time datetime="2026-12">décembre 2026</time>
     <span>Création de la délégation à l&#39;aménagement du territoire et à l&#39;anticipation <a class="meta" href="/sujets/85-baisse-des-effectifs-des-fermetures-de-classes-et-d-ecoles-inquietent/">Baisse des effectifs : fermetures de classes en zone rurale et carte scolaire pluriannuelle</a></span>
   </li>
   <li>
     <time datetime="2026-12">décembre 2026</time>
-    <span>Publication de la note DEPP sur les choix de spécialités <a class="meta" href="/sujets/603-specialites-au-lycee-les-mathematiques-choisies-par-65-des-eleves-de-p/">Spécialités au lycée : les mathématiques choisies par 65 % des élèves de première</a></span>
+    <span>Déploiement annoncé des filigranes numériques pour les contenus IA <a class="meta" href="/sujets/634-ia-dans-le-superieur-des-regles-d-usage-encore-floues-des-pistes-pour/">IA dans le supérieur : des règles d&#39;usage encore floues, des pistes pour former plutôt que sanctionner</a></span>
+  </li>
+  <li>
+    <time datetime="2026-12">décembre 2026</time>
+    <span>Publication de la note DEPP sur les choix de spécialités <a class="meta" href="/sujets/603-specialites-au-lycee-les-mathematiques-choisies-par-65-des-eleves-de-p/">Spécialités au lycée : les mathématiques choisies par 65 % des élèves de première</a></span>
   </li>
   <li>
     <time datetime="2026-12">décembre 2026</time>
@@ -238,16 +223,21 @@
   </li>
 </ol>
 <a class="more" href="/agenda/">Tout l'agenda</a>
+    <h2><span class="hl">Travailler dans l'éducation</span></h2>
+    <p>Offres, pénuries, concours et chiffres officiels, avec leur évolution.</p>
+    <a class="more" href="/emploi/">Voir la rubrique Emploi</a>
     <h2><span class="hl">Par thème</span></h2>
-    <ul class="themes"><li><a href="/sujets/theme/programmes/">Programmes et examens</a> <span class="meta">105</span></li><li><a href="/sujets/theme/pedagogie/">Pédagogie et recherche</a> <span class="meta">157</span></li><li><a href="/sujets/theme/organisation/">Organisation scolaire</a> <span class="meta">126</span></li><li><a href="/sujets/theme/numerique/">Numérique et IA</a> <span class="meta">122</span></li><li><a href="/sujets/theme/financement/">Moyens et financement</a> <span class="meta">65</span></li><li><a href="/sujets/theme/debat/">Débat public</a> <span class="meta">9</span></li><li><a href="/sujets/theme/marche/">Marchés et entreprises</a> <span class="meta">3</span></li></ul>
+    <ul class="themes"><li><a href="/sujets/theme/programmes/">Programmes et examens</a> <span class="meta">107</span></li><li><a href="/sujets/theme/pedagogie/">Pédagogie et recherche</a> <span class="meta">165</span></li><li><a href="/sujets/theme/organisation/">Organisation scolaire</a> <span class="meta">129</span></li><li><a href="/sujets/theme/numerique/">Numérique et IA</a> <span class="meta">125</span></li><li><a href="/sujets/theme/financement/">Moyens et financement</a> <span class="meta">67</span></li><li><a href="/sujets/theme/debat/">Débat public</a> <span class="meta">14</span></li><li><a href="/sujets/theme/marche/">Marchés et entreprises</a> <span class="meta">3</span></li><li><a href="/sujets/theme/emploi/">Emploi et formation</a> <span class="meta">23</span></li></ul>
   </aside>
 </div>
 </main>
 <footer class="site-footer">
-<div class="footer-giant" aria-hidden="true">école</div>  <div class="wrap">
+  <div class="wrap">
     <p>Synthèses rédigées à partir de sources publiques, avec l'aide d'outils d'intelligence artificielle. Chaque fiche renvoie à ses sources : consultez-les avant toute décision.</p>
+    <p>Site indépendant, sans lien avec l'État ni le ministère de l'Éducation nationale.</p>
     <p><a href="/methode/">Méthode</a> · <a href="/mentions-legales/">Mentions légales</a> · <a href="/flux.xml">Flux RSS</a></p>
   </div>
 </footer>
+<script src="/static/menu.js" defer></script>
 </body>
 </html>

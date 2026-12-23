@@ -1,0 +1,53 @@
+/* Styles communs à tous les thèmes : menu mobile, rubrique Emploi, guides mensuels.
+   Les couleurs viennent du thème, avec un repli lisible quand il ne définit pas la variable. */
+
+/* Menu : barre complète sur ordinateur, bouton et panneau déroulant sous 992 px.
+   Sans JavaScript, la classe « js » n'est pas posée et le menu reste affiché en entier. */
+.nav-toggle { display: none; }
+.site-nav ul { list-style: none; }
+@media (max-width: 991px) {
+  .js .nav-toggle { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 8px 12px; cursor: pointer;
+    font: 600 16px/1 var(--display, inherit); color: inherit; background: transparent; border: 1px solid currentColor; border-radius: 0; }
+  .nav-toggle .bars-icon, .nav-toggle .bars-icon::before, .nav-toggle .bars-icon::after { display: block; width: 20px; height: 2px; background: currentColor; content: ""; }
+  .nav-toggle .bars-icon { position: relative; }
+  .nav-toggle .bars-icon::before { position: absolute; top: -6px; } .nav-toggle .bars-icon::after { position: absolute; top: 6px; }
+  .nav-toggle[aria-expanded="true"] .bars-icon { background: transparent; }
+  .nav-toggle[aria-expanded="true"] .bars-icon::before { top: 0; transform: rotate(45deg); }
+  .nav-toggle[aria-expanded="true"] .bars-icon::after { top: 0; transform: rotate(-45deg); }
+  .js .site-nav:not(.is-open) { display: none; }
+  .js .site-nav ul { display: block; padding: 0 16px; }
+  .js .site-nav li + li { border-top: 1px solid var(--line, #ddd); }
+  .js .site-nav a, .js .site-nav li:first-child a { display: block; margin: 0; padding: 13px 4px; font-size: 16px; border-bottom: 0; }
+  .js .theme-sobre .site-nav a[aria-current] { border-left: 3px solid var(--blue-deep); padding-left: 12px; }
+}
+.theme-sobre .nav-toggle { color: var(--blue-deep); }
+@media (max-width: 640px) { .theme-sobre .brand { font-size: 17px; gap: 10px; } .theme-sobre .brand .logo { height: 36px; } .theme-sobre .brand-tag, .theme-sobre .header-search span { display: none; } .header-tools { gap: 4px; } }
+h1, h2, h3 { overflow-wrap: anywhere; }
+.header-tools { display: flex; align-items: center; gap: 12px; flex: none; }
+
+/* Graphiques par année et par mois (SVG) */
+.ychart { margin: 16px 0 8px; }
+.ychart figcaption { font-weight: 700; color: var(--ink, #222); margin-bottom: 4px; }
+.ychart .legend { margin: 0 0 8px; }
+.ychart .key { display: inline-block; width: 11px; height: 11px; margin: 0 5px 0 14px; vertical-align: -1px; }
+.ychart .key:first-child { margin-left: 0; }
+.ychart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.ychart .grid { stroke: var(--line, #ddd); stroke-width: 1; }
+.ychart .base { stroke: var(--soft, #777); stroke-width: 1; }
+.ychart text { font: 400 12px/1 var(--body, inherit); fill: var(--soft, #666); }
+.ychart .val { fill: var(--ink, #222); font-weight: 600; text-anchor: middle; }
+.ychart .mid { text-anchor: middle; } .ychart .end { text-anchor: end; }
+.ychart .s1, .key.s1 { fill: var(--accent, #2a5cab); background: var(--accent, #2a5cab); }
+.ychart .s2, .key.s2 { fill: var(--second, #b5651d); background: var(--second, #b5651d); }
+.ychart .hit { fill: transparent; } .ychart g:hover .s1, .ychart g:hover .s2 { opacity: .8; }
+.ychart details { margin-top: 6px; font-size: 14.5px; } .ychart summary { cursor: pointer; color: var(--accent-deep, inherit); }
+.chart-scroll { overflow-x: auto; } .chart-scroll svg { min-width: 560px; } .chart-scroll.is-short svg { min-width: 0; }
+.source-line { font-size: 14px; color: var(--soft, #666); margin: 6px 0 0; }
+.paths { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 24px; }
+
+/* Guides */
+.guide-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin: 20px 0 28px; }
+.guide-actions .button { margin-top: 0; }
+.guide-toc { background: var(--alt, rgba(0, 0, 0, .04)); padding: 16px 24px; margin: 24px 0; }
+.guide-toc p { font-weight: 700; margin: 0 0 6px; color: var(--ink, inherit); } .guide-toc ol { margin: 0; padding-left: 1.3em; } .guide-toc li { margin: 4px 0; }
+.theme-vif .header-search, .theme-vif .nav-toggle { color: #fff; }

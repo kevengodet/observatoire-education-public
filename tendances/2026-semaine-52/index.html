@@ -17,29 +17,39 @@
   <link rel="icon" href="/static/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="icon" href="/static/icon-192.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
-  <link rel="preload" href="/static/fonts/montserrat-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/static/fonts-vif.css">
-  <link rel="stylesheet" href="/static/vif.css">
+  <link rel="preload" href="/static/fonts/public-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/fonts-sobre.css">
+  <link rel="stylesheet" href="/static/sobre.css">
+  <link rel="stylesheet" href="/static/commun.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
-<body class="theme-vif">
+<body class="theme-sobre">
 <a class="skip" href="#contenu">Aller au contenu</a>
 <header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="/"><img class="logo" src="/static/logo.png" width="103" height="112" alt="">Observatoire de l&#39;éducation</a>
-    <nav aria-label="Navigation principale">
-      <a href="/sujets/">Sujets</a>
-      <a href="/tendances/" aria-current="page">Tendances</a>
-      <a href="/webtv/">Web TV</a>
-      <a href="/barometre/">Baromètre</a>
-      <a href="/boite-a-outils/">Boîte à outils</a>
-<a href="/ressources/">Ressources</a>      <a href="/marches/">Marchés</a>
-      <a href="/entreprises/">Entreprises</a>
-      <a href="/solutions/">Solutions</a>
-      <a href="/agenda/">Agenda</a>
-      <a href="/methode/">Méthode</a>
-      <a class="nav-search" href="/recherche/" title="Rechercher"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><span class="sr-only">Rechercher</span></a>
-    </nav>
+  <div class="wrap header-row">
+    <a class="brand" href="/"><img class="logo" src="/static/logo.png" width="103" height="112" alt=""><span>Observatoire de l&#39;éducation<span class="brand-tag">La veille sur l'école en France, sourcée et datée</span></span></a>
+    <div class="header-tools">
+      <a class="nav-search header-search" href="/recherche/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><span>Rechercher</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu"><span class="bars-icon" aria-hidden="true"></span>Menu</button>
+    </div>
   </div>
+  <nav class="site-nav" id="menu" aria-label="Navigation principale">
+    <ul class="wrap">
+<li><a href="/sujets/">Sujets</a></li>
+<li><a href="/tendances/" aria-current="page">Tendances</a></li>
+<li><a href="/guides/">Guides</a></li>
+<li><a href="/emploi/">Emploi</a></li>
+<li><a href="/barometre/">Baromètre</a></li>
+<li><a href="/boite-a-outils/">Boîte à outils</a></li>
+<li><a href="/ressources/">Ressources</a></li>
+<li><a href="/webtv/">Web TV</a></li>
+<li><a href="/marches/">Marchés</a></li>
+<li><a href="/entreprises/">Entreprises</a></li>
+<li><a href="/solutions/">Solutions</a></li>
+<li><a href="/agenda/">Agenda</a></li>
+<li><a href="/methode/">Méthode</a></li>
+    </ul>
+  </nav>
 </header>
 <main id="contenu" class="wrap">
 <article class="article">
@@ -50,8 +60,8 @@
     <h2>Équipement numérique : un marché de 26 M€ en Île-de-France et d&#39;autres achats publics</h2>
     <p>La Région Île-de-France a lancé un appel d&#39;offres en deux lots. Le premier porte sur des manuels et ressources numériques ou papier, pour 26 M€ hors taxes sur 48 mois.</p>
 <p>Le second concerne une plateforme qui rassemble ces ressources. La date limite de remise des offres n&#39;est pas confirmée : deux documents indiquent des dates différentes, en décembre 2026 et en janvier 2027.</p>
-<p>D&#39;autres achats sont en cours. Lille cherche des écrans interactifs pour 650 000 € hors taxes au maximum, et le Département de la Charente cherche un prestataire pour l&#39;espace numérique de travail des collèges. Des universités lancent aussi des marchés d&#39;équipement audiovisuel, de périphériques informatiques et de prévention du plagiat.</p>
-<p class="meta">À lire : <a href="/sujets/553-ile-de-france-un-marche-de-26-m-pour-les-manuels-et-ressources-numeriq/">Île-de-France : un marché de 26 M€ pour les manuels et ressources numériques</a> · <a href="/sujets/639-lille-lance-un-marche-de-650-000-pour-equiper-en-ecrans-interactifs/">Lille lance un marché de 650 000 € pour équiper en écrans interactifs</a> · <a href="/sujets/619-charente-le-departement-cherche-un-prestataire-pour-l-ent-des-colleges/">Charente : le Département cherche un prestataire pour l&#39;ENT des collèges publics</a> · <a href="/sujets/645-lyon-2-2-5-m-pour-equiper-et-entretenir-ses-amphitheatres-en-audiovisu/">Lyon 2 : 2,5 M€ pour équiper et entretenir ses amphithéâtres en audiovisuel</a> · <a href="/sujets/646-rennes-2-confie-a-compilatio-un-outil-de-prevention-du-plagiat-pour-16/">Rennes 2 confie à Compilatio un outil de prévention du plagiat pour 16 990 €</a> · <a href="/sujets/554-universite-de-rouen-normandie-un-accord-cadre-pour-les-peripheriques-i/">Université de Rouen Normandie : un accord-cadre pour les périphériques informatiques</a></p>  </section>
+<p>D&#39;autres achats sont en cours. Lille cherche des écrans interactifs pour 650 000 € hors taxes au maximum, et le Département de la Charente cherche un prestataire pour l&#39;espace numérique de travail des collèges. Des universités lancent aussi des marchés d&#39;équipement audiovisuel, de périphériques informatiques et de prévention du plagiat.</p>
+<p class="meta">À lire : <a href="/sujets/553-ile-de-france-un-marche-de-26-m-pour-les-manuels-et-ressources-numeriq/">Île-de-France : un marché de 26 M€ pour les manuels et ressources numériques</a> · <a href="/sujets/639-lille-lance-un-marche-de-650-000-pour-equiper-en-ecrans-interactifs/">Lille lance un marché de 650 000 € pour équiper en écrans interactifs</a> · <a href="/sujets/619-charente-le-departement-cherche-un-prestataire-pour-l-ent-des-colleges/">Charente : le Département cherche un prestataire pour l&#39;ENT des collèges publics</a> · <a href="/sujets/645-lyon-2-2-5-m-pour-equiper-et-entretenir-ses-amphitheatres-en-audiovisu/">Lyon 2 : 2,5 M€ pour équiper et entretenir ses amphithéâtres en audiovisuel</a> · <a href="/sujets/646-rennes-2-confie-a-compilatio-un-outil-de-prevention-du-plagiat-pour-16/">Rennes 2 confie à Compilatio un outil de prévention du plagiat pour 16 990 €</a> · <a href="/sujets/554-universite-de-rouen-normandie-un-accord-cadre-pour-les-peripheriques-i/">Université de Rouen Normandie : un accord-cadre pour les périphériques informatiques</a></p>  </section>
   <section class="trend-item">
     <h2>IA à l&#39;école et protection des données : des garanties de plus en plus demandées</h2>
     <p>Aux États-Unis, Google aurait conclu un accord avec l&#39;autorité de la concurrence et de la consommation prévoyant un paiement d&#39;un milliard de dollars. Les écoles pourraient désactiver l&#39;IA dans la recherche. Le montant, le périmètre et le calendrier de cet accord restent à confirmer.</p>
@@ -76,20 +86,22 @@
     <h2>Lycées : mobilisation lycéenne et budget 2027, des moyens encore incertains</h2>
     <p>Le mouvement lycéen a conduit à plusieurs annonces : des combinaisons de spécialités, des classes de seconde plafonnées à 28 élèves dans une moitié des lycées, des heures de rattrapage et un contrôle continu allégé. Plusieurs mesures dépendent du budget 2027.</p>
 <p>Les Régions n&#39;abordent pas ce budget de la même façon. L&#39;Occitanie annonce une perte de 40 M€, la Bourgogne-Franche-Comté supprime 136 formations, et la région Paca annonce un budget en hausse pour ses lycées. Pour les travaux, le taux de FCTVA reste plus élevé pour la rénovation des écoles, collèges et lycées.</p>
-<p class="meta">À lire : <a href="/sujets/1-mobilisation-lyceenne-blocus-sanctions-et-inquietudes-des-familles-dep/">Mobilisation lycéenne : où en est-on après neuf semaines de blocages ?</a> · <a href="/sujets/512-budget-2027-ce-qui-est-prevu-pour-les-lycees-le-superieur-et-les-batim/">Budget 2027 adopté : ce qu&#39;il prévoit pour les lycéens et les étudiants</a> · <a href="/sujets/493-lycee-et-superieur-ce-que-le-gouvernement-annonce-pour-2027-et-2028/">Lycée et université : contrôle continu ajusté et 60 000 places annoncées</a> · <a href="/sujets/509-lycees-plusieurs-regions-revoient-leur-budget-a-la-baisse-ou-le-defend/">Budgets régionaux 2027 : des choix contrastés pour les lycées</a> · <a href="/sujets/504-lycees-la-region-sud-annonce-364-m-pour-2027-et-l-etat-un-plan-contre/">Lycées : les Régions annoncent leurs budgets 2027 et le ministère un plan pour le confort thermique</a> · <a href="/sujets/537-bourgogne-franche-comte-la-carte-des-formations-professionnelles-2027/">Bourgogne-Franche-Comté : la carte des formations professionnelles 2027 dévoilée</a></p>  </section>
+<p class="meta">À lire : <a href="/sujets/1-mobilisation-lyceenne-blocus-sanctions-et-inquietudes-des-familles-dep/">Mouvement lycéen : un projet sur les conseils de discipline rejeté à l&#39;unanimité</a> · <a href="/sujets/512-budget-2027-ce-qui-est-prevu-pour-les-lycees-le-superieur-et-les-batim/">Budget 2027 adopté : ce qu&#39;il prévoit pour les lycéens et les étudiants</a> · <a href="/sujets/493-lycee-et-superieur-ce-que-le-gouvernement-annonce-pour-2027-et-2028/">Lycée et université : contrôle continu ajusté et 60 000 places annoncées</a> · <a href="/sujets/509-lycees-plusieurs-regions-revoient-leur-budget-a-la-baisse-ou-le-defend/">Budgets régionaux 2027 : des choix contrastés pour les lycées</a> · <a href="/sujets/504-lycees-la-region-sud-annonce-364-m-pour-2027-et-l-etat-un-plan-contre/">Lycées : les Régions annoncent leurs budgets 2027 et le ministère un plan pour le confort thermique</a> · <a href="/sujets/537-bourgogne-franche-comte-la-carte-des-formations-professionnelles-2027/">Bourgogne-Franche-Comté : la carte des formations professionnelles 2027 dévoilée</a></p>  </section>
   <section class="trend-item">
     <h2>Signal faible : baisse des effectifs et évolution de la carte scolaire <span class="badge">signal faible</span></h2>
     <p>Le premier degré perd 137 200 élèves à la rentrée 2026. Les fermetures de classes et d&#39;écoles rurales se multiplient, et des parents se mobilisent dans plusieurs villes. La carte scolaire s&#39;invite aussi dans la campagne présidentielle de 2027.</p>
 <p>L&#39;enseignement catholique voit ses effectifs reculer à l&#39;Ouest et au Nord. Dans le supérieur, Parcoursup doit être remplacé en 2028 et la baisse démographique est attendue à partir de 2033.</p>
-<p class="meta">À lire : <a href="/sujets/85-baisse-des-effectifs-des-fermetures-de-classes-et-d-ecoles-inquietent/">Baisse des effectifs : fermetures de classes en zone rurale et carte scolaire pluriannuelle</a> · <a href="/sujets/533-fermetures-et-regroupements-d-ecoles-des-parents-mobilises-des-departe/">Fermetures d&#39;écoles : parents et enseignants mobilisés dans plusieurs communes</a> · <a href="/sujets/610-enseignement-catholique-des-effectifs-en-baisse-tres-inegale-selon-les/">Enseignement catholique : des effectifs en baisse à l&#39;Ouest et au Nord, en hausse au Sud</a> · <a href="/sujets/561-carte-scolaire-une-proposition-de-suppression-relance-le-debat-avant-2/">Carte scolaire : une proposition d&#39;abrogation relance le débat, avec un précédent en 1986</a> · <a href="/sujets/508-presidentielle-2027-ce-que-disent-les-candidats-sur-l-autonomie-et-le/">Présidentielle 2027 : l&#39;école s&#39;installe dans le débat entre candidats</a> · <a href="/sujets/501-selection-a-l-universite-ce-que-revelent-les-debats-des-annees-1966-19/">Parcoursup : un rapport du Haut-commissariat au plan relance le débat sur la réforme</a></p>  </section>
+<p class="meta">À lire : <a href="/sujets/85-baisse-des-effectifs-des-fermetures-de-classes-et-d-ecoles-inquietent/">Baisse des effectifs : fermetures de classes en zone rurale et carte scolaire pluriannuelle</a> · <a href="/sujets/533-fermetures-et-regroupements-d-ecoles-des-parents-mobilises-des-departe/">Fermetures d&#39;écoles : parents et enseignants mobilisés dans plusieurs communes</a> · <a href="/sujets/610-enseignement-catholique-des-effectifs-en-baisse-tres-inegale-selon-les/">Enseignement catholique : des effectifs en baisse à l&#39;Ouest et au Nord, en hausse au Sud</a> · <a href="/sujets/561-carte-scolaire-une-proposition-de-suppression-relance-le-debat-avant-2/">Carte scolaire : une proposition d&#39;abrogation relance le débat, avec un précédent en 1986</a> · <a href="/sujets/508-presidentielle-2027-ce-que-disent-les-candidats-sur-l-autonomie-et-le/">Présidentielle 2027 : autonomie, statut des enseignants et chèque éducation en débat</a> · <a href="/sujets/501-selection-a-l-universite-ce-que-revelent-les-debats-des-annees-1966-19/">Parcoursup : un rapport du Haut-commissariat au plan relance le débat sur la réforme</a></p>  </section>
   <div class="stakes"><h2><span class="hl">À suivre</span></h2><ul><li>La date limite du marché francilien de manuels et ressources numériques, et la suite d&#39;un éventuel recours annoncé par le CFC sur des manuels présentés comme compatibles avec l&#39;IA.</li><li>Les détails de l&#39;accord entre Google et l&#39;autorité américaine, et ses effets éventuels sur les écoles françaises.</li><li>La concertation de janvier 2027 sur les spécialités et le bac, ainsi que le vote du budget 2027 dont dépendent les postes et la taille des classes de seconde.</li><li>L&#39;évolution du débat sur les écrans en primaire et sur l&#39;enseignement explicite, en France comme à l&#39;étranger.</li></ul></div>
 </article>
 </main>
 <footer class="site-footer">
-<div class="footer-giant" aria-hidden="true">école</div>  <div class="wrap">
+  <div class="wrap">
     <p>Synthèses rédigées à partir de sources publiques, avec l'aide d'outils d'intelligence artificielle. Chaque fiche renvoie à ses sources : consultez-les avant toute décision.</p>
+    <p>Site indépendant, sans lien avec l'État ni le ministère de l'Éducation nationale.</p>
     <p><a href="/methode/">Méthode</a> · <a href="/mentions-legales/">Mentions légales</a> · <a href="/flux.xml">Flux RSS</a></p>
   </div>
 </footer>
+<script src="/static/menu.js" defer></script>
 </body>
 </html>

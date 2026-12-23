@@ -17,29 +17,39 @@
   <link rel="icon" href="/static/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="icon" href="/static/icon-192.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
-  <link rel="preload" href="/static/fonts/montserrat-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/static/fonts-vif.css">
-  <link rel="stylesheet" href="/static/vif.css">
+  <link rel="preload" href="/static/fonts/public-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/fonts-sobre.css">
+  <link rel="stylesheet" href="/static/sobre.css">
+  <link rel="stylesheet" href="/static/commun.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
-<body class="theme-vif">
+<body class="theme-sobre">
 <a class="skip" href="#contenu">Aller au contenu</a>
 <header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="/"><img class="logo" src="/static/logo.png" width="103" height="112" alt="">Observatoire de l&#39;éducation</a>
-    <nav aria-label="Navigation principale">
-      <a href="/sujets/">Sujets</a>
-      <a href="/tendances/">Tendances</a>
-      <a href="/webtv/">Web TV</a>
-      <a href="/barometre/">Baromètre</a>
-      <a href="/boite-a-outils/">Boîte à outils</a>
-<a href="/ressources/">Ressources</a>      <a href="/marches/" aria-current="page">Marchés</a>
-      <a href="/entreprises/">Entreprises</a>
-      <a href="/solutions/">Solutions</a>
-      <a href="/agenda/">Agenda</a>
-      <a href="/methode/">Méthode</a>
-      <a class="nav-search" href="/recherche/" title="Rechercher"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><span class="sr-only">Rechercher</span></a>
-    </nav>
+  <div class="wrap header-row">
+    <a class="brand" href="/"><img class="logo" src="/static/logo.png" width="103" height="112" alt=""><span>Observatoire de l&#39;éducation<span class="brand-tag">La veille sur l'école en France, sourcée et datée</span></span></a>
+    <div class="header-tools">
+      <a class="nav-search header-search" href="/recherche/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><span>Rechercher</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu"><span class="bars-icon" aria-hidden="true"></span>Menu</button>
+    </div>
   </div>
+  <nav class="site-nav" id="menu" aria-label="Navigation principale">
+    <ul class="wrap">
+<li><a href="/sujets/">Sujets</a></li>
+<li><a href="/tendances/">Tendances</a></li>
+<li><a href="/guides/">Guides</a></li>
+<li><a href="/emploi/">Emploi</a></li>
+<li><a href="/barometre/">Baromètre</a></li>
+<li><a href="/boite-a-outils/">Boîte à outils</a></li>
+<li><a href="/ressources/">Ressources</a></li>
+<li><a href="/webtv/">Web TV</a></li>
+<li><a href="/marches/" aria-current="page">Marchés</a></li>
+<li><a href="/entreprises/">Entreprises</a></li>
+<li><a href="/solutions/">Solutions</a></li>
+<li><a href="/agenda/">Agenda</a></li>
+<li><a href="/methode/">Méthode</a></li>
+    </ul>
+  </nav>
 </header>
 <main id="contenu" class="wrap">
 <div class="page-intro">
@@ -62,6 +72,10 @@
 <p>Appels d'offres et avis publiés au BOAMP ces trois derniers mois.</p>
 <ul class="mlist">
   <li>
+    <a class="mtitle" href="https://www.boamp.fr/pages/avis/?q=idweb:26-123907">Consultation MAR26-23 - Tierce maintenance applicative des sites Drupal Label Qualité FLE et Le Fil plurilingue</a>
+    <p class="meta">FRANCE EDUCATION INTERNATIONAL · Publié le 22 décembre 2026 · Rectificatif</p>
+  </li>
+  <li>
     <a class="mtitle" href="https://www.boamp.fr/pages/avis/?q=idweb:26-122543">Fourniture d&#39;abonnements Microsoft 365 et accompagnement à la mise en service de l&#39;environnement</a>
     <p class="meta">SPL O.P.E. Oser pour l&#39;éducation · Publié le 20 décembre 2026 · <span class="badge">Réponse avant le 15 janvier 2027</span></p>
   </li>
@@ -78,12 +92,12 @@
     <p class="meta">Région Ile de France · Publié le 17 décembre 2026 · <span class="badge">Réponse avant le 14 janvier 2027</span></p>
   </li>
   <li>
-    <a class="mtitle" href="https://www.boamp.fr/pages/avis/?q=idweb:26-120168">Fourniture de périphériques informatiques pour l&#39;Université de Rouen Normandie</a>
-    <p class="meta">Université de Rouen Normandie · Publié le 13 décembre 2026 · Résultat de marché</p>
-  </li>
-  <li>
     <a class="mtitle" href="https://www.boamp.fr/pages/avis/?q=idweb:26-120208">Acquisition de Ressources numériques, de Manuels scolaires numériques et papier, et d&#39;un Métaplayer agrégateur et distributeur de ressources pour la…</a>
     <p class="meta">Région Ile de France · Publié le 13 décembre 2026 · Avis de marché</p>
+  </li>
+  <li>
+    <a class="mtitle" href="https://www.boamp.fr/pages/avis/?q=idweb:26-120168">Fourniture de périphériques informatiques pour l&#39;Université de Rouen Normandie</a>
+    <p class="meta">Université de Rouen Normandie · Publié le 13 décembre 2026 · Résultat de marché</p>
   </li>
   <li>
     <a class="mtitle" href="https://www.boamp.fr/pages/avis/?q=idweb:26-118498">Extension et maintenance du réseau Wifi de l&#39;Université de Limoges</a>
@@ -382,10 +396,12 @@ Tambour – Bâtiment O</a>
 </section>
 </main>
 <footer class="site-footer">
-<div class="footer-giant" aria-hidden="true">école</div>  <div class="wrap">
+  <div class="wrap">
     <p>Synthèses rédigées à partir de sources publiques, avec l'aide d'outils d'intelligence artificielle. Chaque fiche renvoie à ses sources : consultez-les avant toute décision.</p>
+    <p>Site indépendant, sans lien avec l'État ni le ministère de l'Éducation nationale.</p>
     <p><a href="/methode/">Méthode</a> · <a href="/mentions-legales/">Mentions légales</a> · <a href="/flux.xml">Flux RSS</a></p>
   </div>
 </footer>
+<script src="/static/menu.js" defer></script>
 </body>
 </html>
