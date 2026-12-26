@@ -1,0 +1,93 @@
+/* Thème « galets » (Keven, 2026-12-25) : inspiré de la marque Estonie (bleus francs, grands titres,
+   formes de galets), sans reprendre ses ressources : teintes, formes et police (Figtree, licence
+   libre, voir fonts/LICENSE-figtree.txt) sont les nôtres. Feuille posée sur sobre.css et commun.css. */
+@font-face { font-family: "Figtree"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/figtree-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Figtree"; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/figtree-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Figtree"; font-style: normal; font-weight: 600; font-display: swap; src: url("fonts/figtree-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Figtree"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/figtree-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Figtree"; font-style: normal; font-weight: 800; font-display: swap; src: url("fonts/figtree-latin-800-normal.woff2") format("woff2"); }
+:root {
+  --ink: #101a5c; --navy: #111d6e; --blue: #2743d6; --blue-deep: #1f36b8; --second: #00808f;
+  --alt: #f2f4fa; --alt-blue: #dbe4fd; --line: #dbe4fd; --text: #1d2440; --soft: #57607c;
+  --panel: var(--alt); --radius: 24px;
+  --display: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif; --body: var(--display);
+}
+body { overflow-x: hidden; font-size: 17px; }
+h1, h2, h3 { font-weight: 800; letter-spacing: -.02em; color: var(--ink); }
+h1 { font-size: clamp(34px, 5vw, 60px); line-height: 1.04; }
+h2 { font-size: clamp(26px, 3vw, 38px); margin: 56px 0 20px; line-height: 1.1; }
+.site-header { border: 0; }
+.brand { color: var(--ink); font-weight: 800; }
+.site-nav a { font-weight: 600; }
+.button, .more { border-radius: 40px; padding: 11px 26px; }
+.chip, .badge { border-radius: 30px; }
+.card { border: 0; border-radius: var(--radius); background: var(--alt); padding: 26px; }
+.trend-box { border: 0; border-radius: var(--radius); background: var(--alt); padding: 28px; }
+.site-footer { background: var(--navy); color: var(--alt-blue); border: 0; margin-top: 72px; }
+.site-footer a, .site-footer p { color: var(--alt-blue); }
+
+/* Bandeau pleine largeur, galets dessinés pour ce site. */
+.hero { position: relative; isolation: isolate; display: block; max-width: none; padding: 64px 0 72px; border: 0; color: #fff; }
+.angle-nav { display: flex; flex-wrap: wrap; gap: 8px; }
+.hero::before { content: ""; position: absolute; z-index: -2; top: 0; bottom: 0; left: 50%; width: 100vw; transform: translateX(-50%); background: var(--navy); }
+.hero::after { content: ""; position: absolute; z-index: -1; top: 0; bottom: 0; right: calc(50% - 50vw); width: min(46vw, 620px);
+  background: url("galets.svg") right center / contain no-repeat; }
+.hero h1, .hero .lead { color: #fff; max-width: 12em; margin-top: 0; }
+.hero .lead { color: var(--alt-blue); max-width: 30em; margin-bottom: 0; }
+.hero-space { padding: 48px 0 52px; }
+.theme-galets main > .hero:first-child { margin-top: 0; }
+@media (max-width: 760px) { .hero { padding: 36px 0 110px; } .hero::after { width: 260px; top: auto; height: 130px; } }
+
+/* Portes d'entrée par public. */
+.doors { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.door { background: var(--alt-blue); border-radius: 32px 56px 32px 56px; padding: 30px; display: flex; flex-direction: column; }
+.door h3 { font-size: 26px; margin: 0 0 8px; }
+.door h3 a { color: var(--ink); text-decoration: none; }
+.door .more { align-self: flex-start; margin-top: auto; }
+.door-trends { list-style: none; padding: 0; }
+.door-trends li { border-top: 2px solid #fff; padding: 10px 0; font-weight: 600; line-height: 1.35; }
+.door-q { font-weight: 700; }
+.weeks { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+.week { background: var(--alt); border-radius: var(--radius); padding: 26px; }
+.week h3 { font-size: 24px; margin-top: 0; }
+@media (max-width: 900px) { .doors { grid-template-columns: 1fr; } }
+
+/* Tendances : état, titre, phrase et premier signal. */
+.signals { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+.signal { border-top: 4px solid var(--blue); padding: 14px 0; }
+.signal h3 { margin: 10px 0 6px; }
+.signal p { margin: 4px 0; }
+.signal-emerge { border-color: #00a3bf; }
+.signal-retombe { border-color: #9aa3c4; }
+.state { display: inline-block; font-size: 13px; font-weight: 700; border-radius: 30px; padding: 2px 12px; background: var(--blue); color: #fff; }
+.signal-emerge .state, .state-emerge { background: #c4f1f8; color: #05505c; }
+.signal-retombe .state, .state-retombe { background: #e6e8f0; color: #454d6b; }
+.subhead { margin-top: 36px; }
+
+.lines { list-style: none; padding: 0; }
+.lines li { border-top: 2px solid var(--line); padding: 14px 0; }
+.lines li > a { font-weight: 700; font-size: 19px; }
+.lines p { margin: 4px 0; }
+.measure { max-width: 42em; }
+.changes, .angle { background: var(--alt); border-radius: var(--radius); padding: 20px 26px; margin: 20px 0; scroll-margin-top: 16px; }
+.changes h2 { font-size: 20px; margin: 0 0 8px; }
+.angle h3 { margin-top: 0; }
+.angle:target { background: var(--alt-blue); }
+
+/* Comparatifs de solutions. */
+.filters { border: 0; padding: 0; margin: 0 0 16px; display: flex; flex-wrap: wrap; gap: 8px; }
+.filters[hidden] { display: none; }
+.filters legend { font-weight: 700; margin-bottom: 8px; }
+.filters p { width: 100%; margin: 0; }
+.filters label { cursor: pointer; border: 2px solid var(--line); padding: 7px 14px; background: #fff; }
+.filters label:has(:checked) { border-color: var(--blue); background: var(--alt-blue); }
+.solution { background: var(--alt); border-radius: var(--radius); padding: 22px 26px; margin: 14px 0; }
+.solution h3 { font-size: 24px; margin: 0; }
+.price { font-weight: 700; margin: 2px 0 0; }
+.pros-cons { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.pros-cons h4 { margin: 14px 0 4px; }
+.pros-cons ul { padding-left: 18px; margin: 0; }
+.checks { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 14px; margin: 14px 0 0; }
+.check-oui { color: #12633a; } .check-non { color: #9b1c42; } .check-nv { color: #7a5200; }
+@media (max-width: 640px) { .pros-cons { grid-template-columns: 1fr; } }
+.theme-galets main:has(> .hero:first-child) { padding-top: 0; }

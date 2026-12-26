@@ -1,9 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://education.keven.fr/</loc></url>
+  <url><loc>https://education.keven.fr/enseignants/</loc></url>
+  <url><loc>https://education.keven.fr/collectivites/</loc></url>
+  <url><loc>https://education.keven.fr/prestataires/</loc></url>
+  <url><loc>https://education.keven.fr/solutions/</loc></url>
+  <url><loc>https://education.keven.fr/solutions/evaluer-la-comprehension/</loc></url>
+  <url><loc>https://education.keven.fr/explorer/</loc></url>
   <url><loc>https://education.keven.fr/guides/</loc></url>
   <url><loc>https://education.keven.fr/guides/2026-11-anticiper-une-fermeture-de-classe/</loc></url>
-  <url><loc>https://education.keven.fr/emploi/</loc></url>
   <url><loc>https://education.keven.fr/sujets/</loc></url>
   <url><loc>https://education.keven.fr/sujets/822-fonction-publique-de-l-etat-les-journees-de-greve-en-net-recul-en-2025/</loc></url>
   <url><loc>https://education.keven.fr/sujets/782-mobilite-2027-le-snpden-unsa-publie-les-postes-de-direction-a-pourvoir/</loc></url>
@@ -761,40 +766,6 @@
   <url><loc>https://education.keven.fr/barometre/origines/collegues/</loc></url>
   <url><loc>https://education.keven.fr/barometre/origines/editeurs-et-fabricants/</loc></url>
   <url><loc>https://education.keven.fr/agenda/</loc></url>
-  <url><loc>https://education.keven.fr/webtv/</loc></url>
-  <url><loc>https://education.keven.fr/marches/</loc></url>
-  <url><loc>https://education.keven.fr/entreprises/</loc></url>
-  <url><loc>https://education.keven.fr/solutions/</loc></url>
-  <url><loc>https://education.keven.fr/entreprises/agtec/</loc></url>
-  <url><loc>https://education.keven.fr/entreprises/aplim/</loc></url>
-  <url><loc>https://education.keven.fr/entreprises/axess-software/</loc></url>
-  <url><loc>https://education.keven.fr/entreprises/bechtle/</loc></url>
-  <url><loc>https://education.keven.fr/entreprises/clevertouch/</loc></url>
-  <url><loc>https://education.keven.fr/entreprises/compilatio/</loc></url>
-  <url><loc>https://education.keven.fr/entreprises/econocom/</loc></url>
-  <url><loc>https://education.keven.fr/entreprises/edifice/</loc></url>
-  <url><loc>https://education.keven.fr/entreprises/edumalin/</loc></url>
-  <url><loc>https://education.keven.fr/entreprises/glaaster/</loc></url>
-  <url><loc>https://education.keven.fr/entreprises/global-exam/</loc></url>
-  <url><loc>https://education.keven.fr/entreprises/index-education/</loc></url>
-  <url><loc>https://education.keven.fr/entreprises/itslearning-france/</loc></url>
-  <url><loc>https://education.keven.fr/entreprises/jeulin/</loc></url>
-  <url><loc>https://education.keven.fr/entreprises/kosmos/</loc></url>
-  <url><loc>https://education.keven.fr/entreprises/kumullus/</loc></url>
-  <url><loc>https://education.keven.fr/entreprises/learnorama/</loc></url>
-  <url><loc>https://education.keven.fr/entreprises/lelivrescolaire-fr/</loc></url>
-  <url><loc>https://education.keven.fr/entreprises/maskott/</loc></url>
-  <url><loc>https://education.keven.fr/entreprises/mistral-com/</loc></url>
-  <url><loc>https://education.keven.fr/entreprises/multimedia-audio-visuel-informatique/</loc></url>
-  <url><loc>https://education.keven.fr/entreprises/octalino/</loc></url>
-  <url><loc>https://education.keven.fr/entreprises/promethean/</loc></url>
-  <url><loc>https://education.keven.fr/entreprises/psi-informatique/</loc></url>
-  <url><loc>https://education.keven.fr/entreprises/scc-france/</loc></url>
-  <url><loc>https://education.keven.fr/entreprises/serious-factory/</loc></url>
-  <url><loc>https://education.keven.fr/entreprises/speechi/</loc></url>
-  <url><loc>https://education.keven.fr/entreprises/squarance/</loc></url>
-  <url><loc>https://education.keven.fr/entreprises/unowhy/</loc></url>
-  <url><loc>https://education.keven.fr/entreprises/videlio/</loc></url>
   <url><loc>https://education.keven.fr/ressources/</loc></url>
   <url><loc>https://education.keven.fr/boite-a-outils/</loc></url>
   <url><loc>https://education.keven.fr/boite-a-outils/dossiers/ia-generative/</loc></url>

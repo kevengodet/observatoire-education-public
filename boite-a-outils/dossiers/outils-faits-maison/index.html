@@ -17,17 +17,17 @@
   <link rel="icon" href="/static/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="icon" href="/static/icon-192.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
-  <link rel="preload" href="/static/fonts/public-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/static/fonts/figtree-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/static/fonts-sobre.css">
   <link rel="stylesheet" href="/static/sobre.css">
   <link rel="stylesheet" href="/static/commun.css">
-  <script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="/static/galets.css">  <script>document.documentElement.classList.add("js")</script>
 </head>
-<body class="theme-sobre">
+<body class="theme-galets theme-sobre">
 <a class="skip" href="#contenu">Aller au contenu</a>
 <header class="site-header">
   <div class="wrap header-row">
-    <a class="brand" href="/"><img class="logo" src="/static/logo.png" width="103" height="112" alt=""><span>Observatoire de l&#39;éducation<span class="brand-tag">La veille sur l'école en France, sourcée et datée</span></span></a>
+    <a class="brand" href="/"><img class="logo" src="/static/logo.png" width="44" height="44" alt=""><span>Observatoire de l&#39;éducation<span class="brand-tag">La veille sur l'école en France, sourcée et datée</span></span></a>
     <div class="header-tools">
       <a class="nav-search header-search" href="/recherche/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><span>Rechercher</span></a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu"><span class="bars-icon" aria-hidden="true"></span>Menu</button>
@@ -35,30 +35,45 @@
   </div>
   <nav class="site-nav" id="menu" aria-label="Navigation principale">
     <ul class="wrap">
-<li><a href="/sujets/">Sujets</a></li>
-<li><a href="/tendances/">Tendances</a></li>
-<li><a href="/guides/">Guides</a></li>
-<li><a href="/emploi/">Emploi</a></li>
-<li><a href="/barometre/">Baromètre</a></li>
-<li><a href="/boite-a-outils/" aria-current="page">Boîte à outils</a></li>
-<li><a href="/ressources/">Ressources</a></li>
-<li><a href="/webtv/">Web TV</a></li>
-<li><a href="/marches/">Marchés</a></li>
-<li><a href="/entreprises/">Entreprises</a></li>
-<li><a href="/solutions/">Solutions</a></li>
-<li><a href="/agenda/">Agenda</a></li>
-<li><a href="/methode/">Méthode</a></li>
+<li><a href="/enseignants/">Enseignants et directions</a></li>
+<li><a href="/collectivites/">Collectivités</a></li>
+<li><a href="/prestataires/">Prestataires</a></li>
+<li class="nav-all"><a href="/explorer/">Explorer</a></li>
     </ul>
   </nav>
 </header>
 <main id="contenu" class="wrap">
 <article class="article">
   <p class="crumbs"><a href="/boite-a-outils/">Boîte à outils</a> · Dossier</p>
-  <p class="kicker">Ouvert le 8 décembre 2026</p>
+  <p class="kicker">Ouvert le 8 décembre 2026 · mis à jour le 26 décembre 2026</p>
   <h1><span class="hl">Créer ses propres outils numériques</span></h1>
   <p class="lead">De plus en plus d&#39;enseignants conçoivent eux-mêmes leurs applications, souvent avec l&#39;aide d&#39;une IA.</p>
 <p>Ce dossier aide à se lancer : par où commencer, où trouver de l&#39;aide, ce que dit la recherche et les pièges à éviter.</p>
-  <p class="guide-actions"><a class="button" href="/boite-a-outils/dossiers/outils-faits-maison/outils-faits-maison.pdf" download>Télécharger en PDF</a><span class="meta">309 ko</span></p>
+  <p class="guide-actions"><a class="button" href="/boite-a-outils/dossiers/outils-faits-maison/outils-faits-maison.pdf" download>Télécharger en PDF</a><span class="meta">1323 ko</span></p>
+  <section class="changes">
+    <h2>Ce qui a changé</h2>
+    <ul><li><span class="meta">26 décembre 2026</span> Ajout de l&#39;essentiel pour les collectivités et les prestataires.</li></ul>
+  </section>
+  <section class="angles">
+    <h2>L'essentiel selon qui vous êtes</h2>
+    <p class="angle-nav"><a class="chip" href="#enseignants">Enseignants et directions</a><a class="chip" href="#collectivites">Collectivités</a><a class="chip" href="#prestataires">Prestataires</a></p>
+    <div class="angle" id="enseignants">
+      <h3>Enseignants et directions : Comment créer ses propres outils numériques ?</h3>
+      <p class="lead">Partir d&#39;une difficulté observée, vérifier qu&#39;un outil libre n&#39;existe pas déjà, et ne jamais saisir de vraies données d&#39;élèves.</p>
+      <ul><li>Partir d&#39;une difficulté observée chez les élèves, puis rédiger un cahier des charges court. On améliore ensuite l&#39;outil par essais successifs. <a class="ref" href="#source-1">[1]</a></li><li>Vérifier d&#39;abord qu&#39;un outil libre ne fait pas déjà le travail. La Forge des communs numériques éducatifs et sa ressourcerie en recensent beaucoup. <a class="ref" href="#source-2">[2]</a></li><li>Concevoir avec des données fictives. On décrit à l&#39;IA la structure des données, jamais les vraies listes, notes ou photos d&#39;élèves. <a class="ref" href="#source-3">[3]</a></li><li>Faire relire l&#39;outil par un collègue et le tester avant de le donner aux élèves. Avec des élèves identifiables, prévenir le chef d&#39;établissement et informer les familles. <a class="ref" href="#source-4">[4]</a></li></ul>
+    </div>
+    <div class="angle" id="collectivites">
+      <h3>Collectivités : Des outils faits par les enseignants sur vos écoles, que vérifier ?</h3>
+      <p class="lead">Leur sécurité, leur hébergement et leur entretien dans le temps.</p>
+      <ul><li>Publier sur un hébergement institutionnel comme la Forge, avec mentions légales et déclaration d&#39;accessibilité. <a class="ref" href="#source-3">[3]</a></li><li>Une application qui fonctionne n&#39;est pas une application sûre. Mots de passe écrits dans le code, base de données ouverte ou données réelles publiées sont des erreurs fréquentes. <a class="ref" href="#source-3">[3]</a></li><li>L&#39;outil doit vivre après sa création. Son auteur en assure l&#39;hébergement et les mises à jour, ce qui pèse sur la durée. <a class="ref" href="#source-4">[4]</a></li><li>Un outil en ligne utilisé par des élèves ne doit contenir aucun traceur publicitaire. Une analyse d&#39;impact sur la protection des données est souvent nécessaire. <a class="ref" href="#source-9">[9]</a></li></ul>
+    </div>
+    <div class="angle" id="prestataires">
+      <h3>Prestataires : Que font les enseignants qui créent leurs outils ?</h3>
+      <p class="lead">Ils s&#39;appuient sur des communs publics et attendent des outils libres, sûrs et sans traceurs.</p>
+      <ul><li>La Forge des communs numériques éducatifs accueille les enseignants qui ont un compte « apps ». On peut y déposer ses outils, rejoindre un projet ou en lancer un. <a class="ref" href="#source-5">[5]</a></li><li>Parmi les outils libres faits par des enseignants, on trouve MathALÉA (plus de 2 000 exercices de maths à données aléatoires), QCMCam (réponses des élèves par cartes imprimées) et CodEx (Python par exercices). <a class="ref" href="#source-5">[5]</a></li><li>Pour le primaire, PrimTux et le portail Éducajou rassemblent des applications libres. Mon-oral.net aide à s&#39;entraîner à l&#39;oral. <a class="ref" href="#source-5">[5]</a></li><li>Un outil en ligne utilisé par des élèves ne doit contenir aucun traceur publicitaire. Une analyse d&#39;impact sur la protection des données est souvent nécessaire. <a class="ref" href="#source-9">[9]</a></li></ul>
+    </div>
+  </section>
+  <h2>Le dossier complet</h2>
   <nav class="guide-toc" aria-label="Sommaire">
   <p>Sommaire</p>
   <ol><li><a href="#partie-1">Par où commencer</a></li><li><a href="#partie-2">Où trouver de l&#39;aide</a></li><li><a href="#partie-3">Ce que dit la recherche</a></li><li><a href="#partie-4">Les écueils connus</a></li><li><a href="#partie-5">Des outils qui existent déjà</a></li><li><a href="#sources">Sources</a></li></ol>
@@ -92,7 +107,7 @@
   <div class="further">
   <p class="further-title">Pour aller plus loin</p>
   <ul>
-<li>Méthodes : <a href="/boite-a-outils/methodes/evaluation-formative/">Évaluation formative et rétroaction (feedback)</a>, <a href="/boite-a-outils/methodes/pratique-recuperation/">Pratique de la récupération (tests fréquents)</a>, <a href="/boite-a-outils/methodes/differenciation/">Différenciation pédagogique</a></li><li>Ressources partagées : <a href="https://www.youtube.com/shorts/XTIMxP18NxE" target="_blank" rel="noopener">Forge des communs numériques éducatifs</a>, <a href="https://forge.apps.education.fr/baronmaxime/maxivoicer" target="_blank" rel="noopener">MaxiVoicer</a>, <a href="https://forge.apps.education.fr/mariaudbertrand/Orientation-Vitesse-EPS" target="_blank" rel="noopener">Orientation Vitesse EPS</a> · <a href="/ressources/?q=forge%20des%20communs">toutes les ressources « forge des communs »</a></li><li>Web TV : <a href="/webtv/?video=youtube-XTIMxP18NxE">SESAME : de l’idée pédagogique au parcours numérique, sans la barrière technique</a>, <a href="/webtv/?video=peertube-w1H5WtJ1odaFQK3QEb64uC">Comment créer rapidement un escape game en 3D avec Escapade ?</a> · <a href="/webtv/?q=forge%20des%20communs">toutes les vidéos « forge des communs »</a></li>  </ul>
+<li>Méthodes : <a href="/boite-a-outils/methodes/evaluation-formative/">Évaluation formative et rétroaction (feedback)</a>, <a href="/boite-a-outils/methodes/pratique-recuperation/">Pratique de la récupération (tests fréquents)</a>, <a href="/boite-a-outils/methodes/differenciation/">Différenciation pédagogique</a></li><li>Ressources partagées : <a href="https://www.youtube.com/shorts/XTIMxP18NxE" target="_blank" rel="noopener">Forge des communs numériques éducatifs</a>, <a href="https://forge.apps.education.fr/baronmaxime/maxivoicer" target="_blank" rel="noopener">MaxiVoicer</a>, <a href="https://forge.apps.education.fr/mariaudbertrand/Orientation-Vitesse-EPS" target="_blank" rel="noopener">Orientation Vitesse EPS</a> · <a href="/ressources/?q=forge%20des%20communs">toutes les ressources « forge des communs »</a></li>  </ul>
 </div>
 
   <section class="trend-item">
@@ -110,7 +125,7 @@
   <div class="wrap">
     <p>Synthèses rédigées à partir de sources publiques, avec l'aide d'outils d'intelligence artificielle. Chaque fiche renvoie à ses sources : consultez-les avant toute décision.</p>
     <p>Site indépendant, sans lien avec l'État ni le ministère de l'Éducation nationale.</p>
-    <p><a href="/methode/">Méthode</a> · <a href="/mentions-legales/">Mentions légales</a> · <a href="/flux.xml">Flux RSS</a></p>
+    <p><a href="/explorer/">Explorer</a> · <a href="/methode/">Méthode</a> · <a href="/mentions-legales/">Mentions légales</a> · <a href="/flux.xml">Flux RSS</a></p>
   </div>
 </footer>
 <script src="/static/menu.js" defer></script>

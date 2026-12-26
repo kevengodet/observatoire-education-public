@@ -17,17 +17,17 @@
   <link rel="icon" href="/static/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="icon" href="/static/icon-192.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
-  <link rel="preload" href="/static/fonts/public-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/static/fonts/figtree-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/static/fonts-sobre.css">
   <link rel="stylesheet" href="/static/sobre.css">
   <link rel="stylesheet" href="/static/commun.css">
-  <script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="/static/galets.css">  <script>document.documentElement.classList.add("js")</script>
 </head>
-<body class="theme-sobre">
+<body class="theme-galets theme-sobre">
 <a class="skip" href="#contenu">Aller au contenu</a>
 <header class="site-header">
   <div class="wrap header-row">
-    <a class="brand" href="/"><img class="logo" src="/static/logo.png" width="103" height="112" alt=""><span>Observatoire de l&#39;éducation<span class="brand-tag">La veille sur l'école en France, sourcée et datée</span></span></a>
+    <a class="brand" href="/"><img class="logo" src="/static/logo.png" width="44" height="44" alt=""><span>Observatoire de l&#39;éducation<span class="brand-tag">La veille sur l'école en France, sourcée et datée</span></span></a>
     <div class="header-tools">
       <a class="nav-search header-search" href="/recherche/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><span>Rechercher</span></a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu"><span class="bars-icon" aria-hidden="true"></span>Menu</button>
@@ -35,19 +35,10 @@
   </div>
   <nav class="site-nav" id="menu" aria-label="Navigation principale">
     <ul class="wrap">
-<li><a href="/sujets/">Sujets</a></li>
-<li><a href="/tendances/" aria-current="page">Tendances</a></li>
-<li><a href="/guides/">Guides</a></li>
-<li><a href="/emploi/">Emploi</a></li>
-<li><a href="/barometre/">Baromètre</a></li>
-<li><a href="/boite-a-outils/">Boîte à outils</a></li>
-<li><a href="/ressources/">Ressources</a></li>
-<li><a href="/webtv/">Web TV</a></li>
-<li><a href="/marches/">Marchés</a></li>
-<li><a href="/entreprises/">Entreprises</a></li>
-<li><a href="/solutions/">Solutions</a></li>
-<li><a href="/agenda/">Agenda</a></li>
-<li><a href="/methode/">Méthode</a></li>
+<li><a href="/enseignants/">Enseignants et directions</a></li>
+<li><a href="/collectivites/">Collectivités</a></li>
+<li><a href="/prestataires/">Prestataires</a></li>
+<li class="nav-all"><a href="/explorer/">Explorer</a></li>
     </ul>
   </nav>
 </header>
@@ -64,7 +55,7 @@
     <div class="further">
   <p class="further-title">Pour aller plus loin</p>
   <ul>
-<li>Méthodes : <a href="/boite-a-outils/methodes/ludification/">Ludification et jeux sérieux</a>, <a href="/boite-a-outils/methodes/apprentissage-cooperatif/">Apprentissage coopératif</a>, <a href="/boite-a-outils/methodes/apprentissage-par-probleme/">Apprentissage par problèmes</a></li><li>Ressources partagées : <a href="https://www.pedagogie.ac-nice.fr/histoire-geographie/2026/10/10/une-journee-a-rome/" target="_blank" rel="noopener">Une journée à Rome</a>, <a href="https://forge.apps.education.fr/damaziejerome/pay-gap-auditor" target="_blank" rel="noopener">Pay Gap Auditor</a>, <a href="https://forge.apps.education.fr/nuguet/manager-gss" target="_blank" rel="noopener">Manager en GSS</a> · <a href="/ressources/?q=jeu%20s%C3%A9rieux">toutes les ressources « jeu sérieux »</a></li><li>Web TV : <a href="/webtv/?video=peertube-wm9x5wcVZrPLayLnJvNMCq">Comment créer votre escape game à partir d&#39;un document de cours avec Escapade ?</a>, <a href="/webtv/?video=peertube-97GRPiU1y4bswGYmwnpqUr">Formation Escape game CARDIE</a> · <a href="/webtv/?q=escape%20game">toutes les vidéos « escape game »</a></li>  </ul>
+<li>Méthodes : <a href="/boite-a-outils/methodes/ludification/">Ludification et jeux sérieux</a>, <a href="/boite-a-outils/methodes/apprentissage-cooperatif/">Apprentissage coopératif</a>, <a href="/boite-a-outils/methodes/apprentissage-par-probleme/">Apprentissage par problèmes</a></li><li>Ressources partagées : <a href="https://www.pedagogie.ac-nice.fr/histoire-geographie/2026/10/10/une-journee-a-rome/" target="_blank" rel="noopener">Une journée à Rome</a>, <a href="https://forge.apps.education.fr/damaziejerome/pay-gap-auditor" target="_blank" rel="noopener">Pay Gap Auditor</a>, <a href="https://forge.apps.education.fr/nuguet/manager-gss" target="_blank" rel="noopener">Manager en GSS</a> · <a href="/ressources/?q=jeu%20s%C3%A9rieux">toutes les ressources « jeu sérieux »</a></li>  </ul>
 </div>
 
   </section>
@@ -124,7 +115,7 @@
     <div class="further">
   <p class="further-title">Pour aller plus loin</p>
   <ul>
-<li>Méthodes : <a href="/boite-a-outils/methodes/apprentissage-par-projet/">Pédagogie de projet</a>, <a href="/boite-a-outils/methodes/differenciation/">Différenciation pédagogique</a></li><li>Web TV : <a href="/webtv/?video=peertube-3z5n8wAT7x5RQh4AP1HZ6a">Présentation du Guide STIAM</a> · <a href="/webtv/?q=projet%20interdisciplinaire">toutes les vidéos « projet interdisciplinaire »</a></li>  </ul>
+<li>Méthodes : <a href="/boite-a-outils/methodes/apprentissage-par-projet/">Pédagogie de projet</a>, <a href="/boite-a-outils/methodes/differenciation/">Différenciation pédagogique</a></li>  </ul>
 </div>
 
   </section>
@@ -147,7 +138,7 @@
     <div class="further">
   <p class="further-title">Pour aller plus loin</p>
   <ul>
-<li>Méthode : <a href="/boite-a-outils/methodes/competences-psychosociales/">Compétences psychosociales et apprentissage socio-émotionnel</a></li><li>Ressources partagées : <a href="https://forge.apps.education.fr/soupremanienrony/les-5-grands-themes-de-l-education-2" target="_blank" rel="noopener">Les 5 grands thèmes de l éducation 2</a>, <a href="https://forge.apps.education.fr/soupremanienrony/les-5-grands-themes-de-l-education" target="_blank" rel="noopener">Les 5 grands thèmes de l éducation</a>, <a href="https://forge.apps.education.fr/courradarjv/courradarjv.forge.apps.education.fr" target="_blank" rel="noopener">courradarjv.forge.apps.education.fr</a> · <a href="/ressources/?q=climat%20scolaire">toutes les ressources « climat scolaire »</a></li><li>Web TV : <a href="/webtv/?video=youtube-0e4jgSD8krE">Périscope équipe de direction élargie et rôle de la vie scolaire au périscope</a> · <a href="/webtv/?q=climat%20scolaire">toutes les vidéos « climat scolaire »</a></li>  </ul>
+<li>Méthode : <a href="/boite-a-outils/methodes/competences-psychosociales/">Compétences psychosociales et apprentissage socio-émotionnel</a></li><li>Ressources partagées : <a href="https://forge.apps.education.fr/soupremanienrony/les-5-grands-themes-de-l-education-2" target="_blank" rel="noopener">Les 5 grands thèmes de l éducation 2</a>, <a href="https://forge.apps.education.fr/soupremanienrony/les-5-grands-themes-de-l-education" target="_blank" rel="noopener">Les 5 grands thèmes de l éducation</a>, <a href="https://forge.apps.education.fr/courradarjv/courradarjv.forge.apps.education.fr" target="_blank" rel="noopener">courradarjv.forge.apps.education.fr</a> · <a href="/ressources/?q=climat%20scolaire">toutes les ressources « climat scolaire »</a></li>  </ul>
 </div>
 
   </section>
@@ -164,7 +155,7 @@
   <div class="wrap">
     <p>Synthèses rédigées à partir de sources publiques, avec l'aide d'outils d'intelligence artificielle. Chaque fiche renvoie à ses sources : consultez-les avant toute décision.</p>
     <p>Site indépendant, sans lien avec l'État ni le ministère de l'Éducation nationale.</p>
-    <p><a href="/methode/">Méthode</a> · <a href="/mentions-legales/">Mentions légales</a> · <a href="/flux.xml">Flux RSS</a></p>
+    <p><a href="/explorer/">Explorer</a> · <a href="/methode/">Méthode</a> · <a href="/mentions-legales/">Mentions légales</a> · <a href="/flux.xml">Flux RSS</a></p>
   </div>
 </footer>
 <script src="/static/menu.js" defer></script>

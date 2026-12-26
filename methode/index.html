@@ -17,17 +17,17 @@
   <link rel="icon" href="/static/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="icon" href="/static/icon-192.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
-  <link rel="preload" href="/static/fonts/public-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/static/fonts/figtree-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/static/fonts-sobre.css">
   <link rel="stylesheet" href="/static/sobre.css">
   <link rel="stylesheet" href="/static/commun.css">
-  <script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="/static/galets.css">  <script>document.documentElement.classList.add("js")</script>
 </head>
-<body class="theme-sobre">
+<body class="theme-galets theme-sobre">
 <a class="skip" href="#contenu">Aller au contenu</a>
 <header class="site-header">
   <div class="wrap header-row">
-    <a class="brand" href="/"><img class="logo" src="/static/logo.png" width="103" height="112" alt=""><span>Observatoire de l&#39;éducation<span class="brand-tag">La veille sur l'école en France, sourcée et datée</span></span></a>
+    <a class="brand" href="/"><img class="logo" src="/static/logo.png" width="44" height="44" alt=""><span>Observatoire de l&#39;éducation<span class="brand-tag">La veille sur l'école en France, sourcée et datée</span></span></a>
     <div class="header-tools">
       <a class="nav-search header-search" href="/recherche/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><span>Rechercher</span></a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu"><span class="bars-icon" aria-hidden="true"></span>Menu</button>
@@ -35,19 +35,10 @@
   </div>
   <nav class="site-nav" id="menu" aria-label="Navigation principale">
     <ul class="wrap">
-<li><a href="/sujets/">Sujets</a></li>
-<li><a href="/tendances/">Tendances</a></li>
-<li><a href="/guides/">Guides</a></li>
-<li><a href="/emploi/">Emploi</a></li>
-<li><a href="/barometre/">Baromètre</a></li>
-<li><a href="/boite-a-outils/">Boîte à outils</a></li>
-<li><a href="/ressources/">Ressources</a></li>
-<li><a href="/webtv/">Web TV</a></li>
-<li><a href="/marches/">Marchés</a></li>
-<li><a href="/entreprises/">Entreprises</a></li>
-<li><a href="/solutions/">Solutions</a></li>
-<li><a href="/agenda/">Agenda</a></li>
-<li><a href="/methode/" aria-current="page">Méthode</a></li>
+<li><a href="/enseignants/">Enseignants et directions</a></li>
+<li><a href="/collectivites/">Collectivités</a></li>
+<li><a href="/prestataires/">Prestataires</a></li>
+<li class="nav-all"><a href="/explorer/">Explorer</a></li>
     </ul>
   </nav>
 </header>
@@ -63,14 +54,14 @@
   <p>Les synthèses sont rédigées par l'observatoire avec l'aide d'outils d'intelligence artificielle, à partir des documents cités. Elles ne reprennent pas le texte des articles de presse : chaque fiche renvoie à ses sources, qu'il faut consulter pour le détail et avant toute décision.</p>
   <h2><span class="hl">Les tendances</span></h2>
   <p>Chaque semaine, une note rapproche les sujets pour dégager les tendances de fond et les signaux faibles, c'est-à-dire les idées encore rares qui pourraient compter dans les mois à venir.</p>
+  <h2><span class="hl">Les espaces par public</span></h2>
+  <p>Les pages <a href="/enseignants/">Enseignants et directions</a>, <a href="/collectivites/">Collectivités</a> et <a href="/prestataires/">Prestataires</a> puisent dans la même veille et n'en montrent que ce qui les concerne.</p>
+  <p>Une tendance « émerge » quand elle est récente, « s'installe » quand elle dure, « retombe » quand elle recule. La date du premier signal est celle du plus ancien document repéré par l'observatoire.</p>
+  <h2><span class="hl">Les comparatifs</span></h2>
+  <p>Les <a href="/solutions/">comparatifs de solutions</a> ne classent pas les produits. Chaque critère porte sa source ; ce qui n'a pas été vérifié est signalé comme tel.</p>
   <h2><span class="hl">Les guides</span></h2>
   <p>Chaque mois, l'observatoire publie un <a href="/guides/">guide</a> sur un thème qui s'est dégagé des sources du mois écoulé et qu'il n'a jamais traité. Le thème est choisi et le guide rédigé par un outil d'intelligence artificielle, sans relecture humaine.</p>
   <p>Chaque point renvoie aux documents dont il vient. Un point sans source est écarté.</p>
-  <h2><span class="hl">L'emploi</span></h2>
-  <p>La rubrique <a href="/emploi/">Emploi</a> réunit des statistiques publiques, dont chaque source porte sa date de lecture, et le compte des offres du ministère et des rectorats, publiées en données ouvertes par Choisir le service public.</p>
-  <h2><span class="hl">La Web TV</span></h2>
-  <p>La <a href="/webtv/">Web TV</a> réunit les vidéos des chaînes suivies : tubes de l'Éducation nationale, opérateurs publics, chaînes d'enseignants. Un outil d'intelligence artificielle lit leur titre et leur description pour garder celles qui parlent de l'enseignement, puis les classe.</p>
-  <p>Chaque vidéo garde sa date de publication et sa date de repérage, pour suivre les thèmes qui montent. Le lecteur de la plateforme ne se charge qu'au clic.</p>
   <h2><span class="hl">Le baromètre des pratiques</span></h2>
   <p>Les billets publics d'enseignants (blogs, Mastodon, Bluesky, YouTube) sont lus un par un : outils, méthodes, programmes appliqués, difficultés, contraintes matérielles. Le <a href="/barometre/">baromètre</a> les compte mois par mois.</p>
   <p>C'est un relevé de ce que racontent les enseignants qui écrivent en ligne, pas une enquête représentative. Chaque fiche cite ses billets.</p>
@@ -85,7 +76,7 @@
   <div class="wrap">
     <p>Synthèses rédigées à partir de sources publiques, avec l'aide d'outils d'intelligence artificielle. Chaque fiche renvoie à ses sources : consultez-les avant toute décision.</p>
     <p>Site indépendant, sans lien avec l'État ni le ministère de l'Éducation nationale.</p>
-    <p><a href="/methode/">Méthode</a> · <a href="/mentions-legales/">Mentions légales</a> · <a href="/flux.xml">Flux RSS</a></p>
+    <p><a href="/explorer/">Explorer</a> · <a href="/methode/">Méthode</a> · <a href="/mentions-legales/">Mentions légales</a> · <a href="/flux.xml">Flux RSS</a></p>
   </div>
 </footer>
 <script src="/static/menu.js" defer></script>
